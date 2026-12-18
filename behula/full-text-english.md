@@ -40,285 +40,51 @@ The advent of modern ideas, and the flood of new literature from the printing pr
 
 Of Dr. Sen's rendering, of which this little book gives a translation, more than twenty-five thousand copies were put into circulation in the course of about six years; and it may be added that when the bioscope came, it had to 'screen' 'Behula' for the Indian public.
 
-The first thing, perhaps, that we notice, 
-is that the story is about heroic people who 
-remind us of the Gospel words, 'He who 
-endureth to the end shall be saved,' and 
-'The kingdom of heaven suffers violence, men 
-of violence take it by force;' showing us faith- 
-fully that, however, much Hinduism may insist 
-on the need of the symbol to help human 
-weakness, it does not insist any less upon the 
-fact that the strong are the pillars of religion. 
+The first thing, perhaps, that we notice, is that the story is about heroic people who remind us of the Gospel words, 'He who endureth to the end shall be saved,' and 'The kingdom of heaven suffers violence, men of violence take it by force;' showing us faithfully that, however, much Hinduism may insist on the need of the symbol to help human weakness, it does not insist any less upon the fact that the strong are the pillars of religion.
 
-A superficial judge might speak of Chris- 
-tianity as being distinctively the religion of the 
-'men of (spiritual) violence' --- quoting the 
-Gospel words --- ^and Hinduism as being that of 
-philosophic speculation on the one hand and 
+A superficial judge might speak of Christianity as being distinctively the religion of the 'men of (spiritual) violence' --- quoting the Gospel words --- and Hinduism as being that of philosophic speculation on the one hand and superstition on the other. This judgment would be superficial indeed. The truth is that, in this respect as in all others, religion is everywhere fundamentally the same.
 
-superstition on the other. This judgment 
-would be superficial indeed. The truth is that, 
-in this respect as in all others, religion is 
-everywhere fundamentally the same. 
+India has her great army of martyrs, ending with those who resisted the attempts of Mahomedan invaders to convert them by force; and of her ascetics, who have endured the utmost suffering voluntarily to gain the pearl of great price, the whole world has heard. India is the country in which widows used to throw themselves on their husbands' funeral pyres, till a foreign government put an end to the practice. Some writers have, it is true, made far too much of that institution of _Suttee_, as it is called, others, in pointing out its abuses, have vilified it; but none deny that many women met this most terrible form of death voluntarily, as a religious duty.
 
-India has her great army of martyrs, ending 
-with those who resisted the attempts of 
-Mahomedan invaders to convert them by force; 
-and of her ascetics, who have endured the 
-utmost suffering voluntarily to gain the pearl 
-of great price, the whole world has heard. 
-India is the country in which widows used to 
-throw themselves on their husbands' funeral 
-pyres, till a foreign government put an end to 
-the practice. Some writers have, it is true, made 
-far too much of that institution of Suttee, as it 
-is called, others, in pointing out its abuses, 
-have vilified it; but none deny that many 
-women met this most terrible form of death 
-voluntarily, as a religious duty. 
+In Mr. Buckland's book 'Bengal under the Lieutenant-Governors, Vol. 1., pp. 160, 161 may be read an account of one of the last _Suttees_ that were allowed to take place, attended by the District Magistrate of Hoogly.
 
-In Mr. Buckland s book 'Bengal under 
-the Lieutenant-Governors, Vol. I, pp. i6o, i6i' 
-may be read an account of one of the last 
-Suttees that were allowed to take place, 
-attended by the District Magistrate of Hoogly. 
+'Only two people accompanied me, a doctor and a chaplain, and they began to persuade the widow with all the reasons they could urge to dissuade her from her purpose. ... At length she showed some impatience and asked to be allowed to proceed to the pyre. But before she moved, the clergyman begged me to put her one more question, "Did she know what pain she was about to suffer?" She looked up at me with a scornful expression in her intelligent face and said for an answer, "Bring a lamp." ... She put her finger into the flame. The finger scorched, blistered and finally twisted up, in a way I can compare only to what I have seen happen to a quill pen in the flame of a candle. She then said, "Are you satisfied?"'
 
-'Only two people accompanied me, a doctor and a chap- 
-lain, and they began to persuade the widow with all the reasons 
+The book then tells how she was burnt alive without uttering a cry. This stoicism in Indian women was fostered by their religious education.
 
-they could urge to dissuade her from her purpose At 
+'Behula,' then, though the creation of poetic imagination, is not a poet's fancy, but is his representation of the profound and essentially heroic piety characteristic of men and women who are accounted truly religious in India.
 
-length she showed some impatience and asked to be allowed 
-to proceed to the pyre. But before she moved, the clergyman 
-begged me to put her one more question, " Did she know 
-what pain she was about to suffer ? ” She looked up at me 
-with a scornful expression in her intelligent face and said for 
-an answer, " Bring a lamp.”...She put her finger into the 
-flame. The finger scorched, blistered and finally twisted up, 
-in a way I can compare only to what I have seen happen to 
-a quill pen in the flame of a candle She then said, " Are 
-you satisfied ? ”' 
+Proud of our modern science, we have shown a tendency to speak of religious beliefs as the refuge of feeble folk. The truth, of course, is the very opposite, and no religion had illustrated this better than Hinduism, that shows us heroes and heroines keeping the flame of faith burning and guiding the multitude, who always follow the strongest lead.
 
-The book then tells how she was burnt 
-alive without uttering a cry. This stoicism 
-in Indian women was fostered by their religious 
-education. 
+Folk-lore like Behula, again, reminds us in a particularly striking manner, of the persistence and universality of certain fundamental religious conceptions. It shows us that, however formidable the differences of opinions and of religious doctrines may appear, those differences are but comparable, after all, to the great waves of the ocean that may rise like mountains, but are only transitory phenomena, because there is a level that the ocean keeps despite the utmost efforts of the storm.
 
-'Behula,' then, though the creation of poetic 
-imagination, is not a poet's fancy, but is his 
-representation of the profound and essentially 
-heroic piety characteristic of men and women 
-who are accounted truly religious in India. 
+Individual opinions about religion arise with new intellectual movements, local forms of belief come into being under the influence of local teachers, and of the vastly different symbolisms they employ; but when, escaping the clamour of sectarian and individual opinions, we seek, deep in the heart of the people, and in the teachings of great saints, the reposefulness of enduring beliefs, this general and permanent level becomes apparent to us.
 
-Proud of our modern science, we have 
-shown a tendency to speak of religidbs beliefs 
-as the refuge of feeble folk. The truth, of 
-course, is the very opposite, and no religion 
-had illustrated this better than Hinduism, that 
-shows us heroes and heroines keeping the flame 
+The legend of Behula reflects the very truths expressed in the Christian religion by the words Atonement and Redemption, emphasising, indeed, the insistence on those teachings found in the Hindu sacred writings generally. Chand's error in thinking that he could find salvation by his own strength is summed up in the old man's discourse to him, pp. 88 and 89 as it might have been by a Christian writer, save only for the mention of Siva.
 
-of faith burning and guiding the multitude, 
-who always follow the strongest lead. 
+The question now agitating people is whether these universal beliefs are rational or irrational? In answer to that we may ask another question: Is it scientific or unscientific to suppose that our individual spirit is a molecule, as we might express it, of a greater Spirit; and that the life of the molecule, or microcosm, is dependent on the greater Life? To this question there can be but one answer. It is, in fact, entirely unscientific to imagine things otherwise. These fundamental religious beliefs are simply popular expressions of that entirely rational conception, with everything that would follow naturally from it.
 
-Folk-lore like Behula, again, reminds us 
-in a particularly striking manner, of the 
-persistence and universality of certain funda- 
-mental religious conceptions. It shows us that, 
-however formidable the differences of opinions 
-and of religious doctrines may appear, those 
-differences are but comparable, after all, to the 
-great waves of the ocean that may rise like 
-mountains, but are only transitory phenomena, 
-because there is a level that the ocean keeps 
-despite the utmost efforts of the storm. 
+However different in their outward forms, religions are the world-wide expression of man's dissatisfaction with his separate existence and its limitations, and his longings for something beyond; we find that wild and untutored men are as ferocious about their religion as wild animals are about their food, showing that religion supplies an elementary need in man.
 
-Individual opinions about religion arise 
-with new intellectual movements, local forms 
-of belief come into being under the influence 
-of local teachers, and of the vastly different 
-symbolisms they employ; but when, escaping 
-the clamour of sectarian and individual opi- 
-nions, we seek, deep in the heart of the people, 
-and in the teachings of great saints, the repose- 
-fulness of enduring beliefs, this general and 
-permanent level becomes apparent to us. 
+In these world-wide and world-old facts, that are brought out in ancient folk-lore, all can see encouragement to persevere till they gain the gift that makes those who have received it live lives that are worth living, lives of great things done and of undying hope. The unbeliever, on the other hand, may declare that he is not himself conscious of his relation to the greater Life, he may declare himself an agnostic, but, with world-wide evidence against him, he can logically assume that attitude only in the profoundest humility. We have merely to take all the facts into account, and not some of them only, to see that we are confronted by an authority against which any individual scepticism or individual opinion of any kind is the very emblem of futility.
 
-The legend of Behula reflects the very 
-truths expressed in the Christian religion by 
-the words Atonement and Redemption, 
+I began this introduction by saying that we want now to read the legend of 'Behula' from the point of view of the practical lessons to be found in all ancient legends, of which it is an example, and their bearing on the human problems that are pressing for solution, and I shall now pass to the reflections this beautiful story leads us to in connection with India's present-day problems, of which we are all thinking now. I am fully aware that some Indians will say that in doing this I am wandering from my subject, because it is only misleading to speak of India of to-day as bearing any resemblance to the India the legend depicts. People of the West, however, may not take that view, but will say that national characteristics, though they may be modified, cannot be obliterated, that inherited ideas and traditions may be concealed from view, but persist nevertheless, and strongly.
 
-emphasising, indeed, the insistence on those 
-teachings found in the Hindu sacred writings 
-generally. Chand's error in thinking that he 
-could find salvation by his own strength is 
-summed up in the old man's discourse to him, 
-pp. 88 & 89 as it might have been by a Christian 
-writer, save only for the mention of Siva. 
+A character like that of Chand, the merchant, following his hereditary calling, apparently because to do so was his social duty as a Hindu, but caring little about business enterprise, and still less, we may believe, about who was governing the country, absorbed in his ideal, helps the Western student of India to understand this country that has submitted so long to foreign rule. He will see that the mixture of strength with weakness has been the cause of this strange abnormality; Pascal's words, that may be translated, 'We are sometimes strong by our weakness, and weak by our strength,' will come vividly to his mind, to humble the pride of the outwardly more successful races who have been the masters of the country; he will think also of the Gospel words 'He that ruleth his heart is greater than him who taketh cities.'
 
-The question now agitating people is 
-whether these universal beliefs are rational 
-or irrational ? In answer to that we may ask 
-another question; Is it scientific or unscientific 
-to suppose that our individual spirit is a mole- 
-cule, as we might express it, of a greater Spirit; 
-and that the life of the molecule, or microcosm, 
-is dependent on the greater Life ? To this 
-question there can be but one answer. It is, 
-in fact, entirely unscientific to imagine things 
-otherwise. These fundamental religious be- 
-liefs are simply popular expressions of that 
-entirely rational conception, with everything 
-that would follow naturally from it. 
+The truth, of course, is that, as there is the good and the bad in all peoples, there is also the heroic and the squalid, only manifested in different ways, and what we have to do is to seek for the sublime and edifying in all, and to recognise, operative in all, the Power by which the common clay may become gold.
 
-However different in their outward forms, 
-religions are the world- wide expression of man's 
-dissatisfaction with his separate existence and 
-its limitations, and his longings for something 
-beyond; we find that wild and untutored men 
+But now thought must lead to action, and sympathy to useful service, and the question, more pressing than ever at the present time, is in which ways these reflections on what is great and good in India, may lead us to serve her; to our nation specially this question must be among the most urgent. A short digression may be pardonable here. Looking from the point of view of people to people, and not the relations of individuals of one people to those of another --- from which of course any thing could be argued --- we must ask ourselves to what extent we may have been comparable in our relations with India to a sharper who has taken advantage of the preoccupation of a philosopher with higher things to cheat him.
 
+Varied as are the characters of the individuals who form peoples, distinctive national characteristics certainly do exist, and in a very marked way, in the form of national tendencies.
 
-are as ferocious about their religion as wild 
-animals are about their food, showing that 
-religion supplies an elementary need in man. 
+There is a tendency in the best minds in the East to turn to philosophical religion, whilst the Western mind tends strongly towards practical affairs, and the West with its great industrial development has ruined at least some of India's industries; whilst our nation, using its superior powers of organisation may certainly have imposed its will upon the people of India to a greater extent than was for their good. What can we do to heal the wounds we may have inflected?
 
-In these world-wide and world-old facts, 
-that are brought out in ancient folk-lore, all 
-can see encouragement to persevere till they 
-gain the gift that makes those who have received 
-it live lives that are worth living, lives of 
-great things done and of undying hope. The 
-unbeliever, on the other hand, may declare 
-that he is not himself conscious of his relation 
-to the greater Life, h? may declare himself 
-an agnostic, but, with world-wide evidence 
-against him, he can logically assume that atti- 
-tude only in the profoundest humility. We 
-have merely to take all the facts into account, 
-and not some of them only, to see that we are 
-confronted by an authority against which any 
-individual scepticism or individual opinion of 
-any kind is the very emblem of futility. 
+But this is one aspect only of the question. Under the feeling of wrong and humiliation, Indians are now asking themselves whether they must not awaken out of the old dreaming, out of the mentality of the past, with which they say they cannot survive in these times of competition and of organised might, and meet the West, as already one Eastern nation has done, with its own armoury. Apart, then, from justice, if we want to avert the calamity of one of the lights of the world losing its distinctive lustre, we must set ourselves to the great task of finding a way of working with India, side by side, in true comradeship, each people on its distinctive line, but in mutual helpfulness, spiritual and otherwise; the great question at this critical time is what each one of us can do to help to bring this about.
 
-I began this introduction by saying that we 
-want now to read the legend' of 'Behula' from 
-the point of view of the practical lessons to be 
-found in all ancient legends, of which it 
-is an example, and their bearing on the human 
-problems that are pressing for solution, and 
+This is no place for sociological and still less for political opinions, even if it be to give an answer to a burning question that becomes ten times more so whenever we are reminded of what is grand in India.
 
-I shall now pass to the reflections this beauti- 
-ful story leads us to in connection with India's 
-present-day problems, of which we are all think- 
-ing now. I am fully aware that some Indians 
-will say that in doing this I am wandering from 
-my subject, because it is only misleading to speak 
-of India of to-day as bearing any resemblance 
-to the India the legend depicts. People of 
-the West, however, may not take that view, 
-but will say that national characteristics,, 
-though they may be modified, cannot be obli- 
-terated, that inherited ideas and traditions may 
-be concealed from view, but persist neverthe- 
-less, and strongly. 
-
-A character like that of Chand, the 
-merchant, following his heieditary calling,, 
-apparently because to do so was his social duty 
-as a Hindu, but caring little about business 
-enterprise, and still less, we may believe, about 
-who was governing the country, absorbed in 
-his ideal, helps the Western student of India to 
-understand this country that has submitted so 
-long to foreign rule. He will see that the mix- 
-ture of strength with weakness has been the 
-cause of this strange abnormality; Pascal's 
-words, that may be translated, 'We are 
-
-sometimes strong by our weakness, and weak by 
-our strength,' will come vividly to his mind, to 
-humble the pride of the outwardly more suc- 
-cessful races who have been the masters of the 
-country; he will think also of the Gospel words 
-'He that ruleth his heart is greater than him 
-who taketh cities.' 
-
-The truth, of course, is that, as there is the 
-good and the bad in all peoples, there is also 
-th<" heroic and the squalid, only manifested 
-in different ways, and what we have to do 
-is to seek for the sublime and edifying in all, 
-and to recognise, operative in all, the Power by 
-which the common clay may become gold. 
-
-But now thought must lead to action, and 
-sympathy to useful service, and the question, 
-more pressing than ever at the present time, is 
-in which ways these reflections on what is 
-great and good in India, may lead us to serve 
-her; to our nation specially this question 
-must be among the most urgent. A short 
-digression may be pardonable here. Look- 
-ing from the point of view of people to 
-people, and not the relations of individuals 
-of one people to those of another--- from which 
-of course any thing could be argued --- we 
-
-must ask ourselves to what extent we may 
-have been comparable in our relations with 
-India to a sharper who has taken advantage of 
-the preoccupation of a philosopher with higher 
-things to cheat him. 
-
-Varied as are the characters of the indivi- 
-duals who form peoples, distinctive national 
-characteristics certainly do exist, and in a 
-very m vrked way, in the form of national 
-tendencies. 
-
-There is a tendency in the best minds in 
-the East to turn to philosophical religion, 
-whilst the Western mind tends strongly 
-towards practical affairs, and the West 
-with its great industrial development has 
-ruined at least some of India's industries; whilst 
-our nation, using its superior powers of 
-organisation may certainly have imposed its 
-will upon the people of India to a greater 
-extent than was for their good. What can we 
-do to heal the wounds we may have inflected ? 
-
-But this is one aspect only of the ques- 
-tion. Under the feeling of wrong and humi- 
-liation, Indians are now asking themselves 
-whether they must not awaken out of the old 
-dreaming, out of the mentality of the past, with 
-
-which they say they cannot survive in these times 
-of competition and of organised might, and 
-meet the West, as already one Eastern nation 
-has done, with its own armoury. A part, then, 
-from justice, if we want to avert the calamity of 
-one of the lights of the world losing its distinc- 
-tive lustre, we must set ourselves to the great task 
-of finding a way of working with India, side 
-by side, in true comradeship, each people on 
-its [distinctive line, but in mutual helpfulness, 
-spiritual and otherwise; the great question at 
-this critical time is what each one of us can do 
-to help to bring this about. 
-
-This is no place for sociological and still 
-less for political opinions, even it it be to 
-give an answer to a burning question that 
-becomes ten times more so whenever we are 
-reminded of what is grand in India. 
-
-But in connection with this question, there 
-are things to be said that are of such extra- 
-ordinary interest and hopefulness, and so wholly 
-uncontroversial, that every place is right for 
-them, and very certainly this one is. 
+But in connection with this question, there are things to be said that are of such extraordinary interest and hopefulness, and so wholly uncontroversial, that every place is right for them, and very certainly this one is.
 
 All agree now-a-da3rs that, somehow 
 or other, how exactly no prudent man will 
