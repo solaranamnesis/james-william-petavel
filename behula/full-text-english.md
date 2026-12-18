@@ -1,161 +1,44 @@
+# Behula
 
+## The Indian "Pilgrim's Progress."
 
-THE INDIAN "PILGRIM'S PROGRESS" 
+### A free translation from the original Bengali by Rai Bahadur Dinesh Chandra Sen, D. Litt.)
 
-A free translation from the original Bengali by 
-Rai Bahadur Dinesh Chandra Sen, D. Litt.
+## By Capt. J. W. Petavel, R. E., (Retired),
 
-BY 
+### _Lecturer on the Poverty Problem, Calcutta University, Principal Kaimhavar Polytechnic Institute, Author of 'Christianity and Progress,' 'A Coming Revolution,' 'The Other Great Illusion,' etc._
 
-Capt. I. W. PETAVEL
+### And Kiran Chandra Sen.
 
-M.A., D.L., D.Sc , Ph.D, F R.A.S , F R.S.E , F A S.B , 
-Vice-Chancellor, Calcutta University.
+### With a Foreword by the Hon'ble Justice Sir Asutosh Mookerjee, Kt, CSI., M. A., D. L., D. Sc., Ph. D., F. R. A. S., F. R. S. E., F. A. S. B., _Vice-Chancellor, Calcutta University_.
 
-CALCUTTA. 
+## Calcutta, 1923.
 
-R. CAMBRAY & CO.. 
-Booksellers & Publishers, 
-9, Hastings Street 
+### R. Cambray and Co., Booksellers and Publishers, 9, Hastings Street.
 
-1923.
+---
 
-Literature can be obtained in London from the Hon. Secretary. Edu- 
-Educational Colonies Association, c/o. East India Association, 3, Victoria 
-Street, London, S W., and Captain Petavel's books on the subject from 
-Messrs, Alien & Unwin, Museum Street, Bloomsbury, London, W.C 
-Annual subscription for publications of Calcutta University Poverty 
-Problem Study Re i /8, Rs. 4/8 for set up to date. 
+# Introduction.
 
+In these introductory pages I shall just mention the philosophical and essentially Hindu interpretations of this legend as they have been given by many able Indian writers, confining my own comments mainly to the general lessons taught by it as by all ancient folk-lore.
 
-Printed by D. C. Kerr, 
-Vapiki Press, 
-3, Hamr Lane, 
-Bowbaz, Calcutta. 
+At the present time, when human problems of all kinds are pressing urgently for solution, we want to read ancient literature, and perhaps especially folk-lore, to broaden our views of man and his problems, and help us form sound judgments on these most important of all questions; in 'Behula' we have one of those legends which, having entered into the heart of a people and dwelt there for centuries, have become human documents, revealing the soul, not of that particular people only, but of man generally.
 
+The story is commonly accepted as describing the conflict between philosophical religion and popular beliefs and superstitions, and philosophy bringing about a compromise in the end --- Siva making Chand accept the popular form of worship by telling him that he was not at the height of the lofty conception he had formed.
 
-In these introductory pages I shall just 
-mention the philosophical and essentially 
-Hindu interpretations of this legend as they 
-have been given by many able Indian writers, 
-confining my own comments mainly to the 
-general lessons taught by it as by all ancient 
-folk-lore. 
+Hinduism emphasises strongly the need of the help given by religious symbolism. The Gospels, as we have had good occasion to see, are studied with great interest by Hindus as revealing faithfully and circumstantially the plan of a great Teacher to lead men to the true source of knowledge and understanding without removing the support they find in the outward sign; they admire them as teaching the simple religion that comes from the heart --- the spirit of Truth that proceeds from the spirit of love shall lead you to knowledge; the Kingdom of Heaven is within you --- but wisely centred on a great symbol. Christ indeed said that the truth He taught would be like a leaven hidden, and insisted on the importance of the sign He would give, saying, 'If I be lifted up, I shall draw all men unto me;' and the symbol, as a fact, is the great force in the world.
 
-At the present time, when human problems 
-of all kinds are pressing urgently for solution, 
-we want to read ancient literature, and perhaps 
-especially folk-lore, to broaden our views of 
-man and his problems, and help us form sound 
-judgments on these most important of all questions;
-in 'Behula' we have one of those legends 
-which, having entered into the heart of a people 
-and dwelt there for centuries, have become 
-human documents, revealing the soul, not of 
-that particular people only, but of man 
-generally. 
+To the Western reader the tales of gods and goddesses, by means of which Brahminism seeks to convey religious ideas to the masses, as illustrated so vividly by the picturesque description of Manasa Devi coming in her aerial chariot to the temple, erected in her honour, pp. 94 and 95, and in many other passages in the legend --- seem fantastic, and the Hindu stories seem the strangest possible mixture of philosophy and fantasy; but the philosophy is the true Hinduism, for it insists that the symbolism is a crutch we must throw away as soon as we can walk without it.
 
-The story is commonly accepted as describ- 
-ig the conflict between philosophical religion 
+From the point of view of the evolution of Hindu mythology, we certainly seem to see in this legend a means employed to help the introduction of a new worship and symbolism.
 
-and popular beliefs and superstitions, and 
-philosophy bringing about a compromise in the 
-end --- Siva making Chand accept the popular 
-form of worship by telling him that he was 
-not at the height of the lofty conception he 
-had formed. 
+It is commonly believed by scholars that the original Saivaism of the Aryans was philosophical and practically monotheistic; the legend seems to have been cleverly conceived, or at least cleverly utilised, to introduce a new polytheism.
 
-Hinduism emphasises strongly the need of 
-the help given by religious symbolism. The 
-Gospels, as we have had good occasion to see, 
-are studied with great interest by Hindus as 
-revealing faithfully and circumstantially the 
-plan of a great Teacher to lead men to the true 
-source of knowledge and understanding with- 
-out removing the support they find in the out- 
-ward sign; they admire them as teaching 
-the simple religion that comes from the heart --- 
-the spirit of Truth that proceeds from the spirit 
-of love shall lead you to knowledge; the King- 
-dom of Heaven is within you --- but wisely 
-centred on a great symbol, Christ indeed 
-said that the truth He taught would be like a 
-leaven hidden, and insisted on the importance 
-of the sign He would give, saying, 'If I be 
-lifted up, I shall draw all men unto me;' and 
-the symbol, as a fact, is the great force in the 
-world. 
+But now let us come to 'Behula' simply as a human document revealing the heart of the people, apart from any interpretations, philosophical or religious. Every Bengali knows 'Behula,' as we might say of 'Pilgrim's Progress' in England. Every year during the rainy season when the snakes are most to be feared, songs in honour of the Queen of Snakes are sung with great fervour in all parts of the Gangetic plain. Boat-racing is a favourite sport of the riverside folk, who constitute a large proportion of the inhabitants of Eastern Bengal. At that season long boats, manned by numerous oarsmen, dart swiftly along the Meghna and the Dhaleswari, their crews singing songs about Manasa Devi, Queen of Snakes and Behula, the men and women on shore joining them in the chorus. Even the people of that country who have become Mahomedans cannot forget this beautiful Hindu legend. They too take part in these Hindu religious festivities carried away by the general fervour. Indeed some of the professional raphsodists, who wander about Eastern Bengal singing those songs are Mahomedans: and we have a large number of manuscripts of the legend, copied by the followers of the Prophet, despite the strict injunctions of their Mullahs against participation in the rites and customs of other religions.
 
+The advent of modern ideas, and the flood of new literature from the printing press have taken nothing from the popularity of Behula; on the contrary it is said that a printed copy of it is to be found now in almost every peasant home.
 
-To the Western reader the tales of gods and 
-goddesses, by means of which Brahminism 
-seeks to convey religious ideas to the masses, 
-as illustrated so vividly by the picturesque 
-description of Manasa Devi coming in her 
-aerial chariot to the temple, erected in her- 
-honour, pp. 94 and 95, and in many other pas- 
-sages in the legend --- seem fantastic, and the 
-Hindu stories seem the strangest possible mix- 
-ture of philosophy and fantasy; but the philo- 
-sophy is the true Hinduism, for it insists that 
-the symbolism is a crutch we must throw away 
-as soon as we can walk without it. 
-
-From the point of view of the evolution 
-of Hindu mythology, we certainly seem to see 
-in this legend a means employed to help the 
-introduction of a new worship and symbolism. 
-
-It is commonly believed by scholars that 
-the original Saivaism of the Aryans was 
-philosophical and practically monotheistic; 
-the legend seems to have been cleverly 
-conceived, or at least cleverly utilised, to 
-introduce a new polytheism. 
-
-But now let us come to 'Behula' simply as 
-a human document revealing the heart of 
-the people, apart from any interpretations, 
-philosophical or religious. Every Bengali 
-knows 'Behula,' as we might say of 'Pilgrim s 
-Progress' in England. Every year during 
-the rainy season when the snakes are most to 
-be feared, songs in honour of the Queen of 
-Snakes are sung with great fervour in all parts 
-of the Gangetic plain. Boat-racing is a favourite 
-sport of the riverside folk, who constitute a 
-large proportion of the inhabitants of Eastern 
-Bengal. At that season long boats, manned 
-by numerous oarsmen, dart swiftly along the 
-Meghna and the Dhaleswari, their crews singing 
-songs about Manasa Devi, Queen of Snakes and 
-Behula, the men and women on shore joining 
-them in the chorus. Even the people of that 
-country who have become Mahomedans cannot 
-forget this beautiful Hindu legend. They too 
-take part in these Hindu religious festivities 
-carried away by the general fervour. Indeed 
-some of the professional rhapsodists, who wander 
-about Eastern Bengal singing those songs are 
-Mahomedans : and we have a large number of 
-manuscripts of the legend, copied by the 
-followers of the Prophet, despite the strict 
-injunctions of their Mahomedan faith against participa-
-tion in the rite .-..J ,ct . ms of other religions. 
-
-
-The advent of modern ideas, and the flood 
-of new literature from the printing press have 
-taken nothing from the popularity of Behula; on 
-the contrary it is said that a printed copy of it is 
-to be found now in almost every peasant home. 
-
-Of Dr. Sen's rendering, of which this little 
-book gives a translation, more than twenty-five 
-thousand copies were put into circulation 
-in the course of about six years; and it may be 
-added that when the bioscope came, it had to 
-'screen' 'Behula' for the Indian public. 
+Of Dr. Sen's rendering, of which this little book gives a translation, more than twenty-five thousand copies were put into circulation in the course of about six years; and it may be added that when the bioscope came, it had to 'screen' 'Behula' for the Indian public.
 
 The first thing, perhaps, that we notice, 
 is that the story is about heroic people who 
@@ -171,7 +54,7 @@ fact that the strong are the pillars of religion.
 A superficial judge might speak of Chris- 
 tianity as being distinctively the religion of the 
 'men of (spiritual) violence' --- quoting the 
-Gospel words --- and Hinduism as being that of 
+Gospel words --- ^and Hinduism as being that of 
 philosophic speculation on the one hand and 
 
 superstition on the other. This judgment 
@@ -196,7 +79,7 @@ women met this most terrible form of death
 voluntarily, as a religious duty. 
 
 In Mr. Buckland s book 'Bengal under 
-the Lieutenant-Governors, Vol. I, pp. 160, 161' 
+the Lieutenant-Governors, Vol. I, pp. i6o, i6i' 
 may be read an account of one of the last 
 Suttees that were allowed to take place, 
 attended by the District Magistrate of Hoogly. 
@@ -437,7 +320,7 @@ ordinary interest and hopefulness, and so wholly
 uncontroversial, that every place is right for 
 them, and very certainly this one is. 
 
-All agree now-a-days that, somehow 
+All agree now-a-da3rs that, somehow 
 or other, how exactly no prudent man will 
 attempt to foretell, we shall have to adopt more 
 
@@ -497,9 +380,9 @@ This opens up wonderful possibilities, and
 among them, very hopefully indeed, that of 
 organising the children in co-operative produc- 
 tive organizations, and solving in that way 
-the problem of popular education, even for the 
+the problem of p' pulpr educ.ation, even for the 
 poorest ■ i :i ,, ciJ we might say in one 
-sense, specially for them, and nothing could be 
+5ense, specially for them, and nothing could be 
 more hopeful for India than that. 
 
 Schools on that principle would indeed 
@@ -518,7 +401,7 @@ Justice Sir Asutosh Mookerjee, Kt, the Maharajah of
 bazar and a hundred very representative ciliz'n? iud'.aaig the 
 famous scientist, the Dean of the Faculty of Science of the 
 University, Sir Prafulla Chandra Ray, Kt. (See the Times, Edu- 
-lational Supplement, 6th and 13th of May, 1922). 
+lational Supplement, 6th and T3th of May, 1922). 
 
 The following extracts from the appeal will show at all 
 events that those who have issued it, encouraged by many of 
@@ -531,8 +414,8 @@ great organisation, the age of big factories has, in y Cases, brought f
 •niy a fatal competition to bear on her indigenous industries. 
 
 But the feeling has long forced itself upon' all thoughtful people 
-that there must be a way of using modern improved methods in agriculture
-and in industry, suitable to India, and that will enable her to 
+that there must be a way of using modern improved methods in agricul- 
+ture and in industry, suitable to India, and that witl enable her to 
 benefit by progress instead of suffering by it. 
 
 asking for funds to make a practical start in 
@@ -558,14 +441,14 @@ first step in the application of a comprehensive plan to relieve poverty ,
 that has been studied by the greatest university of one of the poorest 
 countries, and submitted to eminent authorities in every part of the 
 world, with entirely encouraging results a plan to use improved methods tr 
-ways suitable to the conditions and requirements of that country  to save 
-its people from the poverty from which they now suffer through competi-
+Viays suitable to the conditions and requirements of that country ^ to save 
+its people from the poveity from which they now suffer through competi'* 
 tion with the highly organised industries of the West, 
 
 There is now a great band of willing pioneers, ready to make any 
 sacrifice if only they can show their fellow countrymen some way of 
 escape from their present misery, and put their country -on a clear road 
-freedom via economic emancipation, which seems the surest way. 
+freedom vi^ economic emancipation, voMch seeins the surest way. 
 
 If help is forthcoming now, it will be possible to put their energies 
 to this constructive work, which may do enormous good not only to 
@@ -584,7 +467,7 @@ of finding a way. There is not only a horizon
 of hope but a clear road to it, and those we look 
 to for guidance are already now directing their 
 gaze along it. To state it all in a few words : 
-modern methods in agriculture and industry 
+modem methods in agriculture and industry 
 are so immensely superior to those commonly 
 used in India, that if children in the schools 
 were taught to work with them, they would 
@@ -599,9 +482,9 @@ form, in every way, the easiest and most natural
 stepping-stone to an organisation of the kind, 
 that, spreading throughout the whole country, 
 could revive the ancient economic system of 
-India in a modernised form.'" Many of those 
+India in a modernised form.'"^ Many of those 
 
- See, Report of the Calcutta University Commission 
+^ See, Report of the Calcutta University Commission^ 
 Vol. VII, p, 1 8, and the publications of the Calcutta University 
 Poverty Problem Study. 
 
@@ -612,7 +495,7 @@ that she could do it if she had a suitable
 economic system; under this one payments 
 practically in kind might to a great extent 
 take the place of money transactions, in govern- 
-ment as well as private business simplifying 
+ment as well as private business simplif 3 dng 
 many things. Co-operation is also the only 
 known solution for the problem of unemploy- 
 ment among people of the upper castes, and 
@@ -622,7 +505,7 @@ land.
 India, by giving this lead, might render 
 eminent service to the world. Ex oriente lux. 
 
-After this digression, which I hope the 
+After this digression, which 1 hope the 
 pressing importance of the subject will fully 
 excuse, I will conclude now with a few 
 remarks about the history of this legend, the 
@@ -639,11 +522,11 @@ Literature,' holds that the legend may have
 originated in the loth or the nth century of 
 the Christian era, and in any case, we have a 
 manuscript of it by Haridutta who lived in 
-the 12th century. The most popular poets of 
+the i2th century. The most popular poets of 
 the Manasa cult are Narayan Deva of Mymen- 
 singh and Bijay Gupta of Barisal. Ketaka 
 Das Kshemananda of Western Bengal wrote 
-a poem on Manasa Devi in the 16th Century, 
+a poem on Manasa Devi in the i6th Century, 
 which is shorter than those of the other poets, 
 but remarkable for its tender pathos in 
 describing the tragic scenes, unsurpassed 
@@ -725,7 +608,7 @@ to be the most hopeful of the possibilities that
 progress seems to have opened up to us. There- 
 fore, when I say that there is a clear line of 
 action for our sympathy with India to lead 
-us along, I am not expressing a mere personal 
+us along, 1 am not expressing a mere personal 
 opinion. 
 
 J. W. PETAVEL. 
@@ -735,7 +618,7 @@ The 20th April, 1922.
 
 BEHULA
 
-I.
+1\.
 
 CHAND SADAGAR, the merchant-prince, lord 
 of the wealthy city of Champaknagar, was 
@@ -876,11 +759,11 @@ to the Queen of Snakes, and that he had in his
 house a temple dedicated to her. This irritated 
 him so much that without touching a morsel 
 of food he scornfully left the house and 
-throwing aside the clothes given to him by 
+throwing aside the clothes given to him b> 
 his friend resumed his rags; refusing even to 
 reciprocate the cordial feeling of Chandraketu, 
-he addressed Manasa Devi and said: 'Live by 
-playing on fools --- Kant' Kant, i.e., the one- 
+he addressed Manasa Devi and said : * Live by 
+playing on fools --- Kant' Kant, t.e., the one- 
 eyed woman, was among the many abusive 
 names Chand used towards her. 
 
@@ -964,7 +847,7 @@ destitution, shed only a few tears as a tribute
 of devotion at the feet of his divine lord --- the 
 Siva. 
 
-AT LAST after suffering the greatest possible 
+AT LAST after sufEering the greatest possible 
 hardships, Chand got back to his home, 
 where his unhappy wife wept bitterly over her 
 husband's wasted form. Her sorrows were 
@@ -984,7 +867,7 @@ husband again and again where their splendid
 ships and their skillful sailors were. 
 
 Night and day her mind burnt in anguish; 
-once she raised her tearful eyes heavenwards, 
+on^e she raised her tearful eyes heavenwards, 
 and addressing Manasa Devi said : 'Our 
 earnest attempts to inspire devotion for 
 thee in my husband's heart have failed; 
@@ -995,7 +878,7 @@ to Its.'
 But by and by the cheerful sounds of conch- 
 slielis, of gongs and of bells were heard again 
 ill the merchant's house. The neighbours 
-cried out: 'A son is born to Sanaka; but will 
+cried out : * A son is born to Sanaka; but will 
 her headstrong lord sacrifice him as he has done 
 the rest, by persisting in his insane quarrel with 
 the goddess ? But what a splendid baby ! --- he is 
@@ -1018,7 +901,7 @@ like grass before the flame.
 Haunted by a dread that the goddess 
 Lakshmi would abandon her home, she gave 
 her son the name of Lakshmindra to propitiate 
-that deity. The devotee father, in spite of his 
+that deity. The devotee father, inspite of his 
 religious detachment from everything of the 
 world, could not suppress his natural feelings 
 of joy at the sight of the new-born babe. But 
@@ -1041,7 +924,7 @@ prediction of the astrologer, but tried to
 summon all his strength to his aid to bear this 
 trial, should it come upon him. 
 
-II.
+2\.
 
 Time went on, and the years of Lakshmi- 
 dra's childhood passed. Sanaka was always 
@@ -1078,7 +961,7 @@ in poetry and skilled in rhetoric. He was the
 pride, not only of Chand and his family, but of 
 the whole city of Champaknagar. He was 
 sought after by all, and everyone loved to be 
-in his company. His father alone had to 
+in his company. His father alone had tO' 
 check the cravings he had for the enjoyment 
 of his society. He dared not love him and 
 when inclined to embrace him he could not, 
@@ -1121,7 +1004,7 @@ have been young wives keenly enjoying them all.
 How could a woman, advanced in years, take 
 pleasure in Tamhula, or rich meals, or even in 
 dressing her hair when the young women in the 
-family had to live lives of austerity? --- Yet how 
+family had to live lives of austerity? --- ^Yet how 
 could she break the rules of her people and 
 country ? 
 
@@ -1136,10 +1019,10 @@ daughter-in-law in my house, and to see them
 painted with scarlet and leave red marks on 
 my courtyard to make my heart glad. Oh ! 
 the joy it will be to me to see the lucky marks 
-on a daughter-in-law's forehead !' 
+on a daughter-m-law's forehead !' 
 
 But Chand felt at this proposal a shudder 
-such as one walking in the dark night feel if 
+such as one walking in tfie dark night feel if 
 his feet suddenly touched a serpent; for, the 
 astrologer's fatal prediction came to his mind. 
 He abruptly rejected her appeal and went away 
@@ -1158,10 +1041,10 @@ of the palace to have his meal lovingly placed
 before him by his mother, but he went back 
 disappointed for the first time in his life. 
 Hours passed by unnoticed, but Sanaka wept 
-on bitterly. She had never been accustomed 
+on bitterly. She had never been accumstomed 
 
 
-to such harsh treatment from her husband' 
+to such harsh treatment from tier husband* 
 whose never-failing and tender affection had 
 hitherto sustained her through all the terrible 
 sorrows of her life; but that comfort was gone 
@@ -1183,8 +1066,8 @@ broken if he told her of the dire prophecy;
 besides, what proof was there, he thought, that 
 the soothsayer's prediction would ever come 
 true. But still the idea of his son's marriage 
-was fraught with misgivings. It was like a
-nightmare to him ever since Lakshmindra 
+%vas fraught with misgivings. It was like a 
+nightmare to him ever since Lakshmir^dra 
 was born, and he could not decide what to do. 
 
 Wiping away his wife's tears he said 
@@ -1192,7 +1075,7 @@ tenderly that as Manasa Devi was still his
 enemy it was to be feared that she might not 
 
 allow them to enjoy the desired happiness; so 
-he dared not bring another bride to that 
+he dared not brin" another bride to that 
 smitten home with its six bereaved wives. 
 
 Sanaka sobbed and said : 'It breaks my 
@@ -1213,7 +1096,7 @@ feet and implored him to grant her prayer.
 
 A cloud passed over Chand's brow and he 
 fell into a deep thought. 'Who after all,' 
-said he to himself, 'I can know that the astro-
+said he .to himself, * can know that the astro- 
 loger's prediction will prove true ? Moreover, 
 I can take such precaution that it will be 
 impossible for my enemy to carry out her evil 
@@ -1331,7 +1214,8 @@ powers, wished to have a proof of them and
 said to Sai that he would be glad to see his 
 son married with his daughter, but that, accor- 
 ding to a time-honoured custom of his family, 
-he must put her to a test. The test, he demanded, was that she should cook small iron balls 
+he must put her to a test. The test, he deman- 
+ded, was that she should cook small iron balls 
 to be served up at his dinner. If she was a 
 suitable bride for his son, she should be able 
 to make the iron balls soft and palatable like 
@@ -1339,7 +1223,7 @@ corn. Behula's mother Amala was astounded at
 this proposal. No one, she thought, had ever 
 heard of iron balls becoming tender and good 
 to eat. Saibene was dejected by this extra- 
-ordinary proposal which, he thought,' could 
+ordinary proposal which, he thought,* could 
 
 
 
@@ -1442,7 +1326,7 @@ displayed a profusion of gold and jewellery in
 
 
 their apparel. In the darkness of the night 
-they looked like the rays of the midday sun. 
+they looked like the ra3rs of the midday sun. 
 
 But as Lakshmindra was passing through 
 the gate of the palace to join the procession, 
@@ -1529,7 +1413,7 @@ however, her husband opened the umbrella
 again and the ceremony proceeded. 
 
 At a little distance away could be seen 
-Chand's stately figure with his eyes lifted 
+C hand's stately figure with his eyes lifted 
 heavenwards and with the kintal stick in his 
 hand. His countenance indicated the gravest 
 apprehension as he fixed his eyes upwards in a 
@@ -1580,7 +1464,7 @@ their society as long as you may wish. My son
 is now your son too. You will wish also to 
 see him protected from danger.' Saibene was 
 shocked to hear this. 'Why did you' he said,, 
-'Conceal all these things from me? If I had
+* conceal all these things from me ? If I had 
 been aware of this I would never have consented 
 to this marriage. It is impossible, however, that 
 I should oppose the precaution you desire to 
@@ -1589,7 +1473,7 @@ the place of safety you have prepared for them.'
 
 IV 
 
-THE magnificent marriage ceremonies were 
+JHE magnificent marriage ceremonies were 
 brought in this unwonted manner to a close 
 full of misgivings for all the participants, and 
 Chand then led his son and daughter-in-law to 
@@ -1615,7 +1499,7 @@ By a careless movement of her hand she
 wiped off from her forehead the red mark of luck. 
 She now looked like a streak of light, half- 
 concealed by clouds, for, through her melan- 
-choly, shone her beauty --- bright as the sun. 
+choly, shone her beauty --- ^bright as the sun. 
 She restored the vermilion on her forehead and 
 sat quietly watching her sleeping lord. 
 
@@ -1661,7 +1545,7 @@ Whilst this was going on in the bridal
 chamber let us see what the dreaded goddess 
 was doing in her abode in the clouds that 
 hovered on the horizon ? She was busy sum- 
-moning her snakes to dispatch them on their 
+moning her snakes to despatch them on their 
 errand. . Above her dwelling was a burning 
 
 
@@ -1691,7 +1575,7 @@ ful peacocks and ichneumons? My cousins
 nave been obliged to desert the hills which 
 were for many generations their ancestral home, 
 and have fled to the Southern mountains for 
-fear of those terrible creatures.' Damsaka 
+fear of those terrible creatures.' Damsaka^ 
 
 
 
@@ -1817,7 +1701,7 @@ alarmed look on all sides ?
 
 V 
 
-ANXIOUSLY as Chand had spent that night 
+^NXIOUSLY as Chand had spent that night 
 of vigil, the silent torture suffered by his wife 
 in her home, vaguely dreading a fresh calamity, 
 was still more terrible. No sooner had the 
@@ -1878,7 +1762,7 @@ were saying. Her mind travelled far away
 from the spot. She was thinking that she did 
 not, out of shyness, embrace him when he had 
 wished it, nor could she give him any food 
-when he had asked her for it. Alas! his last 
+when he had asked her for it. Alas 1 his last 
 trifling requests had not been granted to him. 
 Her heart broke with remorse. She thought 
 indeed that she was an unlucky wretch, or else 
@@ -1937,7 +1821,7 @@ resolve. But she remained seated on the raft
 motionless. Maddened with grief and with 
 her person covered with dust, Sanaka came 
 weeping to the banks of the river and cried : 
-'Come, my unfortunate girl. Let us go home;
+* Come, my unfortunate girl. Let us go home; 
 I shall try to forget my misfortune in your 
 company ! On the marriage day, observing the 
 usual rites, you fasted; come my poor girl to take 
@@ -1961,7 +1845,7 @@ Champaknagar will respect the wife of their
 prince as their mother. Pray do not leave us.' 
 Sanaka who was still crying aloud, said : 'Oh 
 my chaste Savitri, do return home to console 
-me in my affliction.' People came from distant
+me in my affliction.'* People came from distant 
 places to behold her and as the raft moved on 
 slowly, they whispered among themselves, 'We 
 have read of Sita and Savitri in our holy books, 
@@ -1998,7 +1882,7 @@ away with a corpse. For a long time after
 that, no one could describe the scene without 
 being moved to tears, and the Gangoor on which 
 this supreme act of loving devotion had been 
-performed became to those who lived on its
+performed* became to those who lived on its 
 banks, holy as the mother Ganges herself. 
 People gathered dust from its banks --- the dust 
 trodden by Behula--- and kept it in their temples 
@@ -2084,7 +1968,7 @@ those mountainous regions to reverberate.
 
 vn 
 
-THE news of the calamity had found its 
+1[HE news of the calamity had found its 
 
 way to Nichhaninagar, but it was kept from 
 Saibene and the members of his family. Strange 
@@ -2154,7 +2038,7 @@ cruel are the inhabitants of Champaknagar I
 We shall never allow you to go there 
 again.' 
 
-Behula shook her head. She said : 'If I 
+Behula shook her head. She said : 'If 1 
 can ever restore my husband to life, I shall go 
 back, but otherwise his lot and mine are so 
 bound up that they will never be severed.' 
@@ -2164,7 +2048,7 @@ terrible sight. Harisadhu said again : 'Come
 home, you will be installed there as the guiding 
 angel. You are the darling of our mother --- our 
 only sister. Though you are not permitted to 
-wear the shell bracelets of a bride, we shall 
+wear tlie ^hell bracelets of a bride, we shall 
 adorn you in our brotherly love; in the place 
 
 
@@ -2328,7 +2212,7 @@ should be drifting on the river with a bleached
 skeleton by her. 
 
 
-AFTER six months' drifting, all that 
+^FTER six months' drifting, all that 
 remained of Lakshmindra was a few 
 bones, whilst Behula, worn by sufferings, was 
 reduced to a living skeleton. The exquisite and 
@@ -2459,7 +2343,7 @@ bear the pangs of separation from her ? 'Come
 home, my darling, you are the queen of my 
 house,' sobbed she again and again and said . 
 
-'Who has ever restored life to the dead? Oh, T
+* Who has ever restored life to the dead ? Oh, T 
 am dying for thee --- save me from the jaws of 
 death,' and then she seemed to come up to touch 
 her. Tears ran down Behula's cheeks and she 
@@ -2579,7 +2463,7 @@ deeply, and each tear she shed told a tale of
 the unspeakable sufferings she had endured. 
 
 Neta led Behula to the court of gods 
-where Indra --- the king of the immortals --- was 
+vvhere Indra --- the king of the immortals --- was 
 seated, with a crown, as bright as the sun, placed 
 on his head, and with garlands of fresh hea- 
 venly flowers round his neck. His thousand 
@@ -2648,11 +2532,11 @@ of her suspense, which drew forth tears from
 the divine spectators. The sweetness of her 
 smile, saddened by the trials she had gone 
 through, excited the same feeling of pity in 
-their hearts. The dancing of Rambha, Tilottama, 
-Menaka Urvasi and other heavenly nymphs 
+their hearts. The dancing of Ramhha, Tilottama, 
+Menaka^ Uwasiy and other heavenly nymphs 
 was not to be compared with Behula's. Theirs 
 
-was dazzling and splendid, but could give 
+^vas dazzling and splendid, but could give 
 only transient delight, whilst Behula's was 
 altogether different; it stirred the soul, and 
 had an elevating influence even on her divine 
@@ -2673,9 +2557,9 @@ now demanded in the divine court. She had
 already promised the gods that she would restore 
 Lakshmindra to life. Neta had heard this, 
 and had assured Behula of it. Would the 
-goddess now break her promise ? The Dikpalas 
+goddess now break her promise ? The Dikpalas^- 
 began to seek the goddess. The Moon's sight 
-failed her in day time, and even at night her
+Tailed her in day time, and even at night her 
 
 
 Presiding lords of the ten directions, viz , East, South-East, South, 
@@ -2779,7 +2663,7 @@ neither wear shell-bracelets, nor have they
 the lucky red marks; they live like ascetics; how 
 difficult and painful it will be for me to taste 
 happiness side by side with my six sisters- in- 
-law, all in mourning; pray goddess, restore 
+law, all in n^ourning; pray goddess, restore 
 my husband's six brothers to life/ 
 
 Sridhara, Chand's eldest son, who was 
@@ -2826,9 +2710,9 @@ the great god.
 
 X 
 
-BEHULA now started home with her hus- 
+gEHULA now started home with her hus- 
 band in one ship, the brothers following 
-in the others. The fragrant petals of the Ketaki 
+in the others. The fragrant petals of the Ketai* 
 flowers, blown by the wind, gently touched the 
 
 
@@ -2845,7 +2729,7 @@ say to her, when death silenced him, and asked
 him if he remembered what it was he had 
 wished to say. 
 
-'Your eyes called me to you and I placed
+*Your eyes called me to you and I placed 
 my ear to your lips, but you could not speak; 
 death then fixed your gaze also, but, by a 
 supreme efiort, you seemed to free yourself 
@@ -2909,7 +2793,7 @@ husband and her brothers-in-law, and took a
 portion herself. They then left Champatola 
 and approached Nichhaninagar and she im- 
 plored her husband to allow her to pay a short 
-visit to her father's home. 'As you desire,'
+visit to her father's home. * As you desire,' 
 her husband replied, 'but let us go together in 
 disguise,' She was delighted at the idea, and, 
 putting on an ochre-coloured cloth, covered her- 
@@ -3038,7 +2922,7 @@ ladies examined the fan, they were astonished
 to find on it the portraits of all the members 
 of their family. On being asked who she was, 
 Behula replied, keeping up her pretence : 
-'My name is Behula Domini, my father's
+* My name is Behula Domini, my father's 
 name is Saidome, my father-in-law's is Chand- 
 dome, and my husband's is Lakshmidome.' 
 At the mention of these familiar names, though 
@@ -3068,7 +2952,7 @@ after the terrible and wonderful experiences she
 had gone through, that she was entreating her to 
 tell her if she really was the same. Thereupon 
 Behula said again : 'We are Dome by caste and 
-we earn our living by selling wicker-baskets.'
+we earn our living by selling wicker- baskets * 
 But the beautiful face of the supposed Domini 
 was unmistakable; it was that sweet face she 
 had known for a short time only, but which left 
@@ -3104,7 +2988,7 @@ you hither to me.'
 XI 
 
 
-CHAND Sadagar, who went to the Sonthali 
+^HAND Sadagar, who went to the Sonthali 
 hills as soon as the report of the arrival 
 of his sons and Behula reached him, was now 
 addressing his god in the following strain : 
@@ -3114,7 +2998,7 @@ when, on the occasion of the churning of the
 ocean,® the gods carried away Amrita, the 
 
 
-'The Churning of the Ocean is described as follows:
+* The Churning of the Ocean is described as follows : 
 
 The sage Durvasa offered a garland of heavenly flowers to the god 
 Indra, who hung it on the tusks of his great elephant; this angered the 
@@ -3161,7 +3045,7 @@ came and drank the poison, thereby saving the universe from impending
 destruction. 
 
 There are also other reasons given for this joint enterprise of the 
-gods and demons, which need not be mentioned here,  
+gods and demons, which need not be mentioned here, ^ 
 
 
 
@@ -3175,7 +3059,7 @@ the whole universe and when the gods dared
 not extend their hospitality to her for fear of 
 calumny, thou then, in thy infinite mercy and 
 kindness, fearless of everything, took her up on 
-thy head,' and the gods have ever admired thee 
+thy head,* and the gods have ever admired thee 
 for this noble act. 
 
 'O ! the blue- throated one, thou hast dis- 
@@ -3186,7 +3070,7 @@ Kuvera, the god of wealth, is thy appointed
 treasurer, but throughout all these ages 
 
 
-'The conception of Siva with the River Ganges (Ganga) flowing
+* The conception of Siva with the River Ganges (Ganga) flowing 
 down from beneath his locks is found in some of the Puranas. 
 
 Presumably the grave and sombre-looking mountains--- the Hima- 
@@ -3265,7 +3149,7 @@ No Religion have I, no salvation.
 
 No wealth, no passion. 
 
-But knowledge absolute, joy absolute, 
+But knowlege absolute, joy absolute, 
 
 I am He, I am He. 
 
@@ -3299,7 +3183,7 @@ mind from all worldly longings; still he could
 not repress his joy at the news of the return of 
 his sons and Behula to Champaknagar, though 
 he knew already that unless he offered puja to 
-Manasa Devi they would all depart. 'What
+Manasa Devi they would all depart. * What 
 would be,' he thought, 'the condition of my 
 poor wife, should that happen ?' And he became 
 pensive. The more he tried to hold fast 
@@ -3468,7 +3352,7 @@ manifestation of Siva's power in the world, and
 you will be free from her influence once and for 
 all. You think now that you have found atone- 
 ment when you are but your unregenerated 
-self.' 
+^self.' 
 
 
 
@@ -3580,7 +3464,7 @@ Devi.'
 
 XII 
 
-Day by day Chand, now a changed man, 
+I^Y and by Chand, now a changed man, 
 began to long for the society of his wife 
 and children. On the banks of the Gangoor he 
 saw great crowds of people and Sanaka 
@@ -3597,8 +3481,8 @@ eyes when he noticed on his daughter-in-law
 the marks that distinguished the great god him- 
 self. In the divine loveliness of her appearance, 
 in the spirit of her self-sacrifice, in her tears, in 
-her voice, and in her every movement he found 
-reflection as if it was of the great god's piety; 
+&er voice, and in her every movement he found 
+l^refiection as if it was of the great god's piety; 
 
 
 
@@ -3616,7 +3500,7 @@ away never to return ? It is through unheard-
 of difficulties that we have come back to you; 
 without the help of Manasa Devi it could never 
 have been accomplished, and if we do not pay 
-homage to her we shall not be able to remain 
+homage to her we shall not be able to remain^ 
 Pray, do not be cruel to your children.' 
 
 The whole crowd waited in painful 
@@ -3752,7 +3636,7 @@ built of combustible materials to which
 ve shall set fire. Ramchandra, a son of 
 Dasaratha, king of Ayodhya, tested the 
 fidelity of his wife Sita in that manner. 
-Secondly, let us subject her to impalement; 
+^''.condly, let us subject her to impalement; 
 P njabati, the wife of Kama Sen, king of 
 Mayna, offered herself to die in that manner 
 praying for the boon of a son. Thirdly, let 
@@ -3780,35 +3664,35 @@ fierce resentment that burnt within him.
 When Behula came to know of what was 
 being said about her in the assembly of her 
 father-in-law's kinsmen, she came out from the 
-interior of the palace and presented herself 
+interior of the palace and presented herself^ 
 before them. She respectfully saluted the' 
 assembly and said : 'I prayed for, and have got 
 back, my husband's life. My desire has been 
 satisfied. I understand you wish me to be 
 driven away from this place; very well, I shall 
 go away of my own accord; there is no need 
-of subjecting me to any trial.'
+of subjecting me to any triaL' 
 
 
 Saying this she fell to the ground like 
-a flower and when people drew near and 
-examined her, they found she was dead! The 
-zealots were confounded and hurried away like 
+. i^^fiower» and when people drew near and 
+/jsamined her, they found she was dead I The. 
+.j,'^/ealots were confounded and hurried away like 
 men fearing for their lives, and those who loved 
-Behula and welcomed her in their midst again
-felt inexpressible grief at this new sorrow-
+Behula and welcomed her in their midst again. 
+,felt inexpressible grief at this new sorrow- 
 brought upon them by the zealots and hypo- 
 crites who had spoken those vile things about 
 her. 
 
 But the girl who had been through such 
-sufferings to win back her husband belonged 
+suflerings to win back her husband belonged 
 to the immortals, and suddenly a flash of 
 lightning was seen descending from the skies 
 upon the lifeless body her spirit had just left, 
-and soon after wards the assembly were struck 
+and soon after vvards the assembly were struck 
 with awe as they saw Behula and Lakshmindra 
-disappearing in the azure, on their way to
+disappearing in the azure, on their way tO'
 heaven, with their heads aglow tvith a halo 
 that belonged to the gods. 
 
