@@ -6,7 +6,7 @@
 
 ## By Capt. J. W. Petavel, R. E., (Retired),
 
-### _Lecturer on the Poverty Problem, Calcutta University, Principal Kaimhavar Polytechnic Institute, Author of 'Christianity and Progress,' 'A Coming Revolution,' 'The Other Great Illusion,' etc._
+### _Lecturer on the Poverty Problem, Calcutta University, Principal Kasimbazar Polytechnic Institute, Author of 'Christianity and Progress,' 'A Coming Revolution,' 'The Other Great Illusion,' etc._
 
 ### And Kiran Chandra Sen.
 
@@ -86,492 +86,86 @@ This is no place for sociological and still less for political opinions, even if
 
 But in connection with this question, there are things to be said that are of such extraordinary interest and hopefulness, and so wholly uncontroversial, that every place is right for them, and very certainly this one is.
 
-All agree now-a-da3rs that, somehow 
-or other, how exactly no prudent man will 
-attempt to foretell, we shall have to adopt more 
+All agree now-a-days that, somehow or other, how exactly no prudent man will attempt to foretell, we shall have to adopt more co-operative systems of working. Perhaps we should be stating the position better by saying that our entire progress has been in the direction of greater co-ordination, which, of course, is co-operation under another name, and we have every reason to anticipate more rapid progress in that direction in the near future. This will give India her chance in every way and will demand of her that she shall preserve her traditional ideas and not change them.
 
-co-operative systems of working. Perhaps we 
-should be stating the position belter by saying 
-that our entire progress has been in the direction 
-of greater co-ordination, which, of course, is 
-co-operation under another name, and we have 
-every reason to anticipate more rapid progress 
-in that direction in the near future. This will 
-give India her chance in every way and will 
-demand of her that she shall preserve her 
-traditional ideas and not change them. 
+There, then, is the answer to the question what we have to do in fellowship with India. The competitive system of the West has not given good results and the Western people are thinking now of retracing their steps, to some extent at least. For our own good, as much as for India's, we have to join hands with her and work together for a more rational and humane industrial system, in which she may be our equal and indeed perhaps our leader.
 
-There, then, is the answer to the question 
-what we have to do in fellowship with India. 
-The competitive system of the West has not given 
-good results and the Western people are thinking 
-now of retracing their steps, to some extent at 
-least. For our own good, as much as for 
-India's, we have to join hands with her and 
-work together for a more rational and humane 
-industrial system, in which she may be our 
-equal and indeed perhaps our leader. 
+India at all events will be as much at home in the economic system we now hope for as she is a stranger to the competitive system in which the people of the keener and necessarily more energetic Western races must in many cases have the better of her.
 
-India at all events will be as much at 
-home in the economic system we now hope 
-for as she is a stranger to the competitive 
-system in which the people of the keener and 
-necessarily more energetic Western races must 
-in many cases have the better of her. 
+A co-operative system is at least not entirely divorced from idealism, and demands the particularly Indian form of public spiritedness expressed in the caste system, by which each individual has his place of utility to the whole community.
 
-A co-operative system is at least not 
-entirely divorced from idealism, and demands 
-the particularly Indian form of public spirited- 
-ness expressed in the caste system, by which 
-each individual has his place of utility to the 
-whole community. 
+But now does all this mean anything that is tangible? What answer could be given to the question I asked just now as to what each of us can do to move things in this direction favourable to India?
 
-But now does all this mean anything that 
-is tangible ? What answer could be given to 
-the question I asked just now as to what each 
-of us can do to move things in this direction 
-favourable to India ? 
+We have learnt by bitter experience that human prejudices and passions stand fatally in the way of any reform, and impose severe limitations upon its progress.
 
-We have learnt by bitter experience 
-that human prejudices and passions stand 
-fatally in the way of any reform, and impose 
-severe limitations upon its progress. 
+But it is a fact, again, that an immense new hope has arisen recently from improved modern methods having rendered possible the utilization of unskilled labour, and even of the labour of children, when well organised and equipped. This opens up wonderful possibilities, and among them, very hopefully indeed, that of organising the children in co-operative productive organizations, and solving in that way the problem of popular education, even for the poorest countries, and we might say in one sense, specially for them, and nothing could be more hopeful for India than that.
 
-But it is a fact, again, that an immense new 
-hope has arisen recently from improved modern 
-methods having rendered possible the utiliza- 
-tion of unskilled labour, and even of the labour 
-of children, when well organised and equipped. 
-This opens up wonderful possibilities, and 
-among them, very hopefully indeed, that of 
-organising the children in co-operative produc- 
-tive organizations, and solving in that way 
-the problem of p' pulpr educ.ation, even for the 
-poorest ■ i :i ,, ciJ we might say in one 
-5ense, specially for them, and nothing could be 
-more hopeful for India than that. 
+Schools on that principle would indeed be a modern reproduction of the old Indian _Gurukula_ which would be microcosms of co-operation, to lead to its general extension.
 
-Schools on that principle would indeed 
-be a modern reproduction of the old Indian 
-Gurukula which would be microcosms of co- 
-operationy to lead to its general extension. 
+Now in this connection I shall confine myself to mentioning, as another great fact, that, following on this plan having been long and carefully studied in Calcutta University, an appeal* has just been issued asking for funds to make a practical start in this direction.
 
-Now in this connection I shall confine 
-myself to mentioning, as another great 
-fact, that, following on this plan having 
-been long and carefully studied in Calcutta 
-University, an appeal has just been issued 
-The appeal is supported by Rabindranath Tagore, by 
-the Vice-Chancellor of the University of Calcutta, the Hon'ble 
-Justice Sir Asutosh Mookerjee, Kt, the Maharajah of 
-bazar and a hundred very representative ciliz'n? iud'.aaig the 
-famous scientist, the Dean of the Faculty of Science of the 
-University, Sir Prafulla Chandra Ray, Kt. (See the Times, Edu- 
-lational Supplement, 6th and T3th of May, 1922). 
+*) The appeal is supported by Rabindranath Tagore, by the Vice-Chancellor of the University of Calcutta, the Hon'ble Justice Sir Asutosh Mookerjee, Kt., the Maharajah of Kasimbazar and a hundred very representative citizens including the famous scientist, the Dean of the Faculty of Science of the University, Sir Prafulla Chandra Ray, Kt. (See _the Times, Educational Supplement_, 6th and 13th of May, 1922).  
+The following extracts from the appeal will show at all events that those who have issued it, encouraged by many of the most eminent economists of the world, have faith in a better future for India along these lines of economic co-operation:---  
+The genius of the people of India not lying in the direction of great organisation, the age of big factories has, in many cases, brought only a fatal competition to bear on her indigenous industries.  
+But the feeling has long forced itself upon all thoughtful people that there must be a way of using modern improved methods in agriculture and in industry, suitable to India, and that will enable her to benefit by progress instead of suffering by it.  
+Quite properly, then, India's premier University has made a special study of the applications of improved methods to Indian's needs, and specially for solution of her poverty problem --- referring to Calcutta University Poverty Problem Study.  
+There is, not only a clearly indicated plan of advance for India but also dear steps leading to its realisation, and steps that are, from the very first, hopeful.  
+The appeal concludes:---  
+It will be seen, then, that it is for no ordinary work of charity that the undersigned are appealing. It is for the means of taking the first step in the application of a comprehensive plan to relieve poverty that has been studied by the greatest university of one of the poorest countries, and submitted to eminent authorities in every part of the world, with entirely encouraging results a plan to _use improved methods in ways suitable to the conditions and requirements of that country_, to save its people from the poverty from which they now suffer through competition with the highly organised industries of the West.  
+There is now a great band of willing pioneers, ready to make any sacrifice if only they can show their fellow countrymen some way of escape from their present misery, and put their country on a clear road to _freedom_ via _economic emancipation, which seems the surest way_.  
+If help is forthcoming now, it will be possible to put their energies to this constructive work, which may do enormous good not only to India but to other countries also by the example it will give and very specially to the British Empire, that also has both vast undeveloped resources, and unemployed people. But if the money is not forthcoming, and they are left without constructive programme, there is no knowing what disaster their misguided zeal may bring upon one of the most populous countries of the world.
 
-The following extracts from the appeal will show at all 
-events that those who have issued it, encouraged by many of 
-the most eminent economists of the world, have faith in a 
-better future for India along these lines of economic co- 
-operation:--- 
+What concerns us here is the importance of the modern tendency towards co-operative working in the connection of India's future with her past, but I am mentioning this appeal so strong in its significance as to the hopefulness of finding a way. There is not only a horizon of hope but a clear road to it, and those we look to for guidance are already now directing their gaze along it. To state it all in a few words: modem methods in agriculture and industry are so immensely superior to those commonly used in India, that if children in the schools were taught to work with them, they would very soon be able to produce as much in a few hours in the school industries as they would in the whole day in the family holding or workshops; education might thus be made in a true way self-supporting, the children producing articles for their homes, and the co-operative educational organisation would form, in every way, the easiest and most natural stepping-stone to an organisation of the kind, that, spreading throughout the whole country, could revive the ancient economic system of India in a modernised form.* Many of those who know India best can hardly conceive how she could establish a stable government under present conditions, but there seems to be hope that she could do it if she had a suitable economic system; under this one payments practically in kind might to a great extent take the place of money transactions, in government as well as private business simplifying many things. Co-operation is also the only known solution for the problem of unemployment among people of the upper castes, and of poverty among the peasant with too little land.
 
-The genius of the people of India not lying in the direction of 
-great organisation, the age of big factories has, in y Cases, brought f 
-•niy a fatal competition to bear on her indigenous industries. 
+*) See, _Report of the Calcutta University Commission_, Vol. 7., p. 18, and the publications of the Calcutta University Poverty Problem Study.
 
-But the feeling has long forced itself upon' all thoughtful people 
-that there must be a way of using modern improved methods in agricul- 
-ture and in industry, suitable to India, and that witl enable her to 
-benefit by progress instead of suffering by it. 
+India, by giving this lead, might render eminent service to the world. _Ex oriente lux._
 
-asking for funds to make a practical start in 
-this direction. 
+After this digression, which I hope the pressing importance of the subject will fully excuse, I will conclude now with a few remarks about the history of this legend, the "Pilgrim's Progress" of India, and about this endeavour to give it in English. The compiler of the short, but very popular Bengali rendering of which this book gives a translation, Rai Dinesh Chandra Sen, Bahadur, B. A., D. Litt., known mostly for his monumental work 'The History of the Bengali Language and Literature,' holds that the legend may have originated in the 10th or the 11th century of the Christian era, and in any case, we have a manuscript of it by Haridutta who lived in the 12th century. The most popular poets of the Manasa cult are Narayan Deva of Mymensingh and Bijay Gupta of Barisal. Ketaka Das Kshemananda of Western Bengal wrote a poem on Manasa Devi in the 16th Century, which is shorter than those of the other poets, but remarkable for its tender pathos in describing the tragic scenes, unsurpassed perhaps by any other poets of the Manasa-Behula legend. Very many others of more or less distinction contributed to this literature, and among them Gangadas and Sashthibar of the district of Dacca, Baidya Jagannath, Bansidas, and Chandravati of Mymensingh must not pass unnoticed. Bansidas composed his poem towards the end of the 15th century, with the help of his gifted daughter Chandravati, whose Bengali recension of the Ramayana is popular in her district down to the present day. Dr. Sen in his 'History of Bengali Language and Literature' mentions by name no less then sixty poets living at various periods who wrote voluminously on this legend, and says that recent researches have revealed a great many more.
 
-What concerns us here is the importance 
-of the modern tendency towards co-operative 
+My young friend Mr. Kiran Chandra Sen translated the legend and I took it up from his translation and edited it with him. Every one knows the Italian saying "_Traduttore traditore._" We do not hope to have done full justice to the beautiful Indian legend, so ably presented in Bengali, by Dr. Sen. For my own part, I have done my work of editing with a light hand.
 
-Quite properly, then, India's premier University has made a special 
-study of the applications of improved methods to Indians needs, and 
-specially for solution of her poverty problem --- referring to Calcutta 
-University Poverty Problem Study. 
+Mythological lore has its peculiar charms and also its quaint inconsistencies. I have, on the whole, left the latter for the reader to explain and reconcile in whatever way he may like best.
 
-There is, not only a clearl}- indicated plan of advance for India 
-but also dear steps leading to its realisation, and steps that are, from the 
-very first, hopeful. 
+I must mention also that I have given my share of the profit that may accrue from the publication of this little volume to the Calcutta University Poverty-Problem Study Fund, which was established to propagate knowledge of the facts I have spoken of above. I hope this statement and what it implies will help the indulgent reader to forgive me if I have given more detail than he would have asked for in this introduction, in speaking of the splendid prospects we now see of India becoming a leader and not a mere imitator.
 
-The appeal concludes. --- 
+Perhaps I may be forgiven also for saying that I hope that this may induce others to do something to support this effort to help India, now at the parting of the ways, to go towards peaceful progress along traditional lines, instead of allowing some of the worst manifestations of the modern spirit to lead her in the direction of dangerous social doctrines. The action Calcutta University has taken to help this effort, at this time of crisis in the country, is unique in the history of any university, and deserves the most earnest attention of all people of goodwill throughout the world, and the plan it has taken up for study, under the guidance of its eminent Vice-Chancellor, Sir Asutosh Mukerjee, namely, in a few words, that of building up a great co-operative organisation of the young, to be the foundation --- both educationally and materially --- of a new and better economic system, has been declared, not in India alone, but throughout the world, to be the most hopeful of the possibilities that progress seems to have opened up to us. Therefore, when I say that there is a clear line of action for our sympathy with India to lead us along, I am not expressing a mere personal opinion.
 
-It will be seen, then, that it is for no ordinary work of chanty 
-that the undersigned are appealing. It is for the means of taking the 
-first step in the application of a comprehensive plan to relieve poverty , 
-that has been studied by the greatest university of one of the poorest 
-countries, and submitted to eminent authorities in every part of the 
-world, with entirely encouraging results a plan to use improved methods tr 
-Viays suitable to the conditions and requirements of that country ^ to save 
-its people from the poveity from which they now suffer through competi'* 
-tion with the highly organised industries of the West, 
+**J. W. Petavel.**  
+**Senate House, Calcutta,**  
+_The 20th April, 1922._
 
-There is now a great band of willing pioneers, ready to make any 
-sacrifice if only they can show their fellow countrymen some way of 
-escape from their present misery, and put their country -on a clear road 
-freedom vi^ economic emancipation, voMch seeins the surest way. 
+---
 
-If help is forthcoming now, it will be possible to put their energies 
-to this constructive work, which may do enormous good not only to 
-India but to other countries also by the example it will give and very 
-specially to the British Empire, that also has both vast undeveloped 
-resources, and unemployed people. But if the money is not forthcomingi 
-and they are left without constructive programme, there is no knowing 
-what disaster their misguided zeal may bring upon one of the most 
-populous countries of the world, 
+# Behula.
 
+## 1.
 
-working in the connection o£ India's future 
-with her past, but I am mentioning this appeal 
-so strong in its significance as to the hopefulness 
-of finding a way. There is not only a horizon 
-of hope but a clear road to it, and those we look 
-to for guidance are already now directing their 
-gaze along it. To state it all in a few words : 
-modem methods in agriculture and industry 
-are so immensely superior to those commonly 
-used in India, that if children in the schools 
-were taught to work with them, they would 
-very soon be able to produce as much in a 
-few hours in the school industries as they 
-would in the whole day in the family hold- 
-ing or workshops; education might thus be 
-made in a true way self-supporting, the 
-children producing articles for their homes, and 
-the co-operative educational organisation would 
-form, in every way, the easiest and most natural 
-stepping-stone to an organisation of the kind, 
-that, spreading throughout the whole country, 
-could revive the ancient economic system of 
-India in a modernised form.'"^ Many of those 
+Chand Sadagar, the merchant-prince, lord of the wealthy city of Champaknagar, was an ardent devotee of Siva; but it had been ordained by Siva himself that unless Chand worshipped the goddess Manasa, Queen of Snakes, she would have no permanent place in the shrines of men.
 
-^ See, Report of the Calcutta University Commission^ 
-Vol. VII, p, 1 8, and the publications of the Calcutta University 
-Poverty Problem Study. 
+That goddess, however, invoked by people who prayed for worldly gifts and material prosperity, was an object of abhorrence and contempt to the devotee of the God of the Ascetics. She was at her wits' end to know how to win homage from him.
 
-who know India best can hardly conceive how 
-she could establish a stable government under 
-present conditions, but there seems to be hope 
-that she could do it if she had a suitable 
-economic system; under this one payments 
-practically in kind might to a great extent 
-take the place of money transactions, in govern- 
-ment as well as private business simplif 3 dng 
-many things. Co-operation is also the only 
-known solution for the problem of unemploy- 
-ment among people of the upper castes, and 
-of poverty among the peasant with too little 
-land. 
+She could not send her snakes to strike terror in his heart, because he had a power called _Mahajnana_ which enabled him to make their bites harmless; and she had many difficulties to overcome before there was any possibility of making him yield. To deprive him of his _Mahajnana_, she visited him in the form of a beautiful woman, and set herself to captivate him by her charms. At last she succeeded, and the infatuated merchant-prince, failing to recognize his enemy appearing in this human form, surrendered to her his power, and she vanished in the sky like a streak of lightning. The next obstacle in her way was the great skill of Chand's friend, a physician, of the name of Sankar Garuri, who healed Chand's sons whenever one of her serpents bit them. The goddess tried long in vain to win the physician, but, failing to do that, succeeded in the end in taking his life.
 
-India, by giving this lead, might render 
-eminent service to the world. Ex oriente lux. 
+At last now Chand was in her power. Within a year from that time his six sons, one after the other, were bitten by snakes and died. His wife Sanaka, in her terrible grief, bathed his feet with tears every day, imploring him to give way to the goddess; his sons' young widows often cast entreating eyes on their father-in-law and tried in vain to make him relent. The whole household seemed to be begging their lord to desist from this wilfulness which could but bring dire calamity upon them. The old servant Nera went about his duties, wiping the tears from his eyes, and often falling at his master's feet in uncontrollable grief. Chand's friends from far and near entreated him to abandon the foolish contest with the goddess. His magnificent palace, once favoured by Lakshmi, the deity of wealth, and resounding with the merry laughter of children, was now gloomy as a cremation ground. But he was unmoved. With a heart broken with sorrow, he would knit his brow, and, carrying a stick of _hintal_ wood in his hand, vow nothing but hatred of Manasa Devi for all the evil, she had brought upon him.
 
-After this digression, which 1 hope the 
-pressing importance of the subject will fully 
-excuse, I will conclude now with a few 
-remarks about the history of this legend, the 
-"Pilgrim's Progress” of India, and about 
-this endeavour to give it in English. The 
-compiler of the short, but very popular Bengali 
-rendering of which this book gives a transla 
-tion, Rai Dinesh Chandra Sen, Bahadur, B.A., 
-DXitt., known mostly for his monumental 
-work 'The History of the Bengali Language and 
+It was impossible for him to remain in a home so smitten, and with ceaseless reproaches of his friends and relations to add to his woes; he would fain get away, even for a time, from these surroundings, and so made ready to sail for foreign lands to trade. He filled his seven great ships with valuable cargoes and manned them with skilled sailors from Chittagong, and the news of his departure was proclaimed throughout the city by beat of drum. The ship in which he himself was to sail was the _Madhukara_ --- which means the bee --- the largest and most beautiful of the whole fleet.
 
+But whilst the ships carried her husband away to the great rivers, Sanaka lay crushed with grief in the palace. The little strength which remained in her to serve her husband seemed now to have forsaken her and her sorrows overwhelmed her.
 
-Literature,' holds that the legend may have 
-originated in the loth or the nth century of 
-the Christian era, and in any case, we have a 
-manuscript of it by Haridutta who lived in 
-the i2th century. The most popular poets of 
-the Manasa cult are Narayan Deva of Mymen- 
-singh and Bijay Gupta of Barisal. Ketaka 
-Das Kshemananda of Western Bengal wrote 
-a poem on Manasa Devi in the i6th Century, 
-which is shorter than those of the other poets, 
-but remarkable for its tender pathos in 
-describing the tragic scenes, unsurpassed 
-perhaps by any other poets of the Manasa- 
-Behula legend. Very many others of more 
-or less distinction contributed to this literature, 
-and among them Gangadas and Sashthibar 
-of the district of Dacca, Baidya Jagannath, 
-Bansidas, and Chandravati of Mymensingh 
-must not pass unnoticed. Bansidas composed 
-his poem towards the end of the 15th century, 
-with the help of his gifted daughter Chandra- 
-vati, whose Bengali recension of the Ramayana 
-is popular in her district down to the present day. 
-Dr. Sen in his 'History of Bengali Language 
-and Literature' mentions by name no less then 
-sixty poets living at various periods who wrote 
+In the whirling waters of the Kalidaha the ships encountered great dangers, and the goddess raised a violent storm, so that the rapids struck terror into the sailors' hearts, and soon they found their fears only too well justified, for the ships began to sink; a cyclone blew off their decks, and they were swamped. But Chand alone managed to escape death.
 
+Chand, thrown into the water, prepared himself for death, repeatedly uttering the name of Siva. But as by Siva's decree, Manasa Devi was to find no new worshippers among men if Chand perished, the goddess threw down before him the _Padma_ --- the great lotus --- with open petals which was her seat. Chand, seeing it floating on the water, stretched out his hand to seize it, but suddenly remembering that _Padma_ was one of the names of Manasa, withdrew his hand again in abhorrence.
 
-voluminously on this legend, and says that 
-recent researches have revealed a great many 
-more. 
+After a long struggle he managed to reach the shore, now a beggar; he picked up a few rags from a cremation ground close by to cover his nakedness, and entered a neighbouring city. There he found that good fortune had brought him to the home of an old friend of his childhood, of the name of Chandraketu, now a wealthy merchant, to whom he dragged himself, faint with hunger and overcome with fatigue.
 
-My young friend Mr. Kiran Chandra Sen 
-translated the legend and I took it up from his 
-translation and edited it with him. Every 
-one knows the Italian saying "TraduUove 
-tmditoYk,.” We do not hope to have done full 
-justice to the beautiful Indian legend, so ably 
-presented in Bengali, by Dr. Sen. For my own 
-part, I have done my work of editing with a 
-light hand. 
+Chandraketu was unspeakably shocked at the terrible plight in which he saw his old friend; he ordered his servants to bring everything necessary to clean and clothe him decently, whilst he himself superintended the prompt preparation of a sumptuous meal. He then led his friend to the dining hall, and, seated by his side, whilst the servants were hastily bringing the dishes, entreated him to make peace with the goddess. In the course of a discussion that followed, the merchant found that his friend was one of those who had already learnt to pay homage to the Queen of Snakes, and that he had in his house a temple dedicated to her. This irritated him so much that without touching a morsel of food he scornfully left the house and throwing aside the clothes given to him by his friend resumed his rags; refusing even to reciprocate the cordial feeling of Chandraketu, he addressed Manasa Devi and said: 'Live by playing on fools --- _Kani_.' _Kani, i. e._, the one-eyed woman, was among the many abusive names Chand used towards her.
 
-Mythological lore has its peculiar charms 
-and also its quaint inconsistencies. I have, 
-on the whole, left the latter for the reader to 
-explain and reconcile in whatever way he may 
-like best. 
+To save himself from starvation he then begged for alms of the villagers. Keeping the grains he received in a secure place, he went, like a pious Hindu, to take his bath in a neighbouring pond, before eating. But whilst he was bathing, Manasa Devi sent a great mouse to eat up all the corn, so that when he came back not a grain was left. He looked up angrily to heaven and addressing Manasa Devi again in a subdued voice said: 'My six sons are dead and I have borne it, hunger will not kill me --- rest assured.'
 
-I must mention also that I have given 
-my share of the profit that may accrue from 
-the publication of this little volume to the 
-Calcutta University Poverty- Problem Study 
-Fund, which was established to propagate 
-knowledge of the facts I have spoken of above. 
+The merchant-prince, who had at one time entertained his friends with rich dishes, was reduced now to satisfying his hunger by eating plantain-skins. After a while, he met some wood-cutters on their way to the forest, who, out of pity for him, suggested his earning his livelihood by cutting wood and selling it in the market. Almost naked, clad only in rags, but shining like molten gold, and with a perfect tranquillity reigning on his countenance, he then looked like his god Siva.
 
-I hope this statement and what it implies will 
-help the indulgent reader to forgive me if 
-I have given more detail than he would have 
-
-asked for in this introduction, in speaking 
-of the splendid prospects we now see of 
-India becoming a leader and not a mere 
-imitator. 
-
-Perhaps I may be forgiven also for saying 
-that I hope that this may induce others to 
-do something to support this effort to help 
-India, now at the parting of the ways, to 
-go towards peaceful progress along tradi- 
-tional lines, instead of allowing some of the 
-worst manifestations of the modern spirit to 
-lead her in the direction of dangerous social 
-doctrines. The action Calcutta University has 
-taken to help this effort, at this time of crisis 
-in the country, is unique in the history of any 
-university, and deserves the most earnest atten- 
-tion of all people of goodwill throughout the 
-world, and the plan it has taken up for study, 
-under the guidance of its eminent Vice-Chan- 
-cellor, Sir Asutosh Mukerjee, namely, in a few 
-words, that of building up a great co-operative 
-organisation of the young, to be the foundation 
---- both educationally and materially --- of a new 
-and better economic system, has been declared, 
-not in India alone, but throughout the world, 
-to be the most hopeful of the possibilities that 
-
-progress seems to have opened up to us. There- 
-fore, when I say that there is a clear line of 
-action for our sympathy with India to lead 
-us along, 1 am not expressing a mere personal 
-opinion. 
-
-J. W. PETAVEL. 
-
-Senate House, Calcutta, 
-The 20th April, 1922. 
-
-BEHULA
-
-1\.
-
-CHAND SADAGAR, the merchant-prince, lord 
-of the wealthy city of Champaknagar, was 
-an ardent devotee of Siva; but it had been 
-ordained by Siva himself that unless Chand 
-worshipped the goddess Manasa, Queen of 
-Snakes, she would have no permanent place in 
-the shrines of men. 
-
-That goddess, however, invoked by people 
-who prayed for worldly 'gifts and material 
-prosperity, was an object of abhorrence and 
-contempt to the devotee of the' God of the 
-Ascetics. She ;was at her wits' end to know 
-I'ow to win homage from him. 
-
-She could not send her snakes [to strike 
-terror in his heart, because he had a power 
-called Mahajnam which enabled him to 
-
-make their bites harmless; and she had many 
-dilHculties to overcome before there was any 
-possibility of making him yield. To deprive 
-him of his Mahajnana, she visited him in the 
-form of a beautiful woman, and set herself 
-to captivate him by her charms. At last she 
-succeeded, and the infatuated merchant-prince, 
-failing to recognize his enemy appearing in tliis 
-human form, surrendered to her his power, 
-and she vanished in the sky like a streak of 
-lightning. The next obstacle in her way was 
-the great skill of Chand's friend, a physi- 
-cian, of the name of Sankar Garuri, who 
-healed Chand's sons whenever one of her 
-serpents bit them. The goddess tried long in 
-vain to win the physician, but, failing to do 
-that, succeeded in the end in taking his life. 
-
-At last now Chand was in her power. With- 
-in a year from that time his six sons, one after 
-the other, were bitten by snakes and died. His 
-wife Sanaka, in her terrible grief, bathed his 
-feet with tears every day, imploring him to give 
-way to the goddess; his sons' young widows 
-often cast entreating eyes on their father-in-law 
-and tried in vain to make him relent. The 
-whole household seemed to be begging their lord 
-
-lo desist from this wilfulness which could but 
-bring dire calamity upon them. The old servant 
-Nera went about his duties, wiping the tears 
-from his eyes, and often falling at his master's 
-feet in uncontrollable grief. Chand's friends 
-from far and near entreated him to abandon 
-the foolish ('ontest with the goddess. His 
-magnificent palace, once favoured by Lakshmi, 
-the deity of wealth, and resounding with the 
-merry laughter of children, was now gloomy 
-as a cremation ground. But he was unmoved. 
-With a heart broken with sorrow, he would 
-knit his brow, and, carrying a stick <■)£ kintal 
-wood in his hand, vow nothing but hatred 
-of Manasa Devi for all the evil, she had 
-brought upon him. 
-
-It was impossible for him to remain in a 
-home so smitten, and with ceaseless reproaches 
-of his friends and relations to add to his woes; 
-he would fain get away, even for a time, from 
-these surroundings, and so made ready to sail 
-for foreign lands to trade. He filled his seven 
-great ships with valuable cargoes and manned 
-them with skilled sailors from Chittagong, 
-and the news of his departure was proc- 
-laimed throughout the city by beat o; 
-
-
-drum. The ship in which he himself was to 
-sail was the Madhukara --- which means the 
-bee --- the largest and most beautiful of the 
-whole fleet. 
-
-But whilst the ships carried her husband 
-away to the great rivers, Sanaka lay crushed 
-with grief in the palace. The little strength 
-which remained in her to serve her husband 
-seemed now to have forsaken her and her 
-sorrows overwhelmed her. 
-
-In the whirling waters of the Kalidaha 
-the ships encountered great dangers, and the 
-goddess raised a violent storm, so that the 
-rapids struck terror into the sailors' hearts, and 
-soon they found their fears only too well 
-justified, for the ships began to sink; a cyclone 
-blew off their decks, and they were swamped. 
-But Chand alone managed to escape death. 
-
-Chand, thrown into the water, prepared 
-himself for death, repeatedly uttering the name 
-of Siva. But as by Siva's decree, Manasa Devi 
-was to find no new worshippers among men if 
-Chand perished, the goddess threw down before 
-him the Padma---tht great lotus--- with open 
-petals which was her seat. Chand, seeing it 
-
-floating on the water, stretched out his hand 
-to seize it, but suddenly remembering that 
-Padma was one of the names of Manasa, 
-withdrew his hand again in abhorrence. 
-
-After a long struggle he managed to reach 
-the shore, now a beggar; he picked up a 
-few rags from a cremation ground close by 
-to cover his nakedness, and entered a neigh- 
-bouring city. There he found that good 
-fortune had brought him to the home of an 
-old friend of his childhood, of the name of 
-Chandraketu, now a wealthy merchant, to 
-whom he dragged himself, faint with hunger 
-and overcome with fatigue. 
-
-Chandraketu was unspeakably shocked 
-at the terrible plight in which he saw his 
-old friend; he ordered his servants to bring 
-everything necessary to clean and clothe him 
-decently, whilst he himself superintended 
-the prompt preparation of a sumptuous 
-meal. He then led his friend to the dining 
-hall, and, seated by his side, whilst the 
-servants were hastily bringing the dishes, 
-entreated him to make peace with the goddess. 
-In the course of a discussion that followed, the 
-merchant found that his friend was one of 
-
-those who had already learnt to pay homage 
-to the Queen of Snakes, and that he had in his 
-house a temple dedicated to her. This irritated 
-him so much that without touching a morsel 
-of food he scornfully left the house and 
-throwing aside the clothes given to him b> 
-his friend resumed his rags; refusing even to 
-reciprocate the cordial feeling of Chandraketu, 
-he addressed Manasa Devi and said : * Live by 
-playing on fools --- Kant' Kant, t.e., the one- 
-eyed woman, was among the many abusive 
-names Chand used towards her. 
-
-To save himself from starvation he then 
-begged for alms of the villagers. Keeping the 
-grains he received in a secure place, he went, 
-like a pious Hindu, to take his bath In a neigh- 
-bouring pond, before eating. But whilst he 
-was bathing, Manasa Devi sent a great mouse 
-to eat up all the corn, so that when he came 
-back not a grain was left. He looked up 
-angrily to heaven and addressing Manasa Devi 
-again in a subdued voice said : 'My six sons 
-are dead and I have borne it, hunger will not 
-kill me --- rest assured.' 
-
-The merchant-prince, who.' had at one 
-time entertained his friends with rich dishes, 
-
-was reduced now to satisfying his hunger Ly 
-eatnig plantain-skins. After a while, he met 
-some wood-cutters on their way tn the 
-forfst, who, out of pity for him, suggested 
-hi.s earning his livelihood by cutting 
-wood and selling it in the market. Almost 
-naked, clad only in rags, but shining like 
-molten gold, and with a perfect tranquillity 
-reigning on his countenance, he then looked 
-like his god Siva. 
-
-Chand had good knowledge of the varieties 
-of wood. He selected sandal wood and made a 
-bundle of it and set out for the village market; 
-but the goddess would not allow him to carrj' 
-out his plans; at the behest of Manasa Devi, 
-Hanumana, the son of the Wind-God, placed 
-his toe unperceived on Chand's bundle and 
-made it so heavy that he could not carry it. 
-In whatever he attempted the goddess caused 
-him similarly to fail, and at last he was reduced 
-lo accepting the situation of a menial servant 
-in the house of a Brahmin. 
+Chand had good knowledge of the varieties of wood. He selected sandal wood and made a bundle of it and set out for the village market; but the goddess would not allow him to carry out his plans; at the behest of Manasa Devi, Hanumana, the son of the Wind-God, placed his toe unperceived on Chand's bundle and made it so heavy that he could not carry it. In whatever he attempted the goddess caused him similarly to fail, and at last he was reduced to accepting the situation of a menial servant in the house of a Brahmin.
 
 But here even the goddess pursued him. 
 His master sent him to pick out the weeds from 
@@ -2997,8 +2591,8 @@ an exalted being, and thought you had " no
 
 
 
-enmity nor anger,” and that from " greed and 
-illusion” you were free. Do you think, my 
+enmity nor anger," and that from " greed and 
+illusion" you were free. Do you think, my 
 friend, that in keeping up the dispute with the 
 goddess you are acting in accordance with those 
 lofty principles? Just answer me now. Do 
@@ -3087,9 +2681,9 @@ burnt to ashes, Sukadeva, the sage, was sur-
 prised to see him peacefully sitting on the banks 
 of a neighbouring river and said to him --- 
 " Oh king, do you not see that your capital 
-is being destroyed ? ” To this the monarch 
+is being destroyed ? " To this the monarch 
 replied calmly --- " Nothing that is mine is being 
-destroyed.” Now you, have you been able to 
+destroyed." Now you, have you been able to 
 face your disasters in such a dispassionate 
 
 
