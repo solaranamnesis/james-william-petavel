@@ -167,96 +167,19 @@ The merchant-prince, who had at one time entertained his friends with rich dishe
 
 Chand had good knowledge of the varieties of wood. He selected sandal wood and made a bundle of it and set out for the village market; but the goddess would not allow him to carry out his plans; at the behest of Manasa Devi, Hanumana, the son of the Wind-God, placed his toe unperceived on Chand's bundle and made it so heavy that he could not carry it. In whatever he attempted the goddess caused him similarly to fail, and at last he was reduced to accepting the situation of a menial servant in the house of a Brahmin.
 
-But here even the goddess pursued him. 
-His master sent him to pick out the weeds from 
-the paddy fields, but Manasa Devi cast a spell 
-upon him, which rendered him unable to 
+But here even the goddess pursued him. His master sent him to pick out the weeds from the paddy fields, but Manasa Devi cast a spell upon him, which rendered him unable to distinguish the paddy from the weeds, so that he plucked the plants instead, and was angrily dismissed by the Brahmin; he then began to wander about despondently in the forest, muttering bitter reproaches against Manasa. But again trouble was to come to him. By scaring birds away he disturbed some fowlers who were at work near-by; they abused him for a rogue, asking him what business he had there. Chand uttered not a word, but meekly bore their upbraidings, so that they took him for a fool and left him and, as his last and only consolation, he prayed again to his deity.
 
-distinguish the paddy from the weeds, so that 
-he plucked the plants instead, and was angrily 
-dismissed by the Brahmin; he then began to 
-wander about despondently in the forest, 
-muttering bitter reproaches against Manasa. But 
-again trouble was to come to him. By scaring 
-birds away he disturbed some fowlers who 
-were at work near-by; they abused him for a 
-rogue, asking him what business he had there. 
-Chand uttered not a word, but meekly bore 
-their upbraidings, so that they took him for a 
-fool and left him and, as his last and only 
-consolation, he prayed again to his deity. 
+It was then dusk. The soft rays of the setting sun lighted up the tops of the trees. The peasants rustic songs were heard echoing in the woods; and the darkness which had hitherto been confined to the forest, was beginning gradually to spread out till at last it would embrace the whole earth. Our hero, in his ragged dress, looked like a naked figure of gold, as he fixed his gaze to the sky, and said with folded palms: 'Oh Siva, your devotee expects nothing but content; he prays that his faith and reliance on thee may not be shaken and that he may not be allured by worldly prizes and lose his trust in thee.' In that lonely wood, the helpless merchant-prince, having been reduced to a state of the utmost destitution, shed only a few tears as a tribute of devotion at the feet of his divine lord --- the Siva.
 
-It was then dusk. The soft rays of the 
-setting sun lighted up the tops of the trees. 
-The peasants' rustic songs were heard echoing 
-in the woods; and the darkness which had 
-hitherto been confined to the forest, was 
-beginning gradually to spread out till at last 
-it would embrace the whole earth. Our hero, 
-in his ragged dress, looked like a naked figure 
-of gold, as he fixed his gaze to the sky, and 
-said with folded palms; 'Oh Siva, your 
-devotee expects nothing but content; he prays 
-that his faith and reliance on thee may not be 
-shaken and that he may not be allured by 
+## 2.
 
-worldly prizes and lose his trust in thee.' In 
-that lonely wood, the helpless merchant-prince, 
-having been reduced to a state of the utmost 
-destitution, shed only a few tears as a tribute 
-of devotion at the feet of his divine lord --- the 
-Siva. 
+At last after suffering the greatest possible hardships, Chand got back to his home, where his unhappy wife wept bitterly over her husband's wasted form. Her sorrows were greater still as she was told of the misfortune that had come upon him and of the loss of his men and of ships, including the beautiful _Madhukara_ and her gallant crew. Calamities always crowd in upon a family, deserted by Lakshmi, the goddess of fortune; and the loss of that beautiful ship seemed to Sanaka to be a sign that the goddess was leaving their house for ever; her scarlet-dyed foot-steps which only the devotees can see, grew faint in Sanaka's eyes. She wept piteously at all these terrible tidings of death and misfortune, and asked her husband again and again where their splendid ships and their skillful sailors were.
 
-AT LAST after sufEering the greatest possible 
-hardships, Chand got back to his home, 
-where his unhappy wife wept bitterly over her 
-husband's wasted form. Her sorrows were 
-greater still as she was told of the misfortune 
-that had come upon him and of the loss of his 
-men and of siiips, including the beautiful 
-Madhukara and her gallant crew. Calamities 
-always crowd in upon a family, deserted by 
-Lakshmi, the goddess of fortune; and the loss 
-of that beautiful ship seemed to Sanaka to be 
-a sign that the goddess was leaving their house 
-for ever; her scarlet -dyed foot- steps which only 
-the devotees can see, grew faint in Sanaka's 
-eyes. She wept piteously at all these terrible 
-tidings of death and misfortune, and asked her 
-husband again and again where their splendid 
-ships and their skillful sailors were. 
+Night and day her mind burnt in anguish; once she raised her tearful eyes heavenwards, and addressing Manasa Devi said: 'Our earnest attempts to inspire devotion for thee in my husband's heart have failed; send us some one, O divine mother, who may succeed in doing what seems impossible to us.'
 
-Night and day her mind burnt in anguish; 
-on^e she raised her tearful eyes heavenwards, 
-and addressing Manasa Devi said : 'Our 
-earnest attempts to inspire devotion for 
-thee in my husband's heart have failed; 
-send us some one, O divine mother, who 
-ma> succeed in doing wiiat seems impossible 
-to Its.' 
+But by and by the cheerful sounds of conch-shells, of gongs and of bells were heard again in the merchant's house. The neighbours cried out: 'A son is born to Sanaka; but will her headstrong lord sacrifice him as he has done the rest, by persisting in his insane quarrel with the goddess? But what a splendid baby! --- he is bright as the moon.'
 
-But by and by the cheerful sounds of conch- 
-slielis, of gongs and of bells were heard again 
-ill the merchant's house. The neighbours 
-cried out : * A son is born to Sanaka; but will 
-her headstrong lord sacrifice him as he has done 
-the rest, by persisting in his insane quarrel with 
-the goddess ? But what a splendid baby ! --- he is 
-bright as the moon.' 
-
-Just as the sea surges up at the rising of 
-the full moon, the grief-striken heart of Sanaka, 
-which had been depressed so long, overflowed 
-with affection at the sight of the babe's lovelv 
-face. A mother's joy heals up old wounds and 
-brings new rapture. But will this cherub son 
-be sacrificed also? --- This fear was always arising 
-in her mind but the new ecstasy that had 
-come to her drove it away again; notwith- 
-standing it all, however, a chill would often 
-
-come over her heart aad shrivel up her hopes 
-like grass before the flame. 
+Just as the sea surges up at the rising of the full moon, the grief-striken heart of Sanaka, which had been depressed so long, overflowed with affection at the sight of the babe's lovely face. A mother's joy heals up old wounds and brings new rapture. But will this cherub son be sacrificed also? --- This fear was always arising in her mind but the new ecstasy that had come to her drove it away again; notwithstanding it all, however, a chill would often come over her heart and shrivel up her hopes like grass before the flame.
 
 Haunted by a dread that the goddess 
 Lakshmi would abandon her home, she gave 
