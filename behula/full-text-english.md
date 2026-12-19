@@ -391,343 +391,57 @@ Then a mockery of another kind began; the clouds opened, unveiling the moon for 
 
 The bitter cold then made her shiver. The wind added to the inclemency of the weather, and, as it blew upon her half-denuded form, it cut her like a knife. In her suffering she now saw a handsome youth at a little distance, seated on a soft and warm couch and surrounded by every comfort, beckoning her to come to him. Behula shut her eyes again in contempt and, as if to seek comfort from the cold also, embraced the skeleton, and soon the young man was to be seen no more and the severity of the weather was softened.
 
-Next she beheld Amala, her mother, from 
-whom she had now so long been separated, and 
-saw how wasted her form had become, and how 
-she was covered with dust from head to foot; 
-she said : 'Behula, come, my darling, if only to 
-see the sad condition of thy father.' Her poor 
-bereaved mother's condition excited the pity of 
-alL If she chanced to see any raft upon the 
-water of the Gangoor, she would run after it 
-like a mad woman. She would also throw herself 
+Next she beheld Amala, her mother, from whom she had now so long been separated, and saw how wasted her form had become, and how she was covered with dust from head to foot; she said: 'Behula, come, my darling, if only to see the sad condition of thy father.' Her poor bereaved mother's condition excited the pity of all. If she chanced to see any raft upon the water of the Gangoor, she would run after it like a mad woman. She would also throw herself at the feet of all coming from Champaknagar, begging them earnestly to tell her if they had anything to communicate to her about Behula. Every now and then she cried aloud: 'Oh my darling! come back to my embrace.' Fasting had wasted her once fair form. How indeed could that unfortunate mother of a girl, for whom the whole world seemed to be in mourning, bear the pangs of separation from her? 'Come home, my darling, you are the queen of my house,' sobbed she again and again and said, 'Who has ever restored life to the dead? Oh, I am dying for thee --- save me from the jaws of death,' and then she seemed to come up to touch her. Tears ran down Behula's cheeks and she replied softly yet firmly: 'Oh mother, I will not go back, for I cannot suffer myself to' and embracing the skeleton she began to sob in anguish of spirit. Amala then disappeared from her sight as the others had done.
 
-at the feet of all coining from Champaknagar, 
-begging them earnestly to tell her if they had 
-anything to communicate to her about Behula. 
-Every now and then she cried aloud : 'Oh my 
-darling! come back to my embrace.' Fasting 
-had wasted her once fair form. How indeed 
-could that unfortunate mother of a girl, for whom 
-the whole world seemed to be in mourning, 
-bear the pangs of separation from her ? 'Come 
-home, my darling, you are the queen of my 
-house,' sobbed she again and again and said . 
+Behula addressed the goddess and said: 'Oh mother, where art thou? Do help thy helpless child. Lo, how wasted and feeble I have become! I have no more strength left in me, and I am no longer able to protect the remains of my dear husband; my clothes have been torn to shreds and blown away, and are quite insufficient to save me from shame. I have endured every sorrow, who else is there to help me, if thou dost not! My strength has failed. Oh goddess, it is thy aid that I seek for my protection.'
 
-* Who has ever restored life to the dead ? Oh, T 
-am dying for thee --- save me from the jaws of 
-death,' and then she seemed to come up to touch 
-her. Tears ran down Behula's cheeks and she 
-replied softly ! yet firmly; 'Oh mother, I will 
-not go back, for I cannot suffer myself to' and 
-embracing the skeleton she began to sob in 
-anguish of spirit. Amala then disappeared 
-from her sight as the others had done. 
+Her prayer was heard, and now her trials were drawing to their end; for, soon after she had uttered her prayer in that strain, the whole horizon lit up with dazzling brilliance and an unseen hand presented her with a jar of nectar, the touch of which gave her back her lost beauty, and made her tattered clothes new. Her heart was now filled with indomitable courage. Now she knew that her husband would be brought back to life, though how or in what way, she knew not yet.
 
-Behula addressed the goddess and said : 'Ob 
-mother, where art thou ? Do help thy helpless 
-child. Lo, how wasted and feeble I have become ! 
-I have no more strength left in me, and I am no 
-longer able to protect the remains of my dear 
-husband; my clothes have been torn to shreds 
+All on a sudden she saw in her mental vision the scenes of her past lives appearing in perfect clearness. She saw that in her seven previous lives she had become a widow on her marriage night, and had burnt herself on her husband's funeral pyre. The great sacrifices made in those past lives endowed her with extraordinary virtues, so that in her present life she could keep firmly to her resolve to win back her husband's departed soul.
 
-and blown away, and are quite insufficient to 
-save me from shame. I have endured every 
-sorrow, who else is there to help me, if thou 
-dost not ! My strength has failed. Oh goddess, 
-it is thy aid that I seek for my protection.' 
+## 9.
 
-Her prayer was heard, and now her trials 
-were drawing to their end; for, soon after she 
-had uttered her prayer in that strain, the 
-whole horizon lit up with dazzling brilliance 
-and an unseen hand presented her with a jar of 
-nectar, the touch of which gave her back her lost 
-beauty, and made her tattered clothes new. Her 
-heart was now filled with indomitable courage. 
-Now she knew that her husband would be 
-brought back to life, though how or in what 
-way, she knew not yet. 
+The first person Behula saw in the world of hope into which she seemed now to have entered was a washer-woman of the name of Neta who was washing clothes at a _ghāt_ towards which the raft was slowly moving. Her mystic powers told her plainly that Neta was not a human being, though she appeared to be one. There was something in her look, words, and deeds which convinced Behula that she was an angel disguised in the human form in which she appeared; she knew that the washer-woman belonged to a land where death was unknown, and thither she wished to go to get back her husband's life. She felt an unaccountable relief as the conviction came upon her that the strange person was the one who could help her to reach that land. Throughout the whole day she watched Neta closely but the heavenly washer-woman seemed to take no notice of her. Neta's little son was with her as she worked, and when he disturbed her she stifled him and laid his lifeless body by the side of the wooden board on which she was beating her clothes.
 
-All on a sudden she saw in her mental vision 
-the scenes of her past lives appearing in perfect 
-clearness. She saw that in her seven previous 
-lives she had become a widow on her marriage 
-night, and had burnt herself on her husband's 
-funeral pyre. The great sacrifices made in those 
-past lives endowed her with extraordinary 
-virtues, so that in her present life she could 
-keep firmly to her resolve to win back her 
-husband's departed soul. 
+Not for a moment did she pay any attention to the lifeless child, but went on doing her work. At the close of the day all that she did was to sprinkle a few drops of water on the dead child to bring him back to life and set his little face aglow with smiles again.
 
-IX 
+The heavenly washer-woman now began to ascend upwards, with the washed clothes on her head, leading her boy by the hand. In a moment she disappeared on her aerial path.
 
-'J'HE first person Behula saw in the world 
-of hope into which she seemed now to have 
-entered was a washer-woman of the name 
-of Neta who was washing clothes at a ghdt 
-towards which the raft was slowly moving. 
-Her mystic powers told her plainly that Neta 
-was not a human being, though she appeared 
-to be one. There was something in her look, 
-words, and deeds which convinced Behula 
-that she was an angel disguised in the .human 
-form in which she appeared; she knew 
-that the washer-woman belonged to a land 
-where death was unknown, and thither she 
-wished to go to get back her husband's life. 
-She felt an unaccountable relief as the convic- 
-tion came upon her that the strange person 
-was the one who could help her to reach that 
-land. Throughout the whole day she watched 
-Neta closely but the heavenly washer-woman 
-seemed to take no notice of her. Neta's little 
-son was with her as she worked, and when he 
-disturbed her she stifled him and laid his lifeless 
-body by the side of the wooden board on which 
-she was beating her clothes. 
+Behula passed a sleepless night trying to understand the meaning of what she had seen.
 
-Not for a moment did she pay any atten- 
-tion to the lifeless child, but went on doing 
-her work. At the close of the day all that she 
-did was to sprinkle a few drops of water on the 
-dead child to bring him back to life and set 
-his little face aglow with smiles again. 
+Next morning the strange woman came to the _ghāt_ again, and did the same thing to her boy, and when in the evening, after finishing her work, she was on the point of starting for her celestial home with the milk-white clothes placed on her head, taking her little son, restored to life, by the hand, Behula threw herself at her feet and bathed them with her tears.
 
-The heavenly washer- woman now began to 
-ascend upwards, with the washed clothes on 
-her head, leading her boy by the hand. In a 
-moment she disappeared on her aerial path. 
+Turning to her, Neta said with a meaning smile: 'I have never come across anyone so tenacious as you. Well, if you wish to get back your husband's life come with me to heaven; there Siva, the great god, is fortunately predisposed in your favour.'
 
-Behula passed a sleepless night trying to 
-understand the meaning of what she had 
-seen. 
+Behula had hardly hoped for so prompt an answer to her prayer, and her heart leapt with joy; tears of gratitude moistened her cheeks. Neta graciously and lovingly wiped away her tears and spoke to her in a kind and affectionate manner as if she had known her all her life. Her kindness moved Behula deeply, and each tear she shed told a tale of the unspeakable sufferings she had endured.
 
-Next morning the strange woman came to 
-the ghat again, and did the same thing to 
-her boy, and when in the evening, after 
-finishing her work, she was on the point of 
-starting for her celestial home with the milk- 
-white clothes placed on her head, taking her little 
-son, restored to life, by the hand, Behula threw 
-herself at her feet and bathed them with her 
-tears. 
+Neta led Behula to the court of gods where Indra --- the king of the immortals --- was seated, with a crown, as bright as the sun, placed on his head, and with garlands of fresh heavenly flowers round his neck. His thousand eyes were at once fixed on Behula as soon as she made her appearance in the court. Above Indra's throne was a chariot with the insignia of a gander, occupied by the four-headed god Brahma --- the creator. He was a flash of dazzling red and looked like a sage; his cloth, his scarf, the garlands of precious stones that he wore, and even his very complexion were all of a scarlet hue. He cast a curious look at Behula with his eight eyes. Higher up in the Kailasa, under the charge of Kuvera, was the treasure-palace, every hall of which was filled to its utmost capacity, with the rarest gems of the universe, where with a golden vessel in her hand, Annapurna, the consort of Siva, was ever ready to distribute food, sweet as nectar, to all who were hungry. Its master Siva, however, had no concern with precious stones and gold, nor with glittering palaces, as he lived on the cremation grounds, with his body covered with ashes he picked up there, taking no heed of anything temporal or fleeting. Owing to his indifference to all splendour, Vishnu, the greatest of the Trinity, took Siva as his friend, philosopher, and guide. All other gods sought the favour of Vishnu who, himself sought the favour of Siva. The flash of fire emanating from the third eye of Siva became mild as it fell benignly on the countenance of Behula, who was struck with wonder at the sight of the dazzling beauty of the divine beings. Behula, among the gods about whom she had heard so much, and whom she now saw at last, made a respectful obeisance and stood in a suppliant posture before them. The gods then addressed her and said: 'We are well pleased with you for what you have done. Your attachment to your husband and the sacrifices you have made for him, have won our admiration, and we shall grant the boon you desire; but as you are a reputed dancer, show us first your art.'
 
-Turning to her, Neta said with a meaning 
-smile : 'I have never come across anyone 
-so tenacious as you. Well, if you wish to 
-get back your husband's life come with me to 
+Behula had, during all these months, suffered as few had ever suffered before, and now at the moment when she was told that her beloved husband was to be restored to her as a reward for all these sufferings, she received the cruel command to dance first before she could see him alive again! But it was nevertheless a command from the gods and so not to be disobeyed. Without betraying her disappointment she began to dance.
 
+As she danced, each step expressed indescribable pathos. Her gestures, like the wailing notes of a lyre, gave an expression to the agony of her suspense, which drew forth tears from the divine spectators. The sweetness of her smile, saddened by the trials she had gone through, excited the same feeling of pity in their hearts. The dancing of _Rambha_, _Tilottama_, _Menaka_, _Urvasi_, and other heavenly nymphs was not to be compared with Behula's. Theirs was dazzling and splendid, but could give only transient delight, whilst Behula's was altogether different; it stirred the soul, and had an elevating influence even on her divine spectators.
 
-heaven; there Siva, the great god, is fortunately 
-predisposed in your favour.' 
+The gods at last said: 'Oh faithful Behula, your trial is now complete. You have endured what few can endure, and have retained faith in our power to do what you wish. Our cruel order, requiring you to dance, was another ordeal, which also you have passed. Who else could dance in that way, having gone through such sorrows? You shall not have to wait longer.'
 
-Behula had hardly hoped for so prompt 
-an answer to her prayer, and her heart leapt 
-with joy; tears of gratitude moistened her 
-cheeks. Neta graciously and lovingly wiped 
-away her tears and spoke to her in a kind and 
-affectionate manner as if she had known her 
-all her life. Her kindness moved Behula 
-deeply, and each tear she shed told a tale of 
-the unspeakable sufferings she had endured. 
+The presence of the Queen of Snakes was now demanded in the divine court. She had already promised the gods that she would restore Lakshmindra to life. Neta had heard this, and had assured Behula of it. Would the goddess now break her promise? The _Dikpalas_* began to seek the goddess. The Moon's sight failed her in day time, and even at night her eyes could not penetrate the nooks and corners of the universe. The Sun searched for her during the day but in the night became blind. None succeeded in furnishing a clue as to the whereabouts of the goddess. Colour fled from Behula's cheeks, as pale as death she heaved a deep sigh. Siva was now moved to compassion, and asked Neta to take a pinch of the sacred dust with which his body was covered, and after painting her eyes with it, she at once found out Manasa Devi, and led her to the court. The Moon, the God of Winds and the God of Water, all joined together to entreat the goddess to restore Lakshmindra to life. Behula stood there as in a trance, waiting for the realization of the promise made to her by the gods.
 
-Neta led Behula to the court of gods 
-vvhere Indra --- the king of the immortals --- was 
-seated, with a crown, as bright as the sun, placed 
-on his head, and with garlands of fresh hea- 
-venly flowers round his neck. His thousand 
-eyes were at once fixed on Behula as soon as 
-she made her appearance in the court. Above 
-Indra's throne was a chariot with the insignia 
-of a gander, occupied by the four-headed god 
-Brahma --- the creator. He was a flash of dazzl- 
-ing red and looked like a sage; his cloth, his 
-scarf, the garlands of precious stones that he 
-wore, and even his very complexion were all 
-of a scarlet hue. He cast a curious look at 
-Behula with his eight eyes. Higher up in the 
+*) Presiding lords of the ten directions, viz., East, South-East, South, South-west, West, North-west, North, North-east, the space above and below. The names of the lords are Indra, Bahni, Yama, Nairit, Varuna, Vayu, Kuvera, Isana, Brahma, and Ananta.
 
+Manasa Devi now began to give an explanation of her conduct to the gods present. 'It was necessary,' she said, 'that I should punish Chand. He was openly hostile to me. Sanaka used to worship me privately, but when he came to know of it, he entered the temple and broke my image with strokes of his _hintal_ stick. He publicly denounced my worship in the city of Champaka. He gave me mortal chase when his garden palace, the _Guabari_, was destroyed by my snakes, and tried to demolish my image worshipped by his friend Chandraketu. He at first treated me with contempt in the pride of his friendship of Sankara Garuri, the physician. But his pride was not in the least curbed after the death of his friend. When his ships were on the verge of being upset by a tempest in the Kalidaha, I offered to help him in his danger, but he refused to accept my help, saying that he could not think of defiling his hand, with which he made offerings to Siva, by paying homage to the serpent goddess. On my assuring him that I would rescue him if he would worship me even with his left hand, which he did not use in the worship of Siva, I received only a haughty refusal. The greater the danger, the more bitter became his hatred. No gods amongst the bright ones, present in the pantheon of the celestials of this court would tolerate such overweening pride from a mortal. But out of great forbearance I have not punished him as he deserved. I would even have ceased to notice his insulting behaviour had not the great god ordained that Chand should worship me first, before I should receive permanent homage from the mortals.'
 
-Kailasa, under the charge of Kuvera, was the 
-treasure-palace, every hall of which was filled 
-to its utmost capacity, with the rarest gems 
-of the xmi verse, where with a golden vessel in 
-her hand, Annapurna, the consort of Siva, 
-was ever ready to distribute food, sweet as 
-uectar, to all who were hungry. Its master 
-Siva, however, had no concern with precious 
-stones and gold, nor with glittering palaces, 
-as he lived on the cremation grounds, with his 
-body covered with ashes he picked up there, 
-taking no heed pf anything temporal or fleet- 
-ing. Owing to his indifference to all splendour, 
-Vishnu, the greatest of the Trinity, took Siva 
-as his friend, philosopher, and guide. All 
-Other gods sought the favour of Vishnu who, 
-himself sought the favour of Siva. The 
-■flash of fire emanating from the third eye of 
-Siva became mild as it fell benignly on the 
-countenance of Behula, who was struck with 
-wonder at the sight of the dazzling beauty of the 
-divine beings. Behula, among the gods about 
-whom she had heard so much, and whom she 
-now saw at last, made a respectful obeisance 
-and stood in a suppliant posture before them. 
-The gods then addressed her and said : 'We 
+The goddess looked at Siva sadly, and her face showed the humiliation she felt, and a tear stood in her eye.
 
+The great god consoled her, and asked her to return life to the dead body of Lakshmindra, assuring her that he would bring about a desirable change in the spirit of the merchant, his father.
 
-are well pleased with you for what you have 
-done. Your attachment to your husband and 
-the sacrifices you have made for him, have won 
-•our admiration, and we shall grant the boon 
-you desire; but as you are a reputed dancer, 
-show us first your art.' 
-
-Behula had, during all these months, 
-suffered as few had ever suffered before, and 
-now at the moment when she was told that 
-her beloved husband was to be restored to her 
-as a reward for all these sufferings, she 
-received the cruel command to dance first 
-before she could see him alive again ! But it 
-was nevertheless a command from the gods and 
-so not to be disobeyed. Without betraying her 
-disappointment she began to dance. 
-
-As she danced, each step expressed indes- 
-cribable pathos. Her gestures, like the wailing 
-notes of a lyre, gave an expression to the agony 
-of her suspense, which drew forth tears from 
-the divine spectators. The sweetness of her 
-smile, saddened by the trials she had gone 
-through, excited the same feeling of pity in 
-their hearts. The dancing of Ramhha, Tilottama, 
-Menaka^ Uwasiy and other heavenly nymphs 
-was not to be compared with Behula's. Theirs 
-
-^vas dazzling and splendid, but could give 
-only transient delight, whilst Behula's was 
-altogether different; it stirred the soul, and 
-had an elevating influence even on her divine 
-spectators. 
-
-The gods at last said : 'Oh faithful Behula, 
-your trial is now complete. You have endured 
-what few can endure, and have retained faith 
-in our power to do what you wish. Our cruel 
-order, requiring you to dance, was another 
-ordeal, which also you have passed. Who else 
-could dance in that way, having gone through 
-such sorrows? You shall not have to wait 
-longer.' 
-
-The presence of the Queen of Snakes was 
-now demanded in the divine court. She had 
-already promised the gods that she would restore 
-Lakshmindra to life. Neta had heard this, 
-and had assured Behula of it. Would the 
-goddess now break her promise ? The Dikpalas^- 
-began to seek the goddess. The Moon's sight 
-Tailed her in day time, and even at night her 
-
-
-Presiding lords of the ten directions, viz , East, South-East, South, 
-South-west, West, North-west, North, North-east, the space above and 
-be!ow. The names of the lords are Indra, Bahni, Yama, Nairit, Varuna, 
-Kuvcrai Isana, Brahma, and Ananta. 
-
-
-eyes could not penetrate the nooks and corners 
-of the universe. The Sun searched for her 
-during the day but in the night became 
-blind. None succeeded in furnishing a clue 
-as to the whereabouts of the goddess. Colour 
-fled from Behula's cheeks, as pale as death she 
-heaved a deep sigh. Siva was now moved to 
-compassion, and asked Neta to take a pinch 
-of the sacred dust with which his body was 
-covered, and after painting her eyes with it, she 
-at once found out Manasa Devi, and led her 
-to the court. The Moon, the God of Winds 
-and the God of Water, all joined together to 
-entreat the goddess to restore Lakshmindra to 
-life Behula stood there as in a trance, waiting 
-for the realization of the promise made to her 
-by the gods. 
-
-Manasa Devi now began to give an 
-explanation of her conduct to the gods present. 
-'It was necessary,' she said, 'that I should 
-punish Chand. He was openly hostile to me. 
-Sanaka used to worship me privately, but 
-when he came to know of it, he entered the 
-temple and broke my image with strokes of 
-his kintal stick. He publicly denounced my 
-worship in the city of Champaka. He gave 
-
-me mortal chase when his garden palace, the 
-Gmbari, was destroyed by my snakes, and 
-tried to demolish my image worshipped by 
-his friend Chandraketu. He at first treated me 
-with contempt in the pride of his friendship 
-of Sankara Garuri, the physician. But his 
-pride was not in the least curbed after the 
-death of his friend. When his ships were 
-on the verge of being upset by a tempest in the 
-Kalidaha, I offered to help him in his danger, 
-but he refused to accept my help, saying 
-that he could not think of defiling his hand, 
-with which he made offerings to Siva, by 
-paying homage to the serpent goddess. On 
-ray assuring him that I would rescue him 
-if he would worship me even with his left 
-hand, which he did not use in the worship 
-of Siva, I received only a haughty refusal. The 
-greater the danger, the more bitter became his 
-hatred. No gods amongst the bright ones, 
-present in the pantheon of the celestials of this 
-court would tolerate such overweening pride 
-from a mortal. But out of great forbearance 
-I have not punished him as he deserved. I 
-would even have ceased to notice his insulting 
-behaviour had not the great god ordained that 
-
-
-Chand should worship me first, before I should 
-receive permanent homage from the mortals/ 
-
-The goddess looked at Siva sadly, and her 
-face showed the humiliation she felt, and a 
-tear stood in her eye. 
-
-The great god consoled her, and asked her 
-to return life to the dead body of Lakshmindra, 
-assuring her that he would bring about a 
-desirable change in the spirit of the merchant, 
-his father. 
-
-Manasa Devi was delighted at this, and by 
-the exercise of her powers, Lakshmindra was 
-brought back to life. A sheat fish had swal- 
-lowed one of Lakshmindra's bones, which was 
-found, only after a long search. At length, 
-however, all difficulties were overcome and 
-Lakshmindra, the bridegroom, stood once more 
-by the side of his bride, in the full glory of a 
-new existence with the blessings of the united 
-celestials resting upon him. 
+Manasa Devi was delighted at this, and by the exercise of her powers, Lakshmindra was brought back to life. A sheat fish had swallowed one of Lakshmindra's bones, which was found, only after a long search. At length, however, all difficulties were overcome and Lakshmindra, the bridegroom, stood once more by the side of his bride, in the full glory of a new existence with the blessings of the united celestials resting upon him.
 
 Then, addressing Behula, the goddess 
 said : 'I have been pleased with you, Behula, 
 for your great devotion. Say what further 
 boon you want me to grant you.' Behula 
 said with folded palms : 'Through your 
-
 grace, divine mother, I am once more happy, 
-
-
->but in our home six widows mourn the 
+but in our home six widows mourn the 
 loss of their husbands; these unfortunate women 
 neither wear shell-bracelets, nor have they 
 the lucky red marks; they live like ascetics; how 
