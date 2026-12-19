@@ -181,445 +181,63 @@ But by and by the cheerful sounds of conch-shells, of gongs and of bells were he
 
 Just as the sea surges up at the rising of the full moon, the grief-striken heart of Sanaka, which had been depressed so long, overflowed with affection at the sight of the babe's lovely face. A mother's joy heals up old wounds and brings new rapture. But will this cherub son be sacrificed also? --- This fear was always arising in her mind but the new ecstasy that had come to her drove it away again; notwithstanding it all, however, a chill would often come over her heart and shrivel up her hopes like grass before the flame.
 
-Haunted by a dread that the goddess 
-Lakshmi would abandon her home, she gave 
-her son the name of Lakshmindra to propitiate 
-that deity. The devotee father, inspite of his 
-religious detachment from everything of the 
-world, could not suppress his natural feelings 
-of joy at the sight of the new-born babe. But 
-his rare beauty filled him with misgivings. If 
-that son too should fall a victim to the wrath 
-of Manasa Devi how would he be able to bear 
-the calamity ? He began to pass sleepless 
-nights praying to his god for strength of 
-mind. 
-
-His astrologer told him privately that his 
-dear son was to die on his marriage night. This 
-thought haunted him like a nightmare. He 
-began to seek that bliss which is far above all 
-mundane pains and happiness. But, alas, he was 
-like one seeking for gems in the dark ! 'Siva 
-'Siva' were the words constantly uttered by 
-him. He did not tell his wife of the terrible 
-prediction of the astrologer, but tried to 
-summon all his strength to his aid to bear this 
-trial, should it come upon him. 
-
-2\.
-
-Time went on, and the years of Lakshmi- 
-dra's childhood passed. Sanaka was always 
-busying herself attending to every little thing 
-for the welfare and comfort of her son; her love 
-was unbounded. Chand, however, did not 
-outwardly show any sign of fondness for him. 
-He would fain have pressed his lips against his 
-son's a hundred times; he would fain have 
-gazed again and again on that lovely face; 
-but whenever the desire arose in his mind he 
-suppressed it. He became cruel to himself in 
-striving to sever earthly attachments. Sanaka, 
-who could not rightly guess the reason, attri- 
-buted her husband's indifference to his unhap- 
-piness; it was, she thought, due to this that 
-his heart had ceased to be tender, and he had 
-become so indifferent. 
-
-Lakshmindra grew up a clever and hand- 
-some youth and became the centre of every- 
-one's joy in his father's house. He was called 
-Duvlava---tYie priceless one; he had come 
-to his parents after they had gone through 
-unheard of sorrows and so was most beloved 
-of all. 
-
-With great diligence and ability he 
-•soon mastered the details of the ancestral 
-business and was well-read in drama and 
-
-
-in poetry and skilled in rhetoric. He was the 
-pride, not only of Chand and his family, but of 
-the whole city of Champaknagar. He was 
-sought after by all, and everyone loved to be 
-in his company. His father alone had tO' 
-check the cravings he had for the enjoyment 
-of his society. He dared not love him and 
-when inclined to embrace him he could not, 
-in his dread for the future, do even so much 
-as look him in the face and speak to him freely. 
-The constant repetition of the name of his god 
-was his only consolation ! 
-
-When time came to seek a wife for Laksh- 
-mindra, Sanaka felt that the gloom that had 
-hung over the house, would now at last be re- 
-lieved. No lips can tell what she had suffered 
-during these years in that house of mourning, 
-and how it had smitten her heart to partake 
-of rich food when her six daughters-in-law, 
-being widows, were forbidden to take anything 
-but the plainest fare. When she wore the red 
-mark of luck on her forehead, furrowed with 
-deep lines of sorrow, she could not suppress 
-her tears, as she thought that the beautiful 
-young widows of the house were not privi- 
-leged even to touch the box of the red powder. 
-
-
-She felt all that time that there was no one 
-for whom she might purchase beautiful articles 
-of apparel or whose forehead she might adorn 
-with the vermilion, that she had none whose lips 
-could wear the reddening hue of Tamhula to 
-gladden her eyes. Poor bereft woman, what 
-could she do ? She wept for her daughters-in-law 
-and fasted often on various pretexts, although 
-they tried in vain to conceal from her their in- 
-ward grief. When dressing her hair with a 
-golden comb her eyes would often become heavy 
-with tears. All the luxuries that the middle- 
-aged matron of the house had for herself were 
-denied to the youthful widows who ought to 
-have been young wives keenly enjoying them all. 
-How could a woman, advanced in years, take 
-pleasure in Tamhula, or rich meals, or even in 
-dressing her hair when the young women in the 
-family had to live lives of austerity? --- ^Yet how 
-could she break the rules of her people and 
-country ? 
-
-Now, however, the time had come for more 
-cheerful days, for, it was time for Sanaka to ap- 
-peal to her husband to get a wife for their son. 
-'I long,' she said, 'to hear the merry sounds 
-of the playful anklets on the feet of my 
-
-
-daughter-in-law in my house, and to see them 
-painted with scarlet and leave red marks on 
-my courtyard to make my heart glad. Oh ! 
-the joy it will be to me to see the lucky marks 
-on a daughter-m-law's forehead !' 
-
-But Chand felt at this proposal a shudder 
-such as one walking in tfie dark night feel if 
-his feet suddenly touched a serpent; for, the 
-astrologer's fatal prediction came to his mind. 
-He abruptly rejected her appeal and went away 
-to his outer chamber. She remained i there 
-transfixed like a marble statue. Evening came : 
-the cool breeze of the river, coming into the 
-room through the grated windows, found her 
-there still, and played on her curling tresses; 
-later Venus piercing the western sky made 
-the tears glitter that trickled down the cheeks 
-of that unhappy woman whose pride had been 
-so cruelly wounded. Her burden of sorrow 
-seemed more than she could bear. In the 
-evening her son entered the inner apartments 
-of the palace to have his meal lovingly placed 
-before him by his mother, but he went back 
-disappointed for the first time in his life. 
-Hours passed by unnoticed, but Sanaka wept 
-on bitterly. She had never been accumstomed 
-
-
-to such harsh treatment from tier husband* 
-whose never-failing and tender affection had 
-hitherto sustained her through all the terrible 
-sorrows of her life; but that comfort was gone 
-now and she was crushed. 
-
-Several hours after this when night had 
-come, the merchant retired to his chamber and 
-found Sanaka standing still as a picture with 
-marks of tears that dried on her cheeks and 
-bending her head low just as she was when he 
-had left the place so long ago. He was deeply 
-moved and drew her to him and said tenderly, 
-'Are you, dear queen, here ever since I left you ?' 
-The soft tone touched her heart, and tears, this 
-time, of tenderness, fell on her husband. 
-
-Chand knew that her heart would be 
-broken if he told her of the dire prophecy; 
-besides, what proof was there, he thought, that 
-the soothsayer's prediction would ever come 
-true. But still the idea of his son's marriage 
-%vas fraught with misgivings. It was like a 
-nightmare to him ever since Lakshmir^dra 
-was born, and he could not decide what to do. 
-
-Wiping away his wife's tears he said 
-tenderly that as Manasa Devi was still his 
-enemy it was to be feared that she might not 
-
-allow them to enjoy the desired happiness; so 
-he dared not brin" another bride to that 
-smitten home with its six bereaved wives. 
-
-Sanaka sobbed and said : 'It breaks my 
-heart to notice you showing indifference to 
-our Lakshmindra. You have all along been 
-cold to my darling --- this coldness has always 
-caused me great sorrow; he is the treasure of 
-our house, but you hardly even look at him --- 
-so stern you are ! Have you decided that he 
-is to live and die unmarried ? Manasa Devi 
-will not put you to the test again. Who can 
-fill my vacant home excepting Lakshmindra's 
-bride ? Oh, how earnestly do I wish to enjoy 
-the blessings of life once again with my son 
-and his wife. Pray, do not be cruel.' And 
-saying this she threw herself at her husband's 
-feet and implored him to grant her prayer. 
-
-A cloud passed over Chand's brow and he 
-fell into a deep thought. 'Who after all,' 
-said he .to himself, * can know that the astro- 
-loger's prediction will prove true ? Moreover, 
-I can take such precaution that it will be 
-impossible for my enemy to carry out her evil 
-designs. The ardent longing of my unhappy 
-wife must be satisfied.' 
-
-Chand raised up Sanaka's drooping form, 
-leaning on him like a creeping plant, and said : 
-
-'Don't be sad, dear wife. It will be done as 
-you wish; I will get a bride for Lakshmindra. 
-Send for Janardan, the family priest, and he 
-will seek one worthy of our beloved son.' 
-
-
-JUST at that time Behula, a daughter of 
-Saibene, the merchant of Nichchaninagar 
-had reached her fourteenth year having grown 
-up as sweet in character as she was lovely in 
-person, with her dancing locks touching her 
-back with many a pretty curl. Her voice was 
-soft as the cuckoo's and when she danced all 
-Were charmed by her extraordinary grace of 
-form and movement. So graceful was she, that 
-she was called 'Behula, the dancing bride.' 
-Above all her charms, however, shone her 
-deep piety which had gained for her a degree 
-of respect such as girls of her age rarely 
-command. Where angry passions raged and 
-high words were spoken, her mere presence was 
-enough to calm the storm; for, where she was, 
-there could be only love. Her meditative and 
-
-
-serious looks would surprise iier companions 
-at play. Often, as a little girl, she was seen 
-contemplating the sun-set in such thoughtful 
-mood that nobody would dare interrupt her 
-meditation. 
-
-All looked to her for sympathy and com- 
-fort in sorrow. She would take lovingly in 
-her lap the head of a poor widow, frenzied 
-with grief at her bereavement and, tenderly 
-caressing her dishevelled tresses, would weep 
-tears of sweet sympathy and the poor woman 
-would take her for a goddess, come down to 
-console her in her distress. 
-
-When watching a Sati with the bride's 
-crimson mark of luck on her forehead ascen- 
-ding her husband's funeral pyre to be silently 
-consumed, the sight would fill her mind with 
-strange feelings in which the mysteries of life 
-and death would seem to reveal themselves 
-to her. 
-
-Sometimes when reading the sad tale of 
-Sita's trials, tears would be seen running down 
-her cheeks till she could read no more. But 
-when she read about Savitri restoring her dead 
-husband to life, after surmounting unheard of 
-diflScmlties, the virtuous and edifying influence 
-
-
-
-
-of the tale would fill her heart, and she would, 
-for a time, forget all about herself and the 
-world outside. 
-
-When she had come to her fourteenth 
-year, her father seeking a suitable husband for 
-her, met Janardan and was hold that he was 
-in quest of a desirable bride for Lakshmindra, 
-son of Chand, the merchant-prince of Cham- 
-paknagar and both were delighted at what 
-seemed to them a highly desirable match. 
-
-When Chand heard about Behula, he 
-proceeded forthwith to Nichchaninagar in a 
-stately palanquin of gold, followed by a large 
-retenue of servants, each carrying different 
-articles of food and valuable jewellery for 
-presentation to Saibene on the occasion. 
-
-Sai, the merchant, received him with warm 
-cordiality and when Chand saw Behula he was 
-deeply impressed by her rare spirituality and 
-exquisite beauty. It was no ordinary girl 
-that met his eyes. It was as though Lakshmi, 
-the goddess of fortune, had left her lotus seat 
-and had descended on earth and stood before 
-him. To Chand, the scarlet hue that adorned 
-her feet, seemed to, be the radiance of the 
-goddess' lotus throne. His wife's aching heart 
-
-
-
-
-would surely be soothed by having her for her 
-daughter-in-law, he thought. But next moment 
-he resumed his wonted attitude of indifference, 
-as he feared that he was again being drawn to 
-the world by ties of affection. In an instant 
-he stifled the awakening hope of worldly 
-happiness and became absorbed in the reali- 
-sation of that supreme bliss which lies far 
-above this material world, as he saw in his 
-mental vision the glorious figure of Siva, his 
-god. 
-
-Chand, aware of the girl's extraordinary 
-powers, wished to have a proof of them and 
-said to Sai that he would be glad to see his 
-son married with his daughter, but that, accor- 
-ding to a time-honoured custom of his family, 
-he must put her to a test. The test, he deman- 
-ded, was that she should cook small iron balls 
-to be served up at his dinner. If she was a 
-suitable bride for his son, she should be able 
-to make the iron balls soft and palatable like 
-corn. Behula's mother Amala was astounded at 
-this proposal. No one, she thought, had ever 
-heard of iron balls becoming tender and good 
-to eat. Saibene was dejected by this extra- 
-ordinary proposal which, he thought,* could 
-
-
-
-
-
-never be carried out, and he wondered whether 
-the merchant was quite sane. 
-
-But Behula did not hesitate a moment 
-and reassuring her parents said : 'Why are 
-you afraid ? I have been regularly observing 
-our religious rites all the months of the 
-year and have worshipped the gods and 
-goddesses in proper season, and with their help 
-shall do what you consider impossible.' 
-
-A new fire place was made. Two dozen 
-small iron-balls were put in a pan with water 
-and Behula sought the blessings of the gods in 
-silence and kindled the fire. The iron balls 
-slowly dissolved. Sai and his wife were 
-astonished. 'Who is she in our house in the 
-guise of a daughter ?' They thought. Her 
-playmates whispered to each other 'Surely 
-our companion is not a common girl like us.' 
-The neighbours thought 'This little girl, 
-endowed as she is with superhuman powers, is 
-no doubt some earth-bound angel.' Chand 
-Sadagar thought that Behula was the fittest 
-bride for his son. The astrologers also added 
-the weight of their declarations as to the 
-suitability of the match as they compared the 
-horoscopes of the bride and bridegroom. 
-
-
-
-
-
-
-
-On his return home, Chand began to make 
-magnificent preparations for the approaching 
-marriage ceremony; to defeat the deadly purpose 
-of the Queen of Snakes, he appointed a skilled 
-architect to construct a steel building on the 
-hills to be used as the bridal chamber and 
-supervised the work closely himself leaving all 
-his other work to his assistants. A great steel 
-building with strong roof and massive doors 
-was erected, the iron gate of which seemed to 
-touch the sky. It was made impregnable in 
-every respect and when complete, it looked like 
-the prison of the God of Death. Armed sentinels 
-were stationed on all sides of the building. A 
-large number of ichneumons with chains attach- 
-ed to them were let loose and they ran about out- 
-side the four walls of the iron structure. Their 
-sharp claws and teeth were ever ready to clutch 
-at a snake and tear it to pieces. At a little dis- 
-tance, a flock of peacocks with their wings un- 
-furled were roaming about. Their restless looks 
-indicated their eager desire to feast themselves 
-on any reptiles that might come their way. 
-Round the building were strewn different species 
-of plants and herbs which diffused odours unbear- 
-able to snakes, so that they fled to far off forests. 
-
-
-
-
-
-All these arrangements struck Manasa 
-Devi in her heavenly home with dismay. She 
-appeared before the architect of the iron 
-building and asked him to make a small hole 
-in one of the walls. He made respectful 
-obeisance to her but asked her on what 
-pretext it would be possible for him to re-enter 
-the building when it had been made over to 
-Chand with handsome remuneration and rich 
-presents. But the goddess only frowned, and 
-who in the world was so bold as not to fear 
-her displeasure ? The architect was overawed 
-and he promised to carry out her command, 
-and on the pretext of scrutinising his work 
-over again, he entered the iron hall, and having 
-secretly made a hole in one of the walls, filled 
-it with coal-dust. 
-
-Lakshmindra now set out for his father-in- 
-law's house for the wedding ceremony. 
-Nothing had been left undone to make the 
-marriage procession pompous and splendid in 
-every detail. Among the numerous relatives 
-who accompanied him, some rode on horse- 
-back, some on elephants and some were carried 
-in palanquins. All were richly dressed and 
-displayed a profusion of gold and jewellery in 
-
-
-
-their apparel. In the darkness of the night 
-they looked like the ra3rs of the midday sun. 
-
-But as Lakshmindra was passing through 
-the gate of the palace to join the procession, 
-the first ill omen befell him. His turban 
-coming in contact with the lintel of the gate- 
-way, was knocked off. It was soon picked up 
-by one of his' attendants and placed on his 
-head again and the occurrence escaped Sanaka's 
-notice, but not Chand's; he was seized with 
-deadly fear. 
+Haunted by a dread that the goddess Lakshmi would abandon her home, she gave her son the name of Lakshmindra to propitiate that deity. The devotee father, inspite of his religious detachment from everything of the world, could not suppress his natural feelings of joy at the sight of the new-born babe. But his rare beauty filled him with misgivings. If that son too should fall a victim to the wrath of Manasa Devi how would he be able to bear the calamity? He began to pass sleepless nights praying to his god for strength of mind.
+
+His astrologer told him privately that his dear son was to die on his marriage night. This thought haunted him like a nightmare. He began to seek that bliss which is far above all mundane pains and happiness. But, alas, he was like one seeking for gems in the dark! 'Siva,' 'Siva' were the words constantly uttered by him. He did not tell his wife of the terrible prediction of the astrologer, but tried to summon all his strength to his aid to bear this trial, should it come upon him.
+
+Time went on, and the years of Lakshmidra's childhood passed. Sanaka was always busying herself attending to every little thing for the welfare and comfort of her son; her love was unbounded. Chand, however, did not outwardly show any sign of fondness for him. He would fain have pressed his lips against his son's a hundred times; he would fain have gazed again and again on that lovely face; but whenever the desire arose in his mind he suppressed it. He became cruel to himself in striving to sever earthly attachments. Sanaka, who could not rightly guess the reason, attributed her husband's indifference to his unhappiness; it was, she thought, due to this that his heart had ceased to be tender, and he had become so indifferent.
+
+Lakshmindra grew up a clever and handsome youth and became the centre of everyone's joy in his father's house. He was called _Durlava_ --- the priceless one; he had come to his parents after they had gone through unheard of sorrows and so was most beloved of all.
+
+With great diligence and ability he soon mastered the details of the ancestral business and was well-read in drama and in poetry and skilled in rhetoric. He was the pride, not only of Chand and his family, but of the whole city of Champaknagar. He was sought after by all, and everyone loved to be in his company. His father alone had to check the cravings he had for the enjoyment of his society. He dared not love him and when inclined to embrace him he could not, in his dread for the future, do even so much as look him in the face and speak to him freely. The constant repetition of the name of his god was his only consolation!
+
+When time came to seek a wife for Lakshmindra, Sanaka felt that the gloom that had hung over the house, would now at last be relieved. No lips can tell what she had suffered during these years in that house of mourning, and how it had smitten her heart to partake of rich food when her six daughters-in-law, being widows, were forbidden to take anything but the plainest fare. When she wore the red mark of luck on her forehead, furrowed with deep lines of sorrow, she could not suppress her tears, as she thought that the beautiful young widows of the house were not privileged even to touch the box of the red powder. She felt all that time that there was no one for whom she might purchase beautiful articles of apparel or whose forehead she might adorn with the vermilion, that she had none whose lips could wear the reddening hue of _Tambula_ to gladden her eyes. Poor bereft woman, what could she do? She wept for her daughters-in-law and fasted often on various pretexts, although they tried in vain to conceal from her their inward grief. When dressing her hair with a golden comb her eyes would often become heavy with tears. All the luxuries that the middle-aged matron of the house had for herself were denied to the youthful widows who ought to have been young wives keenly enjoying them all. How could a woman, advanced in years, take pleasure in _Tambula_, or rich meals, or even in dressing her hair when the young women in the family had to live lives of austerity? --- Yet how could she break the rules of her people and country?
+
+Now, however, the time had come for more cheerful days, for, it was time for Sanaka to appeal to her husband to get a wife for their son. 'I long,' she said, 'to hear the merry sounds of the playful anklets on the feet of my daughter-in-law in my house, and to see them painted with scarlet and leave red marks on my courtyard to make my heart glad. Oh! the joy it will be to me to see the lucky marks on a daughter-in-law's forehead!'
+
+But Chand felt at this proposal a shudder such as one walking in the dark night feel if his feet suddenly touched a serpent; for, the astrologer's fatal prediction came to his mind. He abruptly rejected her appeal and went away to his outer chamber. She remained there transfixed like a marble statue. Evening came: the cool breeze of the river, coming into the room through the grated windows, found her there still, and played on her curling tresses; later Venus piercing the western sky made the tears glitter that trickled down the cheeks of that unhappy woman whose pride had been so cruelly wounded. Her burden of sorrow seemed more than she could bear. In the evening her son entered the inner apartments of the palace to have his meal lovingly placed before him by his mother, but he went back disappointed for the first time in his life. Hours passed by unnoticed, but Sanaka wept on bitterly. She had never been accumstomed to such harsh treatment from her husband, whose never-failing and tender affection had hitherto sustained her through all the terrible sorrows of her life; but that comfort was gone now and she was crushed.
+
+Several hours after this when night had come, the merchant retired to his chamber and found Sanaka standing still as a picture with marks of tears that dried on her cheeks and bending her head low just as she was when he had left the place so long ago. He was deeply moved and drew her to him and said tenderly, 'Are you, dear queen, here ever since I left you?' The soft tone touched her heart, and tears, this time, of tenderness, fell on her husband.
+
+Chand knew that her heart would be broken if he told her of the dire prophecy; besides, what proof was there, he thought, that the soothsayer's prediction would ever come true. But still the idea of his son's marriage was fraught with misgivings. It was like a nightmare to him ever since Lakshmindra was born, and he could not decide what to do.
+
+Wiping away his wife's tears he said tenderly that as Manasa Devi was still his enemy it was to be feared that she might not allow them to enjoy the desired happiness; so he dared not bring another bride to that smitten home with its six bereaved wives.
+
+Sanaka sobbed and said: 'It breaks my heart to notice you showing indifference to our Lakshmindra. You have all along been cold to my darling --- this coldness has always caused me great sorrow; he is the treasure of our house, but you hardly even look at him --- so stern you are! Have you decided that he is to live and die unmarried? Manasa Devi will not put you to the test again. Who can fill my vacant home excepting Lakshmindra's bride? Oh, how earnestly do I wish to enjoy the blessings of life once again with my son and his wife. Pray, do not be cruel.' And saying this she threw herself at her husband's feet and implored him to grant her prayer.
+
+A cloud passed over Chand's brow and he fell into a deep thought. 'Who after all,' said he to himself, 'can know that the astrologer's prediction will prove true? Moreover, I can take such precaution that it will be impossible for my enemy to carry out her evil designs. The ardent longing of my unhappy wife must be satisfied.'
+
+Chand raised up Sanaka's drooping form, leaning on him like a creeping plant, and said: 'Don't be sad, dear wife. It will be done as you wish; I will get a bride for Lakshmindra. Send for Janardan, the family priest, and he will seek one worthy of our beloved son.'
+
+## 3.
+
+Just at that time Behula, a daughter of Saibene, the merchant of Nichchaninagar had reached her fourteenth year having grown up as sweet in character as she was lovely in person, with her dancing locks touching her back with many a pretty curl. Her voice was soft as the cuckoo's and when she danced all were charmed by her extraordinary grace of form and movement. So graceful was she, that she was called 'Behula, the dancing bride.' Above all her charms, however, shone her deep piety which had gained for her a degree of respect such as girls of her age rarely command. Where angry passions raged and high words were spoken, her mere presence was enough to calm the storm; for, where she was, there could be only love. Her meditative and serious looks would surprise her companions at play. Often, as a little girl, she was seen contemplating the sun-set in such thoughtful mood that nobody would dare interrupt her meditation.
+
+All looked to her for sympathy and comfort in sorrow. She would take lovingly in her lap the head of a poor widow, frenzied with grief at her bereavement and, tenderly caressing her dishevelled tresses, would weep tears of sweet sympathy and the poor woman would take her for a goddess, come down to console her in her distress.
+
+When watching a _Sati_ with the bride's crimson mark of luck on her forehead ascending her husband's funeral pyre to be silently consumed, the sight would fill her mind with strange feelings in which the mysteries of life and death would seem to reveal themselves to her.
+
+Sometimes when reading the sad tale of Sita's trials, tears would be seen running down her cheeks till she could read no more. But when she read about Savitri restoring her dead husband to life, after surmounting unheard of difficulties, the virtuous and edifying influence of the tale would fill her heart, and she would, for a time, forget all about herself and the world outside.
+
+When she had come to her fourteenth year, her father seeking a suitable husband for her, met Janardan and was hold that he was in quest of a desirable bride for Lakshmindra, son of Chand, the merchant-prince of Champaknagar and both were delighted at what seemed to them a highly desirable match.
+
+When Chand heard about Behula, he proceeded forthwith to Nichchaninagar in a stately palanquin of gold, followed by a large retenue of servants, each carrying different articles of food and valuable jewellery for presentation to Saibene on the occasion.
+
+Sai, the merchant, received him with warm cordiality and when Chand saw Behula he was deeply impressed by her rare spirituality and exquisite beauty. It was no ordinary girl that met his eyes. It was as though Lakshmi, the goddess of fortune, had left her lotus seat and had descended on earth and stood before him. To Chand, the scarlet hue that adorned her feet, seemed to be the radiance of the goddess' lotus throne. His wife's aching heart would surely be soothed by having her for her daughter-in-law, he thought. But next moment he resumed his wonted attitude of indifference, as he feared that he was again being drawn to the world by ties of affection. In an instant he stifled the awakening hope of worldly happiness and became absorbed in the realisation of that supreme bliss which lies far above this material world, as he saw in his mental vision the glorious figure of Siva, his god.
+
+Chand, aware of the girl's extraordinary powers, wished to have a proof of them and said to Sai that he would be glad to see his son married with his daughter, but that, according to a time-honoured custom of his family, he must put her to a test. The test, he demanded, was that she should cook small iron balls to be served up at his dinner. If she was a suitable bride for his son, she should be able to make the iron balls soft and palatable like corn. Behula's mother Amala was astounded at this proposal. No one, she thought, had ever heard of iron balls becoming tender and good to eat. Saibene was dejected by this extraordinary proposal which, he thought, could never be carried out, and he wondered whether the merchant was quite sane.
+
+But Behula did not hesitate a moment and reassuring her parents said: 'Why are you afraid? I have been regularly observing our religious rites all the months of the year and have worshipped the gods and goddesses in proper season, and with their help shall do what you consider impossible.'
+
+A new fire place was made. Two dozen small iron-balls were put in a pan with water and Behula sought the blessings of the gods in silence and kindled the fire. The iron balls slowly dissolved. Sai and his wife were astonished. 'Who is she in our house in the guise of a daughter?' They thought. Her playmates whispered to each other 'Surely our companion is not a common girl like us.' The neighbours thought 'This little girl, endowed as she is with superhuman powers, is no doubt some earth-bound angel.' Chand Sadagar thought that Behula was the fittest bride for his son. The astrologers also added the weight of their declarations as to the suitability of the match as they compared the horoscopes of the bride and bridegroom. 
+
+On his return home, Chand began to make magnificent preparations for the approaching marriage ceremony; to defeat the deadly purpose of the Queen of Snakes, he appointed a skilled architect to construct a steel building on the hills to be used as the bridal chamber and supervised the work closely himself leaving all his other work to his assistants. A great steel building with strong roof and massive doors was erected, the iron gate of which seemed to touch the sky. It was made impregnable in every respect and when complete, it looked like the prison of the God of Death. Armed sentinels were stationed on all sides of the building. A large number of ichneumons with chains attached to them were let loose and they ran about outside the four walls of the iron structure. Their sharp claws and teeth were ever ready to clutch at a snake and tear it to pieces. At a little distance, a flock of peacocks with their wings unfurled were roaming about. Their restless looks indicated their eager desire to feast themselves on any reptiles that might come their way. Round the building were strewn different species of plants and herbs which diffused odours unbearable to snakes, so that they fled to far off forests. 
+
+All these arrangements struck Manasa Devi in her heavenly home with dismay. She appeared before the architect of the iron building and asked him to make a small hole in one of the walls. He made respectful obeisance to her but asked her on what pretext it would be possible for him to re-enter the building when it had been made over to Chand with handsome remuneration and rich presents. But the goddess only frowned, and who in the world was so bold as not to fear her displeasure? The architect was overawed and he promised to carry out her command, and on the pretext of scrutinising his work over again, he entered the iron hall, and having secretly made a hole in one of the walls, filled it with coal-dust.
+
+Lakshmindra now set out for his father-in-law's house for the wedding ceremony. Nothing had been left undone to make the marriage procession pompous and splendid in every detail. Among the numerous relatives who accompanied him, some rode on horseback, some on elephants and some were carried in palanquins. All were richly dressed and displayed a profusion of gold and jewellery in their apparel. In the darkness of the night they looked like the rays of the midday sun.
+
+But as Lakshmindra was passing through the gate of the palace to join the procession, the first ill omen befell him. His turban coming in contact with the lintel of the gateway, was knocked off. It was soon picked up by one of his attendants and placed on his head again and the occurrence escaped Sanaka's notice, but not Chand's; he was seized with deadly fear.
 
 But never in those parts had a wedding 
 ceremony been more magnificent. Fourteen 
@@ -636,9 +254,6 @@ Chand Sadagar, surrounded by his friends and
 relations, and seated on an elephant with 
 richest trapping, and with a carpet bauda on, 
 fringed with diamond-pendants and pearls, 
-
-
-
 followed the party, flanked by hundreds of 
 torch-bearers. In the middle of the procession 
 Lakshmindra, who now looked transcendently 
@@ -668,10 +283,6 @@ ineffable to them; the experience of this new
 ecstasy of which they had been ignorant only 
 a few minutes before, made them feel that their 
 
-
-
-
-
 lives would become barren if they were to live 
 separated. 
 
@@ -700,9 +311,6 @@ C hand's stately figure with his eyes lifted
 heavenwards and with the kintal stick in his 
 hand. His countenance indicated the gravest 
 apprehension as he fixed his eyes upwards in a 
-
-
-
 
 prayerful attitude; an invocation was repeated- 
 ly heard to escape his lips. When the ceremony 
