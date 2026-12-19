@@ -10,7 +10,7 @@
 
 ### And Kiran Chandra Sen.
 
-### With a Foreword by the Hon'ble Justice Sir Asutosh Mookerjee, Kt, CSI., M. A., D. L., D. Sc., Ph. D., F. R. A. S., F. R. S. E., F. A. S. B., _Vice-Chancellor, Calcutta University_.
+### With a Foreword by the Hon'ble Justice Sir Asutosh Mookerjee, Kt., CSI., M. A., D. L., D. Sc., Ph. D., F. R. A. S., F. R. S. E., F. A. S. B., _Vice-Chancellor, Calcutta University_.
 
 ## Calcutta, 1923.
 
@@ -18,7 +18,19 @@
 
 ---
 
-# Introduction.
+## Foreword.
+
+It is strange that what may not inappropriately be designated as the Indian 'Pilgrim's Progress' has not yet been made accessible to Western readers. Captain Petavel seems to have been the first to recognise a fundamental similarity, though with a highly characteristic difference, between the popular legend of 'Behula' and John Bunyan's famous book. This, however, is not strange; for Captain Petavel, though known principally as an economist who has devoted himself to the problem of unemployment in its wider aspects, is also the author of a book which, from the broad and catholic presentation it gives of Christianity, can be rightly termed a work on comparative religion. As Behula sets forth with the object of winning back her lost husband, the similarity between the two stories is not apparent on the surface. But as she wins Heaven, only when she finds him, both pilgrimages lead to the same goal. Indeed, Heaven won by the faithful discharge of duty on earth represents an essentially Hindu idea. Captain Petavel is one of those who sturdily adhere to this ideal, and social service is his practical creed; his interesting introduction reveals clearly his attitude in this respect. His constructive proposals for the relief of Indian poverty and for India's political and economic emancipation have led to his appointment as Poverty Problem Lecturer in the University, and his book 'Self-Government and the Bread Problem' which has been distributed by the University throughout India and even beyond the limits of India, has created widespread interest. There are already unmistakable signs that the ideal for which he has fought so presistently and fearlessly may materialise before long.
+
+We are living at a time when we feel in an ever-increasing degree the need for broader views as well of religious as of social questions, and the followers of different religions and of different social and political creeds must not only understand each other but also learn from each other. I venture to hope that this English rendering of the Indian 'Pilgrim's Progress' with its introduction so characteristic of its author comes at an opportune moment. The introduction gives a key to the attitude both towards religious and social problems that led Captain Petavel to co-operate in the translation of what is perhaps the most characteristically Indian of all the country's folk-lore, the lessons whereof he has appreciated so well.
+
+Senate House,  
+_31st December, 1922._  
+**Asutosh Mookerjee.**
+
+---
+
+## Introduction.
 
 In these introductory pages I shall just mention the philosophical and essentially Hindu interpretations of this legend as they have been given by many able Indian writers, confining my own comments mainly to the general lessons taught by it as by all ancient folk-lore.
 
