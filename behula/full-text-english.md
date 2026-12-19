@@ -239,534 +239,73 @@ Lakshmindra now set out for his father-in-law's house for the wedding ceremony. 
 
 But as Lakshmindra was passing through the gate of the palace to join the procession, the first ill omen befell him. His turban coming in contact with the lintel of the gateway, was knocked off. It was soon picked up by one of his attendants and placed on his head again and the occurrence escaped Sanaka's notice, but not Chand's; he was seized with deadly fear.
 
-But never in those parts had a wedding 
-ceremony been more magnificent. Fourteen 
-hundred high-born gentlemen of the Bania 
-caste accompanied the bridal party; three 
-hundred bards followed, singing songs, com- 
-posed specially for the occasion. A large number 
-of gardeners, barbers, weavers and numerous 
-concert parties, and seven thousand men in 
-charge of fire- works advanced towards Nichha- 
-ninagar. Seven hundred and seventy litters, 
-made of gold and silver, were in the procession. 
-Chand Sadagar, surrounded by his friends and 
-relations, and seated on an elephant with 
-richest trapping, and with a carpet bauda on, 
-fringed with diamond-pendants and pearls, 
-followed the party, flanked by hundreds of 
-torch-bearers. In the middle of the procession 
-Lakshmindra, who now looked transcendently 
-beautiful, came along magnificently mounted 
-on a noble steed; he wore a crown on his 
-head, studded with precious stones, and round 
-his neck were garlands of fresh flowers and a 
-necklace of pearls; according to the time- 
-honoured custom he held in his hand a small 
-mirror, a miniature bill-hook and a plantain 
-leaf; on the crest of his turban were floral 
-offerings dedicated to the goddess Chandi to 
-invoke her blessings, and in the hem of his 
-gold embroidered scarf, a lemon was tied. 
-
-Amala received her son-in-law with all the 
-formalities proper to the occasion. She took 
-up a golden lamp and surveyed his face 
-affectionately. She had six sons and in her 
-heart she at once installed Lakshmindra as her 
-seventh. 
-
-When for an instant, Lakshmindra and 
-Behula's eyes met, they were enchanted with 
-each other. The bliss of that moment was 
-ineffable to them; the experience of this new 
-ecstasy of which they had been ignorant only 
-a few minutes before, made them feel that their 
-
-lives would become barren if they were to live 
-separated. 
-
-The marriage ceremony was to take place 
-under a specious and gorgeous canopy, decked 
-with flowers and foliage, adjoining Amala's 
-bed chamber. It was a magnificently furnish- 
-ed one with its ceiling supported by pillars, 
-crowned with heads of tigers, its lofty roof 
-seeming to touch the sky. It was also the 
-abode of singing birds and was called the 
-Udaytara. On the terrace a golden umbrella 
-stood open under which Lakshmindra took 
-his place dressed in a cloth of crimson 
-silk. But a shudder went through the festive 
-assembly as the umbrella gave way and fell 
-upon the heads of the couple when Lakshmindra 
-was reciting the marriage hymns. Amala 
-noticed the ill omen more than any one else 
-and deadly fear seized her. In a moment, 
-however, her husband opened the umbrella 
-again and the ceremony proceeded. 
-
-At a little distance away could be seen 
-C hand's stately figure with his eyes lifted 
-heavenwards and with the kintal stick in his 
-hand. His countenance indicated the gravest 
-apprehension as he fixed his eyes upwards in a 
-
-prayerful attitude; an invocation was repeated- 
-ly heard to escape his lips. When the ceremony 
-was over, Chand proposed to Sai that he would 
-presently start for Champaknagar with his son 
-and the bride, despite the custom that the 
-married couple should spend the night in the 
-house of the bride's father. Nilmani Das of 
-Burdwan most emphatically protested against 
-the suggestion, and was supported by Dhanapati, 
-one of Chand's uncles. Amala and other ladies 
-of the locality, assembled for the occasion, 
-protested also strongly against that unheard-of 
-proposal. 
-
-Chand then sought a quiet interview with 
-his new relation, Behula's father; but so over- 
-powered was he by his emotion that he was 
-unable, for a long time, to speak; tears rolled 
-down his cheeks, and Sai stood before him 
-struck dumb at his strange behaviour. At last 
-he said in faltering accents : 'My friend, please 
-excuse my weakness, but it is not a trifle that 
-has moved me thus. Alas ! it has been pro- 
-phesied that my son is destined to die by 
-a snake-bite in his nuptial chamber. My six 
-sons fell victims to the ire of Manasa Devi; 
-you may perhaps have heard of the hostility 
-
+But never in those parts had a wedding ceremony been more magnificent. Fourteen hundred high-born gentlemen of the _Bania_ caste accompanied the bridal party; three hundred bards followed, singing songs, composed specially for the occasion. A large number of gardeners, barbers, weavers and numerous concert parties, and seven thousand men in charge of fire-works advanced towards Nichhaninagar. Seven hundred and seventy litters, made of gold and silver, were in the procession. Chand Sadagar, surrounded by his friends and relations, and seated on an elephant with richest trapping, and with a carpet _hauda_ on, fringed with diamond-pendants and pearls, followed the party, flanked by hundreds of torch-bearers. In the middle of the procession Lakshmindra, who now looked transcendently beautiful, came along magnificently mounted on a noble steed; he wore a crown on his head, studded with precious stones, and round his neck were garlands of fresh flowers and a necklace of pearls; according to the time-honoured custom he held in his hand a small mirror, a miniature bill-hook and a plantain leaf; on the crest of his turban were floral offerings dedicated to the goddess Chandi to invoke her blessings, and in the hem of his gold embroidered scarf, a lemon was tied.
 
+Amala received her son-in-law with all the formalities proper to the occasion. She took up a golden lamp and surveyed his face affectionately. She had six sons and in her heart she at once installed Lakshmindra as her seventh.
 
+When for an instant, Lakshmindra and Behula's eyes met, they were enchanted with each other. The bliss of that moment was ineffable to them; the experience of this new ecstasy of which they had been ignorant only a few minutes before, made them feel that their lives would become barren if they were to live separated.
 
+The marriage ceremony was to take place under a specious and gorgeous canopy, decked with flowers and foliage, adjoining Amala's bed chamber. It was a magnificently furnished one with its ceiling supported by pillars, crowned with heads of tigers, its lofty roof seeming to touch the sky. It was also the abode of singing birds and was called the _Udaytara_. On the terrace a golden umbrella stood open under which Lakshmindra took his place dressed in a cloth of crimson silk. But a shudder went through the festive assembly as the umbrella gave way and fell upon the heads of the couple when Lakshmindra was reciting the marriage hymns. Amala noticed the ill omen more than any one else and deadly fear seized her. In a moment, however, her husband opened the umbrella again and the ceremony proceeded.
 
-between the goddess and myself. I have erect- 
-ed a well fortified steel building on the Son- 
-thali hills at the extremity of Champaknagar. 
-My son and his bride must be lodged there this 
-night. After the fatal night is over and every- 
-thing is safe, Lakshmindra will come here 
-with his wife and you will be able to enjoy 
-their society as long as you may wish. My son 
-is now your son too. You will wish also to 
-see him protected from danger.' Saibene was 
-shocked to hear this. 'Why did you' he said,, 
-* conceal all these things from me ? If I had 
-been aware of this I would never have consented 
-to this marriage. It is impossible, however, that 
-I should oppose the precaution you desire to 
-take; so let the bride and bridegroom go to 
-the place of safety you have prepared for them.' 
-
-IV 
-
-JHE magnificent marriage ceremonies were 
-brought in this unwonted manner to a close 
-full of misgivings for all the participants, and 
-Chand then led his son and daughter-in-law to 
-the steel house, over which he was to watch all 
-night, stick in hand, to keep the sentries on the 
-alert. 
-
-
-
-
-
-
-As Behula entered the building, she trembled 
-with a strange fear. Her fear was increased 
-when she saw her husband, as though forget- 
-ting her and everything else, fall at once into 
-what appeared a heavy sleep. Deep misgivings 
-came over her as, with her eyes glistening 
-with tears, she sat down on a corner of the 
-bed on which he lay. 
-
-By a careless movement of her hand she 
-wiped off from her forehead the red mark of luck. 
-She now looked like a streak of light, half- 
-concealed by clouds, for, through her melan- 
-choly, shone her beauty --- ^bright as the sun. 
-She restored the vermilion on her forehead and 
-sat quietly watching her sleeping lord. 
-
-She had already come to know of the 
-ominous prediction. As Lakshmindra slept, 
-she gazed on him, as the priest does on the 
-deity he worships. The garland of flowers he 
-wore was hanging loosely about his breast, and 
-as he lay there, adorned with marks of sandal 
-paste, he looked like a sylvan deity. In putting 
-his garland straight on his breast she touched 
-him lightly and he woke and entreated her 
-to come closer to him to be locked in his 
-embrace. The bashful maiden moved away. 
-
-
-
-
-
-
-Lakshmindra, still in his strange sleepiness, was 
-soon unconscious again of her presence. Behula 
-again came near her husband and sat silently 
-watching him. When he woke again he saw 
-his wife seated in a corner of his bed, bright as 
-a golden statue, and said to her : 'I do not 
-know why at this dead hour of night, I feel a 
-strange hunger. Could you, dear one, cook 
-something for me and pardon me for such a 
-request at this time.' Then again he fell fast 
-asleep. How was she in the bridal chamber, 
-and at such an hour of the night, to have all 
-that was necessary to prepare the food he 
-had asked for ? But there was an earthen pot 
-and some rice placed there for the performance 
-of certain marriage rites and there were for the 
-same purpose some green cocoanuts with 
-wshich, she saw, she would be able to build a 
-rough fire-place, using the milk of the nut to 
-cook the rice in, and her clothes to kindle the fire. 
-
-Whilst this was going on in the bridal 
-chamber let us see what the dreaded goddess 
-was doing in her abode in the clouds that 
-hovered on the horizon ? She was busy sum- 
-moning her snakes to despatch them on their 
-errand. . Above her dwelling was a burning 
-
-
-flame which wavered like a banner; the price- 
-less gems from serpents' hoods glittered every- 
-where in her room. Snakes of such various 
-kinds as one could hardly believe to have 
-existed, of all sizes and every imaginable colour, 
-hastened to attend the call of the goddess from 
-every direction. As they rushed on they 
-looked like flashes of lightning, casting a lurid 
-glow around them. 
-
-When the Devi enquired who amongst 
-them could go and kill Lakshmindra, all bent 
-their hoods low in mute obeisance. A snake 
-whose eyes burnt like living fire, apparently of 
-a savage mood, broke the silence by saying : 
-'Oh Queen, thy orders are law to us, but no 
-snake can go near that spot and live. The 
-poisonous emanations of the herbs planted on 
-the Sonthali hills choked me as I inhaled 
-them.' The three-headed Mahtjangha, came 
-forward next, displaying its venomous fangs, 
-and said : 'Who will save us from those dread- 
-ful peacocks and ichneumons? My cousins 
-nave been obliged to desert the hills which 
-were for many generations their ancestral home, 
-and have fled to the Southern mountains for 
-fear of those terrible creatures.' Damsaka^ 
-
-
-
-
-
-
-whose eye-balls were rolling with rage, then 
-advanced and said : 'Chand Sadagar has 
-brought all the snake-charmers of the world to 
-the Sonthali hills. Whenever they come across 
-a hole, they utter mysterious mantras and 
-throw poisonous roots into it, and if unfortu- 
-nately any serpent happens to repose there, he 
-is sure to die. No doubt the building has a 
-small hole by which we could enter it --- but the 
-sentinels around it have taken so much 
-opium and drugs that their red eyes are 
-a terror to us, and we dare not approach 
-them.' 
-
-These excuses only angered the goddess. 
-'I do not like,' she said, 'to hear all these 
-arguments from you. Is there no one who will 
-face the danger, and entering by the little hole, 
-I have had made for the purpose, bite Laksh- 
-mindra ? Everyone'of you are well aware of the 
-perils but we need not wait to hear them told 
-here by cowards. I want the boldest amongst 
-you to come forward and speak.' 
-
-As the Devi said thus, the snake Bankaraj 
-spread out its ample hood and touched her 
-feet submissively and rushed towards the 
-Sonthali hills. 
-
-
-
-At that moment, in the fortified abode, 
-intended to keep her husband safe, Behula was 
-cooking the rice he had asked for. Every now 
-and then an ominous sound came from various 
-directions, which added terror to the dreadful 
-night. Could it be the breath of the sleepless 
-merchant, who struggled to suppress the 
-anguish of his soul and was guarding the 
-chamber from outside, in tense anxiety ? Sud- 
-denly Behula became aware that coal dust 
-was falling from the wall in one corner of 
-the chamber. Through the hole, made by 
-the architect of the building, the snake 
-Bankamj now entered the chamber. Behula 
-put a little milk and some plantains in a 
-golden cup and held it to the snake and, unable 
-to resist the tempting food, it began to eat, 
-when she secured it with a golden chain. 
-Later in the night, the serpents Kaladanta and 
-Udaykala were successively captured by Behula 
-in a like manner. Towards dawn she called 
-Lakshmindra to take his meal, but he was 
-then in deep sleep, out of which he could not 
-be aroused. 
-
-One after another snakes came, and all 
-lhat she could manage to do, with all her 
-
-
-
-
-wonderful skill, was to fasten them with golden 
-chains. But the goddess would not be defeat- 
-ed in her purpose by the girl. Anxiety for 
-the safety of her husband coupled with her 
-physical exhaustion made it easy for Manasa 
-Devi to cause a drowsiness to come over her, 
-so that, when for a moment she sat by her 
-husband, she closed her eyes; but though they 
-were soon again fixed on the hole through 
-which the snakes had come, it was with an 
-unconscious stare. 
-
-Urged by Manasa Devi, the snake Kalnagini 
-approached the chamber, when it stopped 
-short in deadly fear, as some one shouted from 
-outside 'who is there ?' in a loud hoarse 
-voice. The snake remained motionless for a 
-while. It was Chand's voice that it had heard. 
-Who can ever describe the anguish that was 
-then agitating his breast ? When everything 
-was calm again, Kalnagini slowly proceeded 
-to the room. Behula had a little while before 
-succumbed to sleepiness, and now lay by the 
-side of her husband, unconscious of the 
-approach of the enemy; sleep it was, but not 
-rest; deep furrows of anxiety marked her 
-forehead. 
-
-
-
-
-In great haste Kalnagini drew near 
-Lakshmindra, who in sleep moved his feet a 
-little, and the snake, startled by his movement, 
-bit him instantly. 
-
-Lakshmindra cried : 'Wake Behula, dearest, 
-see, bitten by a snake, I am dying.' 
-
-Aghast with horror, Behula woke up and 
-saw the snake rushing out of the room through 
-the hole : at once with a small chopper, she 
-cut off a part of its tail, and the wounded snake 
-disappeared at once. 
-
-The sun had now risen in the eastern 
-horizon and motionless, like a statue, was the 
-tall figure of Chand standing at the doorway 
-of the bridal chamber with the hintal $tick in 
-his hand, like the great god Siva, carrying his 
-trident. The night had passed and he thought 
-the danger was over. But why then did his 
-heart still beat in fear and his eyes cast an 
-alarmed look on all sides ? 
-
-V 
-
-^NXIOUSLY as Chand had spent that night 
-of vigil, the silent torture suffered by his wife 
-in her home, vaguely dreading a fresh calamity, 
-was still more terrible. No sooner had the 
-
-
-
-twilight made its first appearance than she 
-hurried to the Sonthali hills to see how her 
-son and her daughter-in-law had passed the 
-night, and to offer them her blessings. But her 
-heart sank within her as she heard the sound 
-of stifled wailings proceeding from the chamber. 
-As her attendants pushed the door, it swang 
-open, for, Behula had opened it pursuing the 
-snake but had not bolted it again. Her soft 
-murmurings of grief were now distinctly heard. 
-
-'How smitten am I ! My beloved, I shall hear 
-no more thy sweet speech. Here am I to break 
-my bracelets of shell and wipe away from my 
-forehead the lucky mark. Brighter than the sun 
-or the moon shone thy perfect beauty; a snake 
-has bitten thee and thy beauty is faded. Still 
-thy fingers are as beautiful and soft as buds of 
-the Champaka flowers. Open thine eyes, oh 
-lord, and see the despair of thy hapless wife !' 
-
-When she entered the chamber, followed 
-by her attendants, Sanaka saw Behula seated 
-on her bed with her dead husband's head on 
-her lap; her dishevelled tresses were hanging 
-loosely on her back and her forehead still shone 
-bright with the vermilion mark. She was 
-sobbing but as soon as they entered the chamber 
-
-
-
-
-she became silent. Only one tear still stood 
-on her cheek as a sign of the agony of her 
-grief. Sanaka's attendants began to abuse 
-the unlucky bride : 'Unfortunate Behula, it 
-is thy bad luck that has caused the death 
-of thy husband on the night of his union 
-with thee. The vermilion mark is still fresh 
-and bright on thy forehead, the red dye on 
-thy feet has not yet lost its lustre, and so soon 
-evil comes to thee, the son of our lord --- the 
-only lamp of the house lies dead in the bridal 
-chamber!' 
-
-Sanaka fell down unconscious on the 
-ground like an uprooted tree as she beheld the 
-pale face of her son. Chand had already left 
-the place. Behula did not hear the abuse 
-nor did she pay any heed to anything they 
-were saying. Her mind travelled far away 
-from the spot. She was thinking that she did 
-not, out of shyness, embrace him when he had 
-wished it, nor could she give him any food 
-when he had asked her for it. Alas 1 his last 
-trifling requests had not been granted to him. 
-Her heart broke with remorse. She thought 
-indeed that she was an unlucky wretch, or else 
-whose destiny was so cruel ? Who else had 
-
-
-
-ever lost her husband on her marriage night ? 
-Her eyes were about to ram a flood of tears 
-but she kept them back. 
-
-Once she lifted he eyes and cast a glance 
-at her unconscious mother-in-law whose noble 
-form lay there on the ground as a goddess from 
-heaven. Alas ! she was not permitted to taste 
-the joys of wedded life in that house with such 
-a noble and loving mother-in-law ! 
-
-Lakshmindra's dead body was now carried 
-by his kinsmen to the banks of the Gangoor. 
-Behula did not behave as a bashful girl that 
-she was the day before as the new bride, but 
-followed the funeral procession. A funeral 
-pyre was made of scented wood. Behula stood 
-near the pyre and said : 'If you burn my 
-husband's body I shall throw myself into the 
-fire and die, a Satu But it is against the 
-custom to burn the body of a person bitten 
-by snake; be pleased to make a raft ready 
-and set it afloat on the river, with the body 
-placed on it, so that it may perchance be restored 
-to life by the art of some snake-charmer. I 
-will accompany the dead.' 
-
-Everybody approved Behula's suggestion 
-but none believed her intention to accompany 
-
-
-
-the corpse; it was, they thought, the raving 
-of a bereaved soul. 
-
-But as Behula stepped into the raft and 
-sat near the corpse, every one shuddered. 
-Even those who had abused her, attributing 
-the death of Lakshmindra to her ill-luck, 
-begged her to return. Never before had such a 
-thing been seen. 'Most women' they said, 
-' whether young or old, live as widows after 
-their husbands die, and do not entertain vain 
-hopes of their dead husbands coming back 
-to life.' With tearful eyes they clasped her 
-soft and beautiful arms and in vain entreated 
-her again and again to give up such a terrible 
-resolve. But she remained seated on the raft 
-motionless. Maddened with grief and with 
-her person covered with dust, Sanaka came 
-weeping to the banks of the river and cried : 
-* Come, my unfortunate girl. Let us go home; 
-I shall try to forget my misfortune in your 
-company ! On the marriage day, observing the 
-usual rites, you fasted; come my poor girl to take 
-a handful of rice at our house.' But Behula 
-remained motionless and made no answer. 
-
-It was now noon; intense interest pre- 
-vailed in the city [and the banks of the 
-
-
-
-
-Gangoor were crowded with men and women, 
-who thronged there to witness the pathetic 
-sight. The spectators were overcome and only 
-in broken accents could they give expression 
-to their feelings. 'Oh ! beautiful bride,' they 
-said, 'do not leave the house thus. True you 
-have lost your husband, but the citizens of 
-Champaknagar will respect the wife of their 
-prince as their mother. Pray do not leave us.' 
-Sanaka who was still crying aloud, said : 'Oh 
-my chaste Savitri, do return home to console 
-me in my affliction.'* People came from distant 
-places to behold her and as the raft moved on 
-slowly, they whispered among themselves, 'We 
-have read of Sita and Savitri in our holy books, 
-but here is one, no less virtuous, whom we are 
-fortunate enough to behold in flesh and blood.' 
-
-As the raft drifted away on the stream, 
-Behula felt she was going to that land where 
-there was no death. Sanaka could not be per- 
-suaded to leave the banks, where she had fallen 
-on the sand, frenzied with her grief. Behula at 
-last said aloud from the raft : 'Please keep the 
-lamp burning in the bridal chamber so that on 
-my return home with my husband, restored to 
-life, I may see it there.' 
-
-
-
-
-Hundreds of mourners --- men and women --- 
-repeatedly entreated her to return home, all 
-saying that their hearts would break with grief 
-if she refused them. With her eyes wet with 
-tears she replied tenderly : 'Oh my friends, 
-elders and well-wishers, bless me that my 
-husband may be brought back to life.' 
-
-The raft moved on and on, and by and by 
-was out of sight. The news of this tragedy 
-travelled fast and far. 
+At a little distance away could be seen Chand's stately figure with his eyes lifted heavenwards and with the _hintal_ stick in his hand. His countenance indicated the gravest apprehension as he fixed his eyes upwards in a prayerful attitude; an invocation was repeatedly heard to escape his lips. When the ceremony was over, Chand proposed to Sai that he would presently start for Champaknagar with his son and the bride, despite the custom that the married couple should spend the night in the house of the bride's father. Nilmani Das of Burdwan most emphatically protested against the suggestion, and was supported by Dhanapati, one of Chand's uncles. Amala and other ladies of the locality, assembled for the occasion, protested also strongly against that unheard-of proposal.
+
+Chand then sought a quiet interview with his new relation, Behula's father; but so overpowered was he by his emotion that he was unable, for a long time, to speak; tears rolled down his cheeks, and Sai stood before him struck dumb at his strange behaviour. At last he said in faltering accents: 'My friend, please excuse my weakness, but it is not a trifle that has moved me thus. Alas! it has been prophesied that my son is destined to die by a snake-bite in his nuptial chamber. My six sons fell victims to the ire of Manasa Devi; you may perhaps have heard of the hostility between the goddess and myself. I have erected a well fortified steel building on the Sonthali hills at the extremity of Champaknagar. My son and his bride must be lodged there this night. After the fatal night is over and everything is safe, Lakshmindra will come here with his wife and you will be able to enjoy their society as long as you may wish. My son is now your son too. You will wish also to see him protected from danger.' Saibene was shocked to hear this. 'Why did you' he said, 'conceal all these things from me? If I had been aware of this I would never have consented to this marriage. It is impossible, however, that I should oppose the precaution you desire to take; so let the bride and bridegroom go to the place of safety you have prepared for them.'
+
+## 4.
+
+The magnificent marriage ceremonies were brought in this unwonted manner to a close full of misgivings for all the participants, and Chand then led his son and daughter-in-law to the steel house, over which he was to watch all night, stick in hand, to keep the sentries on the alert.
+
+As Behula entered the building, she trembled with a strange fear. Her fear was increased when she saw her husband, as though forgetting her and everything else, fall at once into what appeared a heavy sleep. Deep misgivings came over her as, with her eyes glistening with tears, she sat down on a corner of the bed on which he lay.
+
+By a careless movement of her hand she wiped off from her forehead the red mark of luck. She now looked like a streak of light, half-concealed by clouds, for, through her melancholy, shone her beauty --- bright as the sun. She restored the vermilion on her forehead and sat quietly watching her sleeping lord.
+
+She had already come to know of the ominous prediction. As Lakshmindra slept, she gazed on him, as the priest does on the deity he worships. The garland of flowers he wore was hanging loosely about his breast, and as he lay there, adorned with marks of sandal paste, he looked like a sylvan deity. In putting his garland straight on his breast she touched him lightly and he woke and entreated her to come closer to him to be locked in his embrace. The bashful maiden moved away. Lakshmindra, still in his strange sleepiness, was soon unconscious again of her presence. Behula again came near her husband and sat silently watching him. When he woke again he saw his wife seated in a corner of his bed, bright as a golden statue, and said to her: 'I do not know why at this dead hour of night, I feel a strange hunger. Could you, dear one, cook something for me and pardon me for such a request at this time.' Then again he fell fast asleep. How was she in the bridal chamber, and at such an hour of the night, to have all that was necessary to prepare the food he had asked for? But there was an earthen pot and some rice placed there for the performance of certain marriage rites and there were for the same purpose some green cocoanuts with which, she saw, she would be able to build a rough fire-place, using the milk of the nut to cook the rice in, and her clothes to kindle the fire.
+
+Whilst this was going on in the bridal chamber let us see what the dreaded goddess was doing in her abode in the clouds that hovered on the horizon? She was busy summoning her snakes to despatch them on their errand. Above her dwelling was a burning flame which wavered like a banner; the priceless gems from serpents' hoods glittered everywhere in her room. Snakes of such various kinds as one could hardly believe to have existed, of all sizes and every imaginable colour, hastened to attend the call of the goddess from every direction. As they rushed on they looked like flashes of lightning, casting a lurid glow around them.
+
+When the Devi enquired who amongst them could go and kill Lakshmindra, all bent their hoods low in mute obeisance. A snake whose eyes burnt like living fire, apparently of a savage mood, broke the silence by saying: 'Oh Queen, thy orders are law to us, but no snake can go near that spot and live. The poisonous emanations of the herbs planted on the Sonthali hills choked me as I inhaled them.' The three-headed _Mahijangha_, came forward next, displaying its venomous fangs, and said: 'Who will save us from those dreadful peacocks and ichneumons? My cousins have been obliged to desert the hills which were for many generations their ancestral home, and have fled to the Southern mountains for fear of those terrible creatures.' _Damsaka_, whose eye-balls were rolling with rage, then advanced and said: 'Chand Sadagar has brought all the snake-charmers of the world to the Sonthali hills. Whenever they come across a hole, they utter mysterious _mantras_ and throw poisonous roots into it, and if unfortunately any serpent happens to repose there, he is sure to die. No doubt the building has a small hole by which we could enter it --- but the sentinels around it have taken so much opium and drugs that their red eyes are a terror to us, and we dare not approach them.'
+
+These excuses only angered the goddess. 'I do not like,' she said, 'to hear all these arguments from you. Is there no one who will face the danger, and entering by the little hole, I have had made for the purpose, bite Lakshmindra? Everyone of you are well aware of the perils but we need not wait to hear them told here by cowards. I want the boldest amongst you to come forward and speak.'
+
+As the Devi said thus, the snake _Bankaraj_ spread out its ample hood and touched her feet submissively and rushed towards the Sonthali hills.
+
+At that moment, in the fortified abode, intended to keep her husband safe, Behula was cooking the rice he had asked for. Every now and then an ominous sound came from various directions, which added terror to the dreadful night. Could it be the breath of the sleepless merchant, who struggled to suppress the anguish of his soul and was guarding the chamber from outside, in tense anxiety? Suddenly Behula became aware that coal dust was falling from the wall in one corner of the chamber. Through the hole, made by the architect of the building, the snake _Bankaraj_ now entered the chamber. Behula put a little milk and some plantains in a golden cup and held it to the snake and, unable to resist the tempting food, it began to eat, when she secured it with a golden chain. Later in the night, the serpents _Kaladanta_ and _Udaykala_ were successively captured by Behula in a like manner. Towards dawn she called Lakshmindra to take his meal, but he was then in deep sleep, out of which he could not be aroused.
+
+One after another snakes came, and all that she could manage to do, with all her wonderful skill, was to fasten them with golden chains. But the goddess would not be defeated in her purpose by the girl. Anxiety for the safety of her husband coupled with her physical exhaustion made it easy for Manasa Devi to cause a drowsiness to come over her, so that, when for a moment she sat by her husband, she closed her eyes; but though they were soon again fixed on the hole through which the snakes had come, it was with an unconscious stare.
+
+Urged by Manasa Devi, the snake _Kalnagini_ approached the chamber, when it stopped short in deadly fear, as some one shouted from outside 'who is there?' in a loud hoarse voice. The snake remained motionless for a while. It was Chand's voice that it had heard. Who can ever describe the anguish that was then agitating his breast? When everything was calm again, _Kalnagini_ slowly proceeded to the room. Behula had a little while before succumbed to sleepiness, and now lay by the side of her husband, unconscious of the approach of the enemy; sleep it was, but not rest; deep furrows of anxiety marked her forehead.
+
+In great haste _Kalnagini_ drew near Lakshmindra, who in sleep moved his feet a little, and the snake, startled by his movement, bit him instantly.
+
+Lakshmindra cried: 'Wake Behula, dearest, see, bitten by a snake, I am dying.'
+
+Aghast with horror, Behula woke up and saw the snake rushing out of the room through the hole: at once with a small chopper, she cut off a part of its tail, and the wounded snake disappeared at once.
+
+The sun had now risen in the eastern horizon and motionless, like a statue, was the tall figure of Chand standing at the doorway of the bridal chamber with the _hintal_ stick in his hand, like the great god Siva, carrying his trident. The night had passed and he thought the danger was over. But why then did his heart still beat in fear and his eyes cast an alarmed look on all sides?
+
+## 5.
+
+Anxiously as Chand had spent that night of vigil, the silent torture suffered by his wife in her home, vaguely dreading a fresh calamity, was still more terrible. No sooner had the twilight made its first appearance than she hurried to the Sonthali hills to see how her son and her daughter-in-law had passed the night, and to offer them her blessings. But her heart sank within her as she heard the sound of stifled wailings proceeding from the chamber. As her attendants pushed the door, it swang open, for, Behula had opened it pursuing the snake but had not bolted it again. Her soft murmurings of grief were now distinctly heard. 'How smitten am I! My beloved, I shall hear no more thy sweet speech. Here am I to break my bracelets of shell and wipe away from my forehead the lucky mark. Brighter than the sun or the moon shone thy perfect beauty; a snake has bitten thee and thy beauty is faded. Still thy fingers are as beautiful and soft as buds of the _Champaka_ flowers. Open thine eyes, oh lord, and see the despair of thy hapless wife!'
+
+When she entered the chamber, followed by her attendants, Sanaka saw Behula seated on her bed with her dead husband's head on her lap; her dishevelled tresses were hanging loosely on her back and her forehead still shone bright with the vermilion mark. She was sobbing but as soon as they entered the chamber she became silent. Only one tear still stood on her cheek as a sign of the agony of her grief. Sanaka's attendants began to abuse the unlucky bride: 'Unfortunate Behula, it is thy bad luck that has caused the death of thy husband on the night of his union with thee. The vermilion mark is still fresh and bright on thy forehead, the red dye on thy feet has not yet lost its lustre, and so soon evil comes to thee, the son of our lord --- the only lamp of the house lies dead in the bridal chamber!'
+
+Sanaka fell down unconscious on the ground like an uprooted tree as she beheld the pale face of her son. Chand had already left the place. Behula did not hear the abuse nor did she pay any heed to anything they were saying. Her mind travelled far away from the spot. She was thinking that she did not, out of shyness, embrace him when he had wished it, nor could she give him any food when he had asked her for it. Alas! his last trifling requests had not been granted to him. Her heart broke with remorse. She thought indeed that she was an unlucky wretch, or else whose destiny was so cruel? Who else had ever lost her husband on her marriage night? Her eyes were about to ram a flood of tears but she kept them back.
+
+Once she lifted he eyes and cast a glance at her unconscious mother-in-law whose noble form lay there on the ground as a goddess from heaven. Alas! she was not permitted to taste the joys of wedded life in that house with such a noble and loving mother-in-law!
+
+Lakshmindra's dead body was now carried by his kinsmen to the banks of the Gangoor. Behula did not behave as a bashful girl that she was the day before as the new bride, but followed the funeral procession. A funeral pyre was made of scented wood. Behula stood near the pyre and said: 'If you burn my husband's body I shall throw myself into the fire and die, a _Sati_. But it is against the custom to burn the body of a person bitten by snake; be pleased to make a raft ready and set it afloat on the river, with the body placed on it, so that it may perchance be restored to life by the art of some snake-charmer. I will accompany the dead.'
+
+Everybody approved Behula's suggestion but none believed her intention to accompany the corpse; it was, they thought, the raving of a bereaved soul.
+
+But as Behula stepped into the raft and sat near the corpse, every one shuddered. Even those who had abused her, attributing the death of Lakshmindra to her ill-luck, begged her to return. Never before had such a thing been seen. 'Most women' they said, 'whether young or old, live as widows after their husbands die, and do not entertain vain hopes of their dead husbands coming back to life.' With tearful eyes they clasped her soft and beautiful arms and in vain entreated her again and again to give up such a terrible resolve. But she remained seated on the raft motionless. Maddened with grief and with her person covered with dust, Sanaka came weeping to the banks of the river and cried: 'Come, my unfortunate girl. Let us go home; I shall try to forget my misfortune in your company! On the marriage day, observing the usual rites, you fasted; come my poor girl to take a handful of rice at our house.' But Behula remained motionless and made no answer.
+
+It was now noon; intense interest prevailed in the city and the banks of the Gangoor were crowded with men and women, who thronged there to witness the pathetic sight. The spectators were overcome and only in broken accents could they give expression to their feelings. 'Oh! beautiful bride,' they said, 'do not leave the house thus. True you have lost your husband, but the citizens of Champaknagar will respect the wife of their prince as their mother. Pray do not leave us.' Sanaka who was still crying aloud, said: 'Oh my chaste _Savitri_, do return home to console me in my affliction.' People came from distant places to behold her and as the raft moved on slowly, they whispered among themselves, 'We have read of _Sita_ and _Savitri_ in our holy books, but here is one, no less virtuous, whom we are fortunate enough to behold in flesh and blood.'
+
+As the raft drifted away on the stream, Behula felt she was going to that land where there was no death. Sanaka could not be persuaded to leave the banks, where she had fallen on the sand, frenzied with her grief. Behula at last said aloud from the raft: 'Please keep the lamp burning in the bridal chamber so that on my return home with my husband, restored to life, I may see it there.'
+
+Hundreds of mourners --- men and women --- repeatedly entreated her to return home, all saying that their hearts would break with grief if she refused them. With her eyes wet with tears she replied tenderly: 'Oh my friends, elders and well-wishers, bless me that my husband may be brought back to life.'
+
+The raft moved on and on, and by and by was out of sight. The news of this tragedy travelled fast and far.
 
 Alone on a raft a young girl had drifted 
 away with a corpse. For a long time after 
