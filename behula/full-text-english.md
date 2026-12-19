@@ -319,445 +319,77 @@ Hundreds of mourners --- men and women --- repeatedly entreated her to return ho
 
 The raft moved on and on, and by and by was out of sight. The news of this tragedy travelled fast and far.
 
-Alone on a raft a young girl had drifted 
-away with a corpse. For a long time after 
-that, no one could describe the scene without 
-being moved to tears, and the Gangoor on which 
-this supreme act of loving devotion had been 
-performed* became to those who lived on its 
-banks, holy as the mother Ganges herself. 
-People gathered dust from its banks --- the dust 
-trodden by Behula--- and kept it in their temples 
-as sacred, sanctified by sacrifice. 
-
-After that terrible day Sanaka lay on her 
-bed scarcely conscious of what was going on 
-around her; Chand had left his home and it 
-was said that he had gone mad and was 
-wandering distracted in the depths of the 
-forests. 
-
-
-
-
-VI 
-
-BUT Chand had not lost his reason. In this 
-new and heavy trial that had fallen upon 
-him he turned again to his deity; wearing the 
-drab cloth of a Sannyasin with a string of 
-Rudraksha round his neck, he was seeking in 
-communion with his god the strength to bear 
-this calamity. He roamed about the forests of 
-the Sonthali hills and remained absorbed in 
-the contemplation of Siva and soon saw 
-nothing but his god revealed to him far and 
-near in the whole universe. When in the even- 
-ing the dark clouds were seen hovering about 
-the summits of the lofty hills, they appeared 
-to him as the locks of the great god. In the 
-silvery waters of the Gangoor, flowing down 
-the hills, he saw the holy stream of the Ganges 
-coming out of the divine locks. The sight of 
-the full blown lilies would remind him of the 
-three eyes of Siva. When there was darkness 
-around and the young moon appeared through 
-the dusky mountain tops, how beautiful, 
-thought the merchant, was Siva's face covered 
-with his curling hair, and he would salute the 
-mountain a thousand times as an emblem of 
-the deity he worshipped. At the close of the 
-
-
-night when the mountainous regions were seen 
-deemly lighted by faded stars, he would see in 
-them beads of rosary that adorned the neck of 
-the god and sometimes the white ashes on his 
-divine body. He would recite hymns in his 
-praise and remain absorbed for long in contem- 
-plation. At times the low murmurings of the 
-Gangoor would seem to him as the mystic 
-Omkam uttered by the great god. Thus whole 
-day and night he remained absorbed in medi- 
-tation on him. 
-
-But his mind was not free from woeful 
-recollections. Every now and then it seemed 
-to him that some one was crying aloud in an 
-agonising voice, 'Where is my Lakshmindra ?' 
-and, unable, as if through exhaustion, to say 
-any more, the mourner's voice would sink low 
-till it became inaudible, and then, except for 
-the sound of deep sighs, nothing could be 
-heard. Thus agitated by the creations of his 
-own fancy, the restless merchant-prince would 
-fix his troubled gaze in the direction of his 
-palace and tears would stand on his eyes. 
-
-Sometimes his meditation drifted to strange 
-subjects, and he fancied that he saw a girl 
-travelling to regions unknown with the corpse 
-
-
-
-of him who was his dearest. It took him a 
-moment to recollect who that girl was, and in 
-the next instant his eyes would be seen suffused 
-with tears. When again he recovered himself, 
-he would loudly recite hymns in honour of 
-Siva, the solemn sound of which would cause 
-those mountainous regions to reverberate. 
-
-vn 
-
-1[HE news of the calamity had found its 
-
-way to Nichhaninagar, but it was kept from 
-Saibene and the members of his family. Strange 
-forebodings, however, troubled Amala. She 
-marked with apprehension every little incident 
-which was held to be inauspicious, and thought 
-it was the harbinger of an approaching disas- 
-ter. She unconsciously shed tears as the 
-question whether any mishap had overtaken 
-her daughter crossed her troubled mind. 
-
-Her suspicion was confirmed at last, for she 
-heard some one saying : 'Send your sons to 
-Champaknagar to get information about their 
-sister.' The behest made in a tone of suppressed 
-grief, confirmed her mis-givings, and she 
-sent her sons Harisadhu, Subal and Sriram 
-
-
-
-
-forthwith to the city. They took with them 
-various articles of food, dresses and other pre- 
-sents for the merchant of Champaknagar. On 
-their way they were told the terrible story of 
-their dearest sister's cruel fate and the desper- 
-ate thing she had done. 
-
-The brothers were struck dumb by the 
-news, and indeed ere they had travelled far, 
-they saw Behula upon a raft, sitting like a 
-statue and gazing fixedly at her husband's 
-lifeless body. Tossed by the waves, the raft 
-alternately plunged into the water and rose up 
-on the surface, and Behula, pale and emaciated, 
-sat heedless to its movements. The bright 
-mark of luck was still on her forehead, and her 
-wet cloth fluttered in the wind. Allegators 
-rushing from all sides, tried to devour the body, 
-but by waving her hand Behula scared them 
-away. 
-
-Harisadhu addressing her in a voice choked 
-with tears said : 'Sister, what is it that has 
-brought you to this condition ? It is only two 
-days ago that we sent you to Champaknagar, 
-dressed like a queen; how within such a short 
-time have these terrible things -happened to 
-you?' And they cried aloud. 
-
-
-
-Behula gave no reply, but gently touched 
-her forehead with her hand, implying that all 
-was due to her bad luck, and what she could 
-not say, her tears told with an appeal that 
-moved the brothers more than speech. 
-
-Harisadhu said in a tremulous voice : 'No 
-one has any control over one's destiny; bring 
-the raft to the banks and let us make a pyre 
-of scented wood and burn the body. What is 
-the good of drifting with it on the river ? The 
-heartless merchant has sent the living with the 
-dead down to meet a watery grave. How 
-cruel are the inhabitants of Champaknagar I 
-We shall never allow you to go there 
-again.' 
-
-Behula shook her head. She said : 'If 1 
-can ever restore my husband to life, I shall go 
-back, but otherwise his lot and mine are so 
-bound up that they will never be severed.' 
-
-The people ashore wept bitterly at this 
-terrible sight. Harisadhu said again : 'Come 
-home, you will be installed there as the guiding 
-angel. You are the darling of our mother --- our 
-only sister. Though you are not permitted to 
-wear tlie ^hell bracelets of a bride, we shall 
-adorn you in our brotherly love; in the place 
-
-
-
-of vermilion, we shall adorn your forehead 
-with scented powder, and if you have to live a 
-life of austere simplicity, it will be our joy to 
-share it with you. Oh sister, see to what a 
-danger you expose yourself! Allegators and 
-sharks may devour you, or as you are so young, 
-and beautiful, some wicked person may do you 
-harm.' 
-
-But Behula only replied : 'Brothers, go 
-back. It will not be possible for me to return 
-home as a widow. Please tell our dear mother 
-that I am still with one to whom I have been 
-given and cannot for a moment live apart from 
-him. Put the food you have brought for me 
-under yonder Champaka tree, and when my 
-husband is restored to life, it will be partaken 
-of by both of us together. Why, oh dear 
-brothers, are you weeping for me ?' 
-
-She could speak no more as her eyes were 
-blinded with tears, and slowly the raft moved 
-on till by and by it was out of sight. 
-
-Oh, who is drifting there on a raft with 
-the corpse of her husband. We have seen 
-many a consort true to her lord in life, but 
-here, behold one who is true in death I The red 
-mark of luck adorns the forehead of many a 
-
-
-
-
-
-bride, but here see the mark, fresh as that of 
-any young wife, on the forehead of a widow I 
-The dark still waters of the Gangoor, lit up 
-with the glorious rays of the morning sun, added 
-lustre to the crimson mark and, in the darkness 
-of the night, its waters reflected the radiant 
-stars that lent a mild and angelic brilliance to 
-her form. 
-
-Soon after, the raft reached a landing 
-place called Bagerghat; her husband's body, 
-from which life had long departed, began to 
-decay; the form whose beauty just lately 
-transported her into the bliss of heaven, was 
-being destroyed by worms. Wherever she 
-noticed a temple on the river banks, she at once 
-got out and worshipped the presiding deity 
-with tears as her only offerings. 
-
-At Godaghat a hideous fisherman whose 
-legs were swollen with the disease of the 
-country, and who wore a shell necklace 
-and a pair of earrings, was struck by 
-Behula's rare beauty. He had four wives, 
-all of whom, he assured Behula, fared happily 
-and lived easy lives, and he offered to give her 
-the foremost rank amongst them all if she 
-would only consent to marry him. When 
-
-
-
-
-
-
-she turned away without even knowing what 
-he had said, he jumped into the water to seize 
-her. Behula cast an indignant look on him, and, 
-caught by the tide, he was carried far away 
-and disappeared under the waters. 
-
-Two brothers, Dhona and Mona were 
-sailing on the river in a boat. Both cast looks 
-of desire on the unhappy young widow, and 
-fell to fighting for her; the boat was upset 
-and they were both drowned. 
-
-A physician approached Behula and said 
-that he would restore her husband to life; 
-but, as she looked into his eyes and saw them 
-to be burning with unholy desire, she left the 
-place in horror. The thought that people were 
-capable of insulting her, even when in the lowest 
-depths of grief, afBicted her, and she wept as she 
-reflected on the wickedness of men. 
-
-Day after day passed. The river now flowed 
-in a southern direction. Behula was constantly 
-busy driving away the creatures that attacked 
-the precious body; but how could she check the 
-decay that had set in causing the flesh to fall 
-off the bones and drop into the river ? 
-
-Where she was going, Behula had no idea; 
-but she was unconsciously practising that 
-
-
-
-austere asceticism which invests those who 
-practise it with superhuman powers. She did 
-not know how or in what way her husband 
-would be brought back to life, but in proportion 
-to the severity of her sufferings she felt 
-encouraged by some unknown power to hope on. 
-God alone knew her misery and He would not, 
-nay, could not, she thought, forsake her in the 
-depths of her grief. 
-
-Now, however, a fresh danger confronted 
-her. The raft which consisted of a few plantain 
-trees, joined together by bamboo sticks, began 
-to fall to pieces. Behula was in despair. 
-Alas, what would become of her ! Not know- 
-ing what to do, she embraced the precious 
-relic, all that remained of her beloved husband, 
-as her only support, and prayed to God. 
-Suddenly a noble figure appeared to her mental 
-eye, as though standing before her. 
-
-It was Sanaka, her mother-in-law. Though 
-she had seen her only once, she could not forget 
-a face which bore such a striking resemblance 
-to her husband's. Whilst her attention was 
-thus engrossed for a moment, the raft was 
-completely repaired by an unseen hand, and 
-when she feared that she was on the point of 
-
-
-
-sinking into the water, she suddenly found! 
-that her frail craft was mended. 
-
-A few days later, the raft came to a 
-landing ghat, where people brought food for 
-Behuia. Whilst taking some of it, she asked 
-those who offered it to bless her that she 
-might bring her husband back to life. 'Where 
-is thy husband,' they enquired; and as she 
-pointed to the skeleton, for that was all there 
-was now on the raft with her, they were deeply 
-moved and said with tears in their eyes : 'We 
-all implore the mercy of God whole-heartedly, 
-and pray that He ma}' restore thy dead husband 
-to life.' 
-
-After a time the raft came to another 
-landing place called Noadarghat 
-
-People bn the banks were charmed with 
-Behula's unearthly beauty, and looked at her 
-again and again as they passed her. They 
-could not understand why such a lovely girl 
-should be drifting on the river with a bleached 
-skeleton by her. 
-
-
-^FTER six months' drifting, all that 
-remained of Lakshmindra was a few 
-bones, whilst Behula, worn by sufferings, was 
-reduced to a living skeleton. The exquisite and 
-faultless beauty of her person had vanished. 
-'The flower of fourteen summers,' as she 
-was at the time of her marriage, was now 
-withered. No one, not her own mother even, 
-would have known her now; the sweet and 
-lovely smile that had once played upon her 
-lips, revealing their coral treasure, had disap- 
-peared; one beauty remained to her however, 
-and it was in the supernatural and heavenly 
-glow that shone in her countenance, full of 
-mystic light. 
-
-After these six months of silent anguish the 
-power of hell was to be loosed upon her, to trv 
-her constancy of purpose. 
-
-It was evening; and the mighty waves 
-of the river made a dreadful sound, adding 
-terror to the darkness. All the creatures that 
-dwell in the water were darting from the 
-river, whilst on the raft Behula, still as a statue, 
-was guarding the skeleton. The gusts of wind 
-
-
-
-kept up a fearful concert with the sound of the 
-waves. Behula's ears were now deafened and 
-she did not know where she was, whether on 
-the land or on the water; she could not say in 
-which direction lay the sky, or the river, or from 
-which quarter the wind blew, and the source 
-from which darkness descended. She was 
-bewildered. There was no moon in the sky, nor 
-stars, nor was there the light on any boat to be 
-seen. Over everything impenetrable darkness 
-was spread, and she felt as if she whs being 
-carried on the back of a huge snake, which was 
-hissing appallingly, as it went on with its 
-burden. It was the river leading her fast to 
-where the mockery of demons was to add the 
-last drop to her cup of anguish. No words will 
-ever tell what she felt when, out of the darkness, 
-came a loud and hideous laugh. She then heard 
-jeering voices saying; 'How could the dead 
-come to life again ? Give up your foolish idea 
-and return home;' then the shrieking horrible 
-laughter came from all sides at once. But she 
-held her husband's skeleton in her close embrace, 
-and the sound died away not to be heard again. 
-
-Behula then heard wolves and jackels 
-crying aloud as they said, 'Give up those bones 
-
-
-to US, They will be of no use to you. You are 
-very kind, we know, please do not deprive us 
-of them.' Behula was alarmed and, in order 
-to protect the skeleton from the clutches of 
-beasts, pressed it to her breast and remained 
-firm in an attitude of prayer. The beasts then 
-passed out of sight. 
-
-Then a mockery of another kind began; the 
-clouds opened, unveiling the moon for a little 
-while, and, beyond the clouds, lit up by the 
-moon -beams, she saw a scene of unearthly beauty. 
-A great multitude of men and women were 
-gathered together as if participating in some 
-joyful festivities. The handsomest of all the 
-men called her and said : 'Behula, fie on you ! 
-Leave that loathsome skeleton aside and, after 
-having bathed in perfumed water, dress yourself 
-in rich and gorgeous attire and join us; the 
-youth of a woman is transient, once lost 
-it is gone for ever like the water that runs 
-in the stream; let us enjoy life in sweet con- 
-versation in the midst of other pleasures.' 
-Behula saw that it was no dream and that 
-the persons whom she beheld were all living 
-beings and their voices were clearly to be 
-heard. With feelings of disdain she shut her 
-
-
-eyes and closed her ears and hugged the skeleton 
-still more tightly as if it alone afforded her a 
-woman's protection, and the scene vanished 
-gradually from her sight. 
-
-The bitter cold then made her shiver. The 
-wind added to the inclemency of the weather, 
-and, as it blew upon her half- denuded form, 
-it cut her like a knife. In her suffering she now 
-saw a handsome youth at a little distance, 
-seated on a soft and warm couch and surrounded 
-by every comfort, beckoning her to come 
-to him. Behula shut her eyes again in contempt 
-and, as if to seek comfort from the cold also, 
-embraced the skeleton, and soon the young man 
-was to be seen no more and the severity of the 
-weather was softened. 
+Alone on a raft a young girl had drifted away with a corpse. For a long time after that, no one could describe the scene without being moved to tears, and the Gangoor on which this supreme act of loving devotion had been performed, became to those who lived on its banks, holy as the mother Ganges herself. People gathered dust from its banks --- the dust trodden by Behula --- and kept it in their temples as sacred, sanctified by sacrifice.
+
+After that terrible day Sanaka lay on her bed scarcely conscious of what was going on around her; Chand had left his home and it was said that he had gone mad and was wandering distracted in the depths of the forests.
+
+## 6.
+
+But Chand had not lost his reason. In this new and heavy trial that had fallen upon him he turned again to his deity; wearing the drab cloth of a Sannyasin with a string of Rudraksha round his neck, he was seeking in communion with his god the strength to bear this calamity. He roamed about the forests of the Sonthali hills and remained absorbed in the contemplation of Siva and soon saw nothing but his god revealed to him far and near in the whole universe. When in the evening the dark clouds were seen hovering about the summits of the lofty hills, they appeared to him as the locks of the great god. In the silvery waters of the Gangoor, flowing down the hills, he saw the holy stream of the Ganges coming out of the divine locks. The sight of the full blown lilies would remind him of the three eyes of Siva. When there was darkness around and the young moon appeared through the dusky mountain tops, how beautiful, thought the merchant, was Siva's face covered with his curling hair, and he would salute the mountain a thousand times as an emblem of the deity he worshipped. At the close of the night when the mountainous regions were seen deemly lighted by faded stars, he would see in them beads of rosary that adorned the neck of the god and sometimes the white ashes on his divine body. He would recite hymns in his praise and remain absorbed for long in contemplation. At times the low murmurings of the Gangoor would seem to him as the mystic _Omkara_ uttered by the great god. Thus whole day and night he remained absorbed in meditation on him.
+
+But his mind was not free from woeful recollections. Every now and then it seemed to him that some one was crying aloud in an agonising voice, 'Where is my Lakshmindra?' and, unable, as if through exhaustion, to say any more, the mourner's voice would sink low till it became inaudible, and then, except for the sound of deep sighs, nothing could be heard. Thus agitated by the creations of his own fancy, the restless merchant-prince would fix his troubled gaze in the direction of his palace and tears would stand on his eyes.
+
+Sometimes his meditation drifted to strange subjects, and he fancied that he saw a girl travelling to regions unknown with the corpse of him who was his dearest. It took him a moment to recollect who that girl was, and in the next instant his eyes would be seen suffused with tears. When again he recovered himself, he would loudly recite hymns in honour of Siva, the solemn sound of which would cause those mountainous regions to reverberate.
+
+## 7.
+
+The news of the calamity had found its way to Nichhaninagar, but it was kept from Saibene and the members of his family. Strange forebodings, however, troubled Amala. She marked with apprehension every little incident which was held to be inauspicious, and thought it was the harbinger of an approaching disaster. She unconsciously shed tears as the question whether any mishap had overtaken her daughter crossed her troubled mind.
+
+Her suspicion was confirmed at last, for she heard some one saying: 'Send your sons to Champaknagar to get information about their sister.' The behest made in a tone of suppressed grief, confirmed her mis-givings, and she sent her sons Harisadhu, Subal and Sriram forthwith to the city. They took with them various articles of food, dresses and other presents for the merchant of Champaknagar. On their way they were told the terrible story of their dearest sister's cruel fate and the desperate thing she had done.
+
+The brothers were struck dumb by the news, and indeed ere they had travelled far, they saw Behula upon a raft, sitting like a statue and gazing fixedly at her husband's lifeless body. Tossed by the waves, the raft alternately plunged into the water and rose up on the surface, and Behula, pale and emaciated, sat heedless to its movements. The bright mark of luck was still on her forehead, and her wet cloth fluttered in the wind. Allegators rushing from all sides, tried to devour the body, but by waving her hand Behula scared them away.
+
+Harisadhu addressing her in a voice choked with tears said: 'Sister, what is it that has brought you to this condition? It is only two days ago that we sent you to Champaknagar, dressed like a queen; how within such a short time have these terrible things happened to you?' And they cried aloud.
+
+Behula gave no reply, but gently touched her forehead with her hand, implying that all was due to her bad luck, and what she could not say, her tears told with an appeal that moved the brothers more than speech.
+
+Harisadhu said in a tremulous voice: 'No one has any control over one's destiny; bring the raft to the banks and let us make a pyre of scented wood and burn the body. What is the good of drifting with it on the river? The heartless merchant has sent the living with the dead down to meet a watery grave. How cruel are the inhabitants of Champaknagar! We shall never allow you to go there again.'
+
+Behula shook her head. She said: 'If I can ever restore my husband to life, I shall go back, but otherwise his lot and mine are so bound up that they will never be severed.'
+
+The people ashore wept bitterly at this terrible sight. Harisadhu said again: 'Come home, you will be installed there as the guiding angel. You are the darling of our mother --- our only sister. Though you are not permitted to wear the shell bracelets of a bride, we shall adorn you in our brotherly love; in the place of vermilion, we shall adorn your forehead with scented powder, and if you have to live a life of austere simplicity, it will be our joy to share it with you. Oh sister, see to what a danger you expose yourself! Allegators and sharks may devour you, or as you are so young, and beautiful, some wicked person may do you harm.'
+
+But Behula only replied: 'Brothers, go back. It will not be possible for me to return home as a widow. Please tell our dear mother that I am still with one to whom I have been given and cannot for a moment live apart from him. Put the food you have brought for me under yonder _Champaka_ tree, and when my husband is restored to life, it will be partaken of by both of us together. Why, oh dear brothers, are you weeping for me?'
+
+She could speak no more as her eyes were blinded with tears, and slowly the raft moved on till by and by it was out of sight.
+
+Oh, who is drifting there on a raft with the corpse of her husband. We have seen many a consort true to her lord in life, but here, behold one who is true in death! The red mark of luck adorns the forehead of many a bride, but here see the mark, fresh as that of any young wife, on the forehead of a widow! The dark still waters of the Gangoor, lit up with the glorious rays of the morning sun, added lustre to the crimson mark and, in the darkness of the night, its waters reflected the radiant stars that lent a mild and angelic brilliance to her form.
+
+Soon after, the raft reached a landing place called Bagerghat; her husband's body, from which life had long departed, began to decay; the form whose beauty just lately transported her into the bliss of heaven, was being destroyed by worms. Wherever she noticed a temple on the river banks, she at once got out and worshipped the presiding deity with tears as her only offerings.
+
+At Godaghat a hideous fisherman whose legs were swollen with the disease of the country, and who wore a shell necklace and a pair of earrings, was struck by Behula's rare beauty. He had four wives, all of whom, he assured Behula, fared happily and lived easy lives, and he offered to give her the foremost rank amongst them all if she would only consent to marry him. When she turned away without even knowing what he had said, he jumped into the water to seize her. Behula cast an indignant look on him, and, caught by the tide, he was carried far away and disappeared under the waters.
+
+Two brothers, Dhona and Mona were sailing on the river in a boat. Both cast looks of desire on the unhappy young widow, and fell to fighting for her; the boat was upset and they were both drowned.
+
+A physician approached Behula and said that he would restore her husband to life; but, as she looked into his eyes and saw them to be burning with unholy desire, she left the place in horror. The thought that people were capable of insulting her, even when in the lowest depths of grief, afflicted her, and she wept as she reflected on the wickedness of men.
+
+Day after day passed. The river now flowed in a southern direction. Behula was constantly busy driving away the creatures that attacked the precious body; but how could she check the decay that had set in causing the flesh to fall off the bones and drop into the river?
+
+Where she was going, Behula had no idea; but she was unconsciously practising that austere asceticism which invests those who practise it with superhuman powers. She did not know how or in what way her husband would be brought back to life, but in proportion to the severity of her sufferings she felt encouraged by some unknown power to hope on. God alone knew her misery and He would not, nay, could not, she thought, forsake her in the depths of her grief.
+
+Now, however, a fresh danger confronted her. The raft which consisted of a few plantain trees, joined together by bamboo sticks, began to fall to pieces. Behula was in despair. Alas, what would become of her! Not knowing what to do, she embraced the precious relic, all that remained of her beloved husband, as her only support, and prayed to God. Suddenly a noble figure appeared to her mental eye, as though standing before her.
+
+It was Sanaka, her mother-in-law. Though she had seen her only once, she could not forget a face which bore such a striking resemblance to her husband's. Whilst her attention was thus engrossed for a moment, the raft was completely repaired by an unseen hand, and when she feared that she was on the point of sinking into the water, she suddenly found that her frail craft was mended.
+
+A few days later, the raft came to a landing ghat, where people brought food for Behula. Whilst taking some of it, she asked those who offered it to bless her that she might bring her husband back to life. 'Where is thy husband,' they enquired; and as she pointed to the skeleton, for that was all there was now on the raft with her, they were deeply moved and said with tears in their eyes: 'We all implore the mercy of God whole-heartedly, and pray that He may restore thy dead husband to life.'
+
+After a time the raft came to another landing place called Noadarghat.
+
+People on the banks were charmed with Behula's unearthly beauty, and looked at her again and again as they passed her. They could not understand why such a lovely girl should be drifting on the river with a bleached skeleton by her.
+
+## 8.
+
+After six months' drifting, all that remained of Lakshmindra was a few bones, whilst Behula, worn by sufferings, was reduced to a living skeleton. The exquisite and faultless beauty of her person had vanished. 'The flower of fourteen summers,' as she was at the time of her marriage, was now withered. No one, not her own mother even, would have known her now; the sweet and lovely smile that had once played upon her lips, revealing their coral treasure, had disappeared; one beauty remained to her however, and it was in the supernatural and heavenly glow that shone in her countenance, full of mystic light.
+
+After these six months of silent anguish the power of hell was to be loosed upon her, to try her constancy of purpose.
+
+It was evening; and the mighty waves of the river made a dreadful sound, adding terror to the darkness. All the creatures that dwell in the water were darting from the river, whilst on the raft Behula, still as a statue, was guarding the skeleton. The gusts of wind kept up a fearful concert with the sound of the waves. Behula's ears were now deafened and she did not know where she was, whether on the land or on the water; she could not say in which direction lay the sky, or the river, or from which quarter the wind blew, and the source from which darkness descended. She was bewildered. There was no moon in the sky, nor stars, nor was there the light on any boat to be seen. Over everything impenetrable darkness was spread, and she felt as if she was being carried on the back of a huge snake, which was hissing appallingly, as it went on with its burden. It was the river leading her fast to where the mockery of demons was to add the last drop to her cup of anguish. No words will ever tell what she felt when, out of the darkness, came a loud and hideous laugh. She then heard jeering voices saying: 'How could the dead come to life again? Give up your foolish idea and return home;' then the shrieking horrible laughter came from all sides at once. But she held her husband's skeleton in her close embrace, and the sound died away not to be heard again.
+
+Behula then heard wolves and jackels crying aloud as they said, 'Give up those bones to us. They will be of no use to you. You are very kind, we know, please do not deprive us of them.' Behula was alarmed and, in order to protect the skeleton from the clutches of beasts, pressed it to her breast and remained firm in an attitude of prayer. The beasts then passed out of sight.
+
+Then a mockery of another kind began; the clouds opened, unveiling the moon for a little while, and, beyond the clouds, lit up by the moon-beams, she saw a scene of unearthly beauty. A great multitude of men and women were gathered together as if participating in some joyful festivities. The handsomest of all the men called her and said: 'Behula, fie on you! Leave that loathsome skeleton aside and, after having bathed in perfumed water, dress yourself in rich and gorgeous attire and join us; the youth of a woman is transient, once lost it is gone for ever like the water that runs in the stream; let us enjoy life in sweet conversation in the midst of other pleasures.' Behula saw that it was no dream and that the persons whom she beheld were all living beings and their voices were clearly to be heard. With feelings of disdain she shut her eyes and closed her ears and hugged the skeleton still more tightly as if it alone afforded her a woman's protection, and the scene vanished gradually from her sight.
+
+The bitter cold then made her shiver. The wind added to the inclemency of the weather, and, as it blew upon her half-denuded form, it cut her like a knife. In her suffering she now saw a handsome youth at a little distance, seated on a soft and warm couch and surrounded by every comfort, beckoning her to come to him. Behula shut her eyes again in contempt and, as if to seek comfort from the cold also, embraced the skeleton, and soon the young man was to be seen no more and the severity of the weather was softened.
 
 Next she beheld Amala, her mother, from 
 whom she had now so long been separated, and 
@@ -770,8 +402,6 @@ alL If she chanced to see any raft upon the
 water of the Gangoor, she would run after it 
 like a mad woman. She would also throw herself 
 
-
-
 at the feet of all coining from Champaknagar, 
 begging them earnestly to tell her if they had 
 anything to communicate to her about Behula. 
@@ -781,7 +411,6 @@ had wasted her once fair form. How indeed
 could that unfortunate mother of a girl, for whom 
 the whole world seemed to be in mourning, 
 bear the pangs of separation from her ? 'Come 
-
 home, my darling, you are the queen of my 
 house,' sobbed she again and again and said . 
 
@@ -830,7 +459,6 @@ past lives endowed her with extraordinary
 virtues, so that in her present life she could 
 keep firmly to her resolve to win back her 
 husband's departed soul. 
-
 
 IX 
 
