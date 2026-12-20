@@ -1,4 +1,4 @@
-# Behula
+# Behula,
 
 ## The Indian "Pilgrim's Progress."
 
@@ -435,756 +435,120 @@ The great god consoled her, and asked her to return life to the dead body of Lak
 
 Manasa Devi was delighted at this, and by the exercise of her powers, Lakshmindra was brought back to life. A sheat fish had swallowed one of Lakshmindra's bones, which was found, only after a long search. At length, however, all difficulties were overcome and Lakshmindra, the bridegroom, stood once more by the side of his bride, in the full glory of a new existence with the blessings of the united celestials resting upon him.
 
-Then, addressing Behula, the goddess 
-said : 'I have been pleased with you, Behula, 
-for your great devotion. Say what further 
-boon you want me to grant you.' Behula 
-said with folded palms : 'Through your 
-grace, divine mother, I am once more happy, 
-but in our home six widows mourn the 
-loss of their husbands; these unfortunate women 
-neither wear shell-bracelets, nor have they 
-the lucky red marks; they live like ascetics; how 
-difficult and painful it will be for me to taste 
-happiness side by side with my six sisters- in- 
-law, all in n^ourning; pray goddess, restore 
-my husband's six brothers to life/ 
-
-Sridhara, Chand's eldest son, who was 
-supervising the granary when a snake from 
-the garden hard by bit him, now stood 
--before them alive again. His next brother 
-Srikara, who was bitten by a snake when 
--dismounting from horse-back, appeared imme- 
-diately after; the third brother Gunakara, 
-who met with a similar fate while hunting in 
-a forest and then Sristidhara, the fourth, 
-who was bitten when travelling on board a 
-ship, and then the fifth Hiradhara who was 
-bitten as he was entering the inner apartments 
-of the palace, and, with him, the youngest 
-Durgabara who met his fate when playing 
-with his playmates, followed them, almost 
-together. Manasa Devi took their lives away, 
-but now at the request of Behula they received 
-them back. Also by her power the ships which 
-
-
-were lost in the Kalidaha became fourteen 
-in number instead of seven. The ships Ganga- 
-prasad, the favour of the Ganges, Sagarphenay 
-the sea-foam, Hansaycdia, the sound of the 
-geese, Rajahallabha, the king's favourite and 
-others, all of which were heavy laden with rich 
-cargo when sunk, now floated up on the surface 
-of the heavenly river MandaMni and awaited 
-the command of Lakshmindra. The biggest 
-and the most beautiful of them the Madhukaya, 
-when raised up, looked like a palatial city, 
-fresh after rain-fall. 
-
-Behula respectfully saluted the gods before 
-taking her departure; but Manasa Devi now 
-whispered in her ears : 'If your father-in-law 
-does not worship me this time, I shall take 
-away everything that I have given to you.' 
-Behula's heart trembled in fear, but soon after 
-she felt relieved, remembering the assurance of 
-the great god. 
-
-X 
-
-gEHULA now started home with her hus- 
-band in one ship, the brothers following 
-in the others. The fragrant petals of the Ketai* 
-flowers, blown by the wind, gently touched the 
-
-
-re-united lovers, as if giving them their warm 
-welcome. All the misery and terror of the 
-upward journey on the raft was now forgotten 
-in the joy of the return homeward with her 
-husband restored to life. One evening, thinking 
-of the terrible moment when death had taken 
-her husband from her, Behula remembered 
-how, in his agony his eyes had turned lovingly 
-towards her, as though be had something to 
-say to her, when death silenced him, and asked 
-him if he remembered what it was he had 
-wished to say. 
-
-*Your eyes called me to you and I placed 
-my ear to your lips, but you could not speak; 
-death then fixed your gaze also, but, by a 
-supreme efiort, you seemed to free yourself 
-for a moment and looked at me again, 
-conveying the message of your infinite love 
-and soon after you passed away engraving the 
-message on my heart. Then I felt that to throw 
-myself on your burning funeral pyre would not 
-satisfy me, and I resolved to go through still 
-greater austerities to bring you back to life.' As 
-she spoke of these things, Behula, generally so 
-bright, fell to sobbing, and her distressed 
-husband led her thoughts away to happier 
-
-
-
-
-things; 'Look,' he said, 'how the herdsmen 
-are blowing horns, and hundreds of persons are 
-bathing in the river Triveni, and are gazing in 
-wonder at our ships.' 
-
-The ships speedily reached Narikeldanga, 
-where there was a temple to Manasa Devi. 
-The couple, in great piety, ofiEered worship to 
-the goddess, and again set sail and arrived at 
-Jagooli. On their way down the river, when 
-they passed the places with which some 
-incident of the terrible journey on the raft was 
-associated, Behula told her husband about it, 
-and made his heart overflow with the thought 
-of her unequalled love. When they came to 
-Godaghat, where the fisherman had been 
-drowned, Behula, by her mystic powers, brought 
-him to the surface alive again and he swam 
-across the river to her and expressed his deep 
-gratitude, repenting for his conduct. 
-
-Gangpur, Burdwan. Govmdapur, and Jub- 
-rajpur were passed in succession, and the 
-blissful journey home had come near its end; 
-for, they were now at Champatola where her 
-brothers had brought food for her and begged 
-her to go back to Nichhaninagar. With tears 
-in her eyes, Behula told her husband the story 
-
-
-
-
-
-connected with this place, and requested him 
-to dig up the food from under the earth, which 
-she knew would be found still fresh by the 
-grace of the gods. Her longing to taste the food, 
-brought from the home of her happy childhood, 
-pleased her husband, who did as she wished, 
-and they found delicious food, as fresh as when 
-it had come from her mother's hands, carefully 
-stored there for them. She served it to her 
-husband and her brothers-in-law, and took a 
-portion herself. They then left Champatola 
-and approached Nichhaninagar and she im- 
-plored her husband to allow her to pay a short 
-visit to her father's home. * As you desire,' 
-her husband replied, 'but let us go together in 
-disguise,' She was delighted at the idea, and, 
-putting on an ochre-coloured cloth, covered her- 
-self with ashes and wore a pair of shell-earrings, 
-like a Yogini, and Lakshmindra followed her 
-in the guise of an ascetic. 
-
-The inhabitants of Nichhaninagar whis- 
-pered to one another : 'We have never seen 
-such a beautiful pair, among the ascetics; 
-indeed they look like Siva and his consort.' 
-
-The couple left Baruipara behind and 
-reached Saibene's palace. When Behula saw 
-
-
-
-
-
-her father's home once more she wept in deep 
-emotion. As she was stepping across the 
-threshold of the house, she saw her mother 
-coming from the kitchen holding a golden 
-plate of cooked rice in her hand. When Amala 
-saw the couple she cried aloud in a tone that 
-trembled with emotion, and the plate fell 
-from her hand. 'This girl,' she exclaimed, 
-'looks just like my Behula.' 'My child,' she 
-said, addressing the disguised girl, 'my only 
-daughter, maddened with grief for the loss of 
-her husband, has gone away on a raft to an 
-unknown shore, with his dead body, hoping to 
-bring it back to life. The birds that fly in the 
-air, and the beasts that graze on the meadows, 
-seem all to be in mourning for her; the horses 
-and elephants feel grief too, for when Behula's 
-name is mentioned they stop eating their food. 
-In the wide world there is none so miserable 
-as I am. Whoever you may be, you remind me 
-of my dear child, and I will not let you go.' So 
-saying Amala embraced her and swooned 
-away overwhelmed by her feelings. 
-
-Behula's tears now flowed fast and 
-Lakshmindra himself, standing at a distance, 
-wept with them. 
-
-
-
-
-
-When Amala came to herself again, Behula 
-took her head on her lap, and they wept as 
-much from the joy at meeting again as from 
-the recollection of the sorrows they had passed 
-through. She then gently said to her : 'Dry 
-your tears, dear mother, see I am your once 
-unfortunate daughter, and yonder is your son- 
-in-law,' Then the mother and daughter were 
-locked in rapturous embrace, in the ecstasy of 
-which all the sorrows were forgotten. 
-
-The people of Nichhaninagar crowded 
-into Saibene's palace; the young wives of the 
-neighbourhood, who had gone there to witness 
-the wonderful thing, bowed to Behula in 
-token of their profound respect for her. 
-
-After the first great joy of reunion, Behula 
-softly disengaged herself from her mother's 
-embrace and said : 'Permit us, dear mother, to 
-take our departure. We must go to my father 
-and mother-in-law.' But the disappointed 
-mother said in an appealing tone : 'The goddess 
-Durga stays for three days in a year with her 
-parents. Will you be so cruel as to leave us 
-after a short greeting only ?' But Behula 
-replied, 'You, dear mother, have been mourn- 
-ing the loss of a daughter, whereas my 
-
-
-
-
-mother-in-law sorrows for the loss of her seven 
-sons and myself; let me take them back to 
-her.' 
-
-The couple then left Nichhaninagar, dis- 
-guised as they had come, and the people of the 
-palace gave them a silent farewell, but bitterly 
-disappointed at their early departure. 
-
-At last they reached Champaknagar and 
-the fourteen beautiful ships dropped their 
-anchors at the old anchorage. Behula now 
-disguised herself as a Domini She had employ- 
-ed the divine artist Viswakarma to make for 
-her a fan of wonderful design, on which gold 
-threads and stones were woven and inlaid so 
-as to give pictures of all the members of her 
-father-in-law's family. She now came from 
-the ship with the fan in her hand. 
-
-That day Chand was engaged in perform- 
-ing the half-yearly Sradh f ceremony for 
-his son Lakshmindra. According to the 
-custom, the six widowed daughters-in-law 
-went to the Gangoor to bring water for the 
-
-
-A low caste woman who sells cane-baskets and fans, 
-f A funeral ceremony performed by the Hindus once xn erery six- 
-months for the welfare of the spirit of one who is dead. 
-
-
-
-
-
-
-ceremony, and as they saw the beautiful Domini 
-with the fan in her hand, they asked her how she 
-came to possess so valuable a thing, and what 
-•she would do with it? 'I shall sell it for a 
-lac of rupees,' was her terse reply. When the 
-ladies examined the fan, they were astonished 
-to find on it the portraits of all the members 
-of their family. On being asked who she was, 
-Behula replied, keeping up her pretence : 
-* My name is Behula Domini, my father's 
-name is Saidome, my father-in-law's is Chand- 
-dome, and my husband's is Lakshmidome.' 
-At the mention of these familiar names, though 
-followed by an unfamiliar surname,, painful 
-recollections came to the minds of the widows, 
-and, leaving the supposed Domini on the river- 
-banks alone, they returned home and told the 
-story to their mother-in-law. Sanaka had at once 
-a premonition of something wonderful about 
-to happen, and guided by an inward impulse 
-rushed to the bridal chamber. There, to her 
-great surprise, she saw that the golden lamp, lit 
-by her daughter-in-law on her marriage night, 
-was still burning. Her hopes now ran high, 
-and she hastened to the river-banks, and 
-as soon as she saw the disguised girl with 
-
-
-
-
-
-
-the fan in her hand she fell unconscious as 
-Behula's mother had done. When she recovered 
-she saw Behula before her, but yet so changed 
-after the terrible and wonderful experiences she 
-had gone through, that she was entreating her to 
-tell her if she really was the same. Thereupon 
-Behula said again : 'We are Dome by caste and 
-we earn our living by selling wicker- baskets * 
-But the beautiful face of the supposed Domini 
-was unmistakable; it was that sweet face she 
-had known for a short time only, but which left 
-upon her such an indelible impression, and, torn 
-with emotion, she cried aloud. 
-
-The pretended Domini then took her mother- 
-in-law by the hand and said : 'Weep no more, 
-mother, see your sons have all been restored to 
-life.' 
-
-Immediately, then, the seven sons appeared 
-before their mother and bowed respectfully to her. 
-No words will ever describe the feelings of the six 
-widows 'who had followed their mother-in-law 
-to the banks of the river when they beheld this 
-wonderful thing that had been accomplished# In 
-an instant they found they were widows no 
-longer, and that their foreheads were adorned 
-with the lucky red marks and their arms w ith 
-
-
-shell-bracelets, beautifully inlaid with gold, all 
-by an unseen hand. 
-
-But Behula then said : 'It has been ordained 
-that we shall not enter the city of Champaka 
-unless my father-in-law worships Manasa 
-Devi; my disguise is but a contrivance to bring 
-you hither to me.' 
-
-
-XI 
-
-
-^HAND Sadagar, who went to the Sonthali 
-hills as soon as the report of the arrival 
-of his sons and Behula reached him, was now 
-addressing his god in the following strain : 
-
-" O mighty god--- the blue-throated one--- 
-when, on the occasion of the churning of the 
-ocean,® the gods carried away Amrita, the 
-
-
-* The Churning of the Ocean is described as follows : 
-
-The sage Durvasa offered a garland of heavenly flowers to the god 
-Indra, who hung it on the tusks of his great elephant; this angered the 
-sage, who cursed Indra thus •' May you, O god, lose Lakshmi, the 
-goddess of prosperity.' That goddess, as soon as the curse was uttered, 
-plunged into the ocean, and heaven lost all happiness and charm. 
-The Devos, propitiating the god Vishnu, one of the trinity, churned the 
-ocean in co-operation with the Asuras (demons). The goddess came 
-forth from the depths of the sea, to the delight of the immortals, and 
-as a result of the churning many rare and valuable things sprang from 
-the ocean which the gods divided amongst themselves. 
-
-
-
-
-
-nectar, Lakshmi, the goddess of fortune, 
-Uchchaisvava, the high-necked steed, Parijata, 
-the heavenly flower-plant, Airavata, the great 
-elephant, and many things of great value which 
-had arisen from the deep --- thou hadst no share 
-in the prizes; but when deadly poison began to 
-arise from the depths of the sea, threatening 
-the whole universe with destruction, the gods 
-fled away in terror and begged thee to save the 
-world; thou wert moved to compassion and 
-didst at once come forward to help, and saved 
-the world by drinking the poison, the blue 
-marks of which on thy throat tell the tale of 
-thy noble heroism. 
-
-'When Sumanta, the sage, addressed the 
-goddess Ganga and said:--- 'Once at a banquet 
-in heaven, whilst serving food to the gods, 
-some of them looked with lust on the charms 
-
-
-But there was a second churning, with another history, at which 
-many more rare things were expected to come, but only a flood of deadly 
-poison came, threatening to destroy the world. The great god Siva, who 
-had not been called in to take a share of the prizes, was prayed to by 
-the distressed immortals to come to the rescue at this juncture, and he 
-came and drank the poison, thereby saving the universe from impending 
-destruction. 
-
-There are also other reasons given for this joint enterprise of the 
-gods and demons, which need not be mentioned here, ^ 
-
-
-
-
-
-of thy person, thou art, therefore, fallen from 
-the heavenly order and I can no longer keep 
-thee in my hermitage,' and the goddess, for- 
-saken by the sage, was refused any shelter in 
-the whole universe and when the gods dared 
-not extend their hospitality to her for fear of 
-calumny, thou then, in thy infinite mercy and 
-kindness, fearless of everything, took her up on 
-thy head,* and the gods have ever admired thee 
-for this noble act. 
-
-'O ! the blue- throated one, thou hast dis- 
-carded everything that people hold sacred and 
-beneficial, taking delight in the dust of the 
-cremation ground, considered unholy by all; 
-Kuvera, the god of wealth, is thy appointed 
-treasurer, but throughout all these ages 
-
-
-* The conception of Siva with the River Ganges (Ganga) flowing 
-down from beneath his locks is found in some of the Puranas. 
-
-Presumably the grave and sombre-looking mountains--- the Hima- 
-layas--- suggested the idea of a great ascetic absorbed in eternal Yoga. 
-The crescent moon peeping over their snowy brow and their declivities 
-suggesting the ascetic's matted locks, hanging down his shoulders, and 
-the streams of water pouring down from their innumerable crevices, 
-supplied materials to the Indian poets of old for the conception of the 
-great god in this form. If this explanation is correct, one can easily 
-understand the rest and the creation of any legend like the one we see in 
-Behula. 
-
-
-
-
-
-
-thou hast never cared to seek his help for 
-material objects. What a contrast do thy 
-savage attendants, Nandi and Bhringi, offer 
-to the splendid retenue of other gods; 
-what a contrast does thy favourite flower --- the 
-poisonous Dhustaya --- offer to the heavenly 
-flower, the Parijata, chosen by other gods. Thou 
-lovest the lowly and the neglected ones; the 
-savages are thy companions, for thou hatest 
-none, and when they dance in wild ecstasy 
-around thee, thou seemest to be absorbed in 
-the vision beatific --- which is vouchsafed to no 
-other god to see. When at the end of the ap- 
-pointed periods the universe is destroyed, the 
-perfect calm of thy soul is not disturbed and 
-the great and solemn sound of Omkara resounds 
-through thy horn, proclaiming that the destruc- 
-tion of the temporal cannot disturb the ever- 
-lasting, which does not decay. All passions 
-of the flesh have been destroyed by the fire of 
-thy divine eyes, and in thy soul there is perfect 
-calm, perfect love, and perfect compassion for the 
-suffering world. These thy virtues have been 
-gained by thy austere self-abnegation and Yoga. 
-When thy eye-lids are closed in Yoga, and 
-thou art absorbed in Samadhi, suspending thy 
-
-
-
-breath, ages pass by and many an Indra and 
-many a Brahma, lesser deities, rise and fall. 
-Among the fleeting and ephemeral thou re- 
-mainest as the one immutable truth in thy 
-blissful state of Samadki. 
-
-Then Chand said; 'Though a mortal 
-man, I feel, nevertheless, that I am a part of 
-the infinite --- thy great self. Insignificant being 
-though I am, I feel that no one has any claim 
-on my soul; I have no father, no mother, no 
-beginning and no end; the eight quarters from 
-which the winds of heaven blow, and the space 
-above and beneath me are my raiment, as they 
-are of thee, known as the Digambara, and even 
-amidst destruction I am ever existent --- though 
-I may be nowhere in the visible world; I also am 
-a pereimial joy, the truth personified.' 
-
-As Chand contemplated the mystic power 
-of the soul he recited the following sloka:--- 
-
-Neither enmity have I, nor anger. 
-
-From greed and illusion I am free, 
-
-To pride and envy I am a stranger, 
-
-No Religion have I, no salvation. 
-
-No wealth, no passion. 
-
-But knowlege absolute, joy absolute, 
-
-I am He, I am He. 
-
-
-
-
-I have no virtue, no sin, 
-
-No pleasure, no sorrow. 
-
-No hymn am I, no shrine, 
-
-Nothing knowable, no sacrifice, 
-
-I do not eat, nor food am I, nor eater, 
-But knowledge absolute, joy absolute, 
-
-I am He, I am He. 
-
-No death have I, nor fear 
-Nor have I distinction of caste, 
-
-I have no father, no mother, no birth, 
-Neither friend, preceptor, nor disciple. 
-But knowledge absolute, joy absolute, 
-I am He, I am He.' 
-
-With his eyes half-closed in meditation, 
-Chand tried to overcome his feelings and free his 
-mind from all worldly longings; still he could 
-not repress his joy at the news of the return of 
-his sons and Behula to Champaknagar, though 
-he knew already that unless he offered puja to 
-Manasa Devi they would all depart. * What 
-would be,' he thought, 'the condition of my 
-poor wife, should that happen ?' And he became 
-pensive. The more he tried to hold fast 
-to the spirit of renunciation, the more his 
-growing apprehensions weakened the founda- 
-tion of his lofty ideals. 
-
-
-
-
-
-Just then, his dream was interrupted, his 
-eyes were attracted to an old man who, seated 
-on a branch high up in a tree close by, was 
-striking at it with an axe; Chand thought 
-that the man must have parted with his senses. 
-
-'Halloa, what are you doing up there ? 
-Cried the merchant, 'Have you gone crazy ? 
-See, you are cutting the branch you are seated 
-upon. Are you trying to kill yourself ?' 
-
-The old man made no direct reply but 
-only quoted the words --- 'No death, no fear.' 
-Chand was filled with wonder, for he had 
-himself uttered these words just a few minutes 
-before. 
-
-Had this old man been listening to him ? 
-
-Chand's perplexities did not escape the 
-old man who said; 'You call me mad ? But is 
-there any one more insane than you are ? Why 
-have you ruined your own family by con- 
-ducting a futile quarrel with the Queen of 
-Snakes ?' 
-
-'It is a long story, my friend, and you 
-would not be able to understand it,' replied 
-the merchant. At this the old man laughed 
-and said : 'Just now you declared yourself to be 
-an exalted being, and thought you had " no 
-
-
-
-
-
-enmity nor anger," and that from " greed and 
-illusion" you were free. Do you think, my 
-friend, that in keeping up the dispute with the 
-goddess you are acting in accordance with those 
-lofty principles? Just answer me now. Do 
-not consider the decrepit and grey-haired old 
-man to be beneath your notice. You yourself 
-have just now said --- "To pride and envy a 
-stranger I am 
-
-Chand now looked upon the old man as 
-a sannyasin, and replied; 'Pardon me, sir, for 
-my thoughtlessness. You seem to be a wise 
-man. Let me give you the explanation you 
-wish to have from me. I do not worship 
-gods who use their powers to make or mar 
-people's worldly prosperity. It is not wan- 
-tonly that I have made Manasa Devi my enemy 
-but because I do not require her help as I 
-am not a seeker of fortune, nor am I afraid 
-of worldly sorrows. My garden, the Gaubari, 
-was first destroyed, then I lost my seven 
-sons and finally my valuable property, but 
-am still unmoved. All the wealth of the 
-world, taken together, seems insignificant 
-to me and that is why I have not cared for 
-Manasa. All the venom that may be at her 
-
-
-
-
-
-
-command can strike no fear in me; that is 
-why I have disregarded her. The tide of 
-happiness and misfortune is nothing but 
-illusive. I am seeking for permanent bliss, I 
-am not the man to ofEer pujas to the gods and 
-pray to them for worldly gain, as women do. 
-My desire for earthly happiness has been fully 
-satisfied, and I am not afraid of sorrows or 
-earthly losses of any kind. Old man ! You 
-seem not to be aware of the strength of my 
-mind, and have misjudged me in thinking 
-that it is out of spite that I do not worship 
-Manasa. 
-
-'Why again should this goddess thrust 
-herself in my way ? Why is she eager for 
-me to worship her against my wish ? I am 
-not a suppliant for anything that may be 
-granted by her as a favour, nor am I anxious 
-to retain anything that may be destroyed by 
-her. My god occupies a much higher place and 
-I know how great he is. I have forbidden to 
-my family the worship of this dispenser of 
-worldly happiness and misfortune.' 
-
-The old man replied : 'It is self-deception. 
-You have not yet risen to that elevation 
-where one does not feel elated by happiness 
-
-
-
-
-
-or depressed by sorrows. Just a few minutes ago 
-your heart was being violently agitated by the 
-news of the return of Lakshmindra and Behula.' 
-
-Chand was astounded and fixed his gaze 
-on the old man in wonder. This man, 
-thought he, is surely not an ordinary mortal. 
-He has acquired an extraordinary power by 
-religious practices; how else could he read my 
-thoughts ? He said; 'Living in the world, 
-like the sage Janaka, I try to keep myself 
-above worldliness. It is inevitable that' a 
-mortal should be susceptible at times to 
-worldly pain and pleasure, but a true man must 
-strive to be indifferent to them.' 
-
-The old man replied; 'But you have not, my 
-friend, been able to be a Janaka. Never did that 
-royal sage become overwhelmed with worldly 
-grief or joy. When his capital Mithila was 
-burnt to ashes, Sukadeva, the sage, was sur- 
-prised to see him peacefully sitting on the banks 
-of a neighbouring river and said to him --- 
-" Oh king, do you not see that your capital 
-is being destroyed ? " To this the monarch 
-replied calmly --- " Nothing that is mine is being 
-destroyed." Now you, have you been able to 
-face your disasters in such a dispassionate 
-
-
-manner ? Even at this moment when utterinsr 
-slokas in the praise of Siva, how often did deep 
-sighs come from your lips, and how often were 
-your floral dedications, offered to the god, dese- 
-crated by your tears ? Certainly the god did not 
-accept them thus; you pay him but lip service, 
-and have only a superficial idea of the meaning 
-of the sloka you recite. All self-sacrifice comes 
-naturally to those who have rightly understood 
-its meaning and no worldly prosperity has any 
-attraction to them. Though Siva is your god, 
-you have tried to break the worldly ties with- 
-out help from him. By this you have only 
-strengthened these ties. Manasa Devi would 
-never have wanted you to worship her had 
-you not drawn her to you by your worldliness. 
-Presumption and thoughts of pride bring 
-upon man his misfortune, and you are blaming 
-Manasa Devi unjustly. Your foolish self-con- 
-ceit is responsible alone for what you have 
-suffered. Pay homage to Manasa Devi as a 
-manifestation of Siva's power in the world, and 
-you will be free from her influence once and for 
-all. You think now that you have found atone- 
-ment when you are but your unregenerated 
-^self.' 
-
-
-
-
-
-As the merchant listened to the old man 
-he seemed to hear the music of a thousand 
-harps. He now clearly understood that he 
-would not be able to disentangle himself from 
-worldly ties by confidence in his own powers, 
-but only through the grace of God. This gave 
-relief to his aching heart. Involuntarily his 
-palms were joined together, tears came profusely 
-into his eyes and flowed in torrents down 
-his cheeks, and, like one under a spell, he knelt 
-down and looked at the old man submissively 
-and with great respect. 
-
-To his utter amazement he found that the 
-old man was no longer there, and in his place 
-was the great god Siva himself, with his mat- 
-ted hair, with his body painted with ashes, 
-with bracelets and a necklace made of the 
-•coils of living snakes, and with a diadem of 
-serpents adorning his head. The rippling 
-of the river Ganges under his matted locks of 
-hair was as though an emblem of the perennial 
-joy that welled up within his soul. 
-
-Chand saw that the three eyes of the great 
-god were beaming with divine omniscience, 
-and his body was not temporal but made of 
-the essence of all the virtues, in which anger, 
-
-
-
-
-
-
-enmity, pride, arrogance, and other vices had 
-no place. The merchant at once realised how- 
-small a being he himself was. The ashes of the 
-cremation ground which adorned the person of 
-Siva seemed to him to have consumed the 
-pleasures of the world and awakened a 
-perennial joy, whereas the dust on his own 
-person symbolised nothing but his sinful- 
-ness. 
+Then, addressing Behula, the goddess said: 'I have been pleased with you, Behula, for your great devotion. Say what further boon you want me to grant you.' Behula said with folded palms: 'Through your grace, divine mother, I am once more happy, but in our home six widows mourn the loss of their husbands; these unfortunate women neither wear shell-bracelets, nor have they the lucky red marks; they live like ascetics; how difficult and painful it will be for me to taste happiness side by side with my six sisters-in-law, all in mourning; pray goddess, restore my husband's six brothers to life.'
+
+Sridhara, Chand's eldest son, who was supervising the granary when a snake from the garden hard by bit him, now stood before them alive again. His next brother Srikara, who was bitten by a snake when dismounting from horse-back, appeared immediately after; the third brother Gunakara, who met with a similar fate while hunting in a forest and then Sristidhara, the fourth, who was bitten when travelling on board a ship, and then the fifth Hiradhara who was bitten as he was entering the inner apartments of the palace, and, with him, the youngest Durgabara who met his fate when playing with his playmates, followed them, almost together. Manasa Devi took their lives away, but now at the request of Behula they received them back. Also by her power the ships which were lost in the Kalidaha became fourteen in number instead of seven. The ships _Gangaprasad_, the favour of the Ganges, _Sagarphena_, the sea-foam, _Hansaraba_, the sound of the geese, _Rajaballabha_, the king's favourite and others, all of which were heavy laden with rich cargo when sunk, now floated up on the surface of the heavenly river _Mandakini_ and awaited the command of Lakshmindra. The biggest and the most beautiful of them the _Madhukara_, when raised up, looked like a palatial city, fresh after rain-fall.
+
+Behula respectfully saluted the gods before taking her departure; but Manasa Devi now whispered in her ears: 'If your father-in-law does not worship me this time, I shall take away everything that I have given to you.' Behula's heart trembled in fear, but soon after she felt relieved, remembering the assurance of the great god.
+
+## 10.
+
+Behula now started home with her husband in one ship, the brothers following in the others. The fragrant petals of the _Ketaki_ flowers, blown by the wind, gently touched the re-united lovers, as if giving them their warm welcome. All the misery and terror of the upward journey on the raft was now forgotten in the joy of the return homeward with her husband restored to life. One evening, thinking of the terrible moment when death had taken her husband from her, Behula remembered how, in his agony his eyes had turned lovingly towards her, as though he had something to say to her, when death silenced him, and asked him if he remembered what it was he had wished to say.
+
+'Your eyes called me to you and I placed my ear to your lips, but you could not speak; death then fixed your gaze also, but, by a supreme effort, you seemed to free yourself for a moment and looked at me again, conveying the message of your infinite love and soon after you passed away engraving the message on my heart. Then I felt that to throw myself on your burning funeral pyre would not satisfy me, and I resolved to go through still greater austerities to bring you back to life.' As she spoke of these things, Behula, generally so bright, fell to sobbing, and her distressed husband led her thoughts away to happier things; 'Look,' he said, 'how the herdsmen are blowing horns, and hundreds of persons are bathing in the river Triveni, and are gazing in wonder at our ships.'
+
+The ships speedily reached Narikeldanga, where there was a temple to Manasa Devi. The couple, in great piety, offered worship to the goddess, and again set sail and arrived at Jagooli. On their way down the river, when they passed the places with which some incident of the terrible journey on the raft was associated, Behula told her husband about it, and made his heart overflow with the thought of her unequalled love. When they came to Godaghat, where the fisherman had been drowned, Behula, by her mystic powers, brought him to the surface alive again and he swam across the river to her and expressed his deep gratitude, repenting for his conduct.
+
+Gangpur, Burdwan, Govindapur, and Jubrajpur were passed in succession, and the blissful journey home had come near its end; for, they were now at Champatola where her brothers had brought food for her and begged her to go back to Nichhaninagar. With tears in her eyes, Behula told her husband the story connected with this place, and requested him to dig up the food from under the earth, which she knew would be found still fresh by the grace of the gods. Her longing to taste the food, brought from the home of her happy childhood, pleased her husband, who did as she wished, and they found delicious food, as fresh as when it had come from her mother's hands, carefully stored there for them. She served it to her husband and her brothers-in-law, and took a portion herself. They then left Champatola and approached Nichhaninagar and she implored her husband to allow her to pay a short visit to her father's home. 'As you desire,' her husband replied, 'but let us go together in disguise.' She was delighted at the idea, and, putting on an ochre-coloured cloth, covered herself with ashes and wore a pair of shell-earrings, like a _Yogini_, and Lakshmindra followed her in the guise of an ascetic.
+
+The inhabitants of Nichhaninagar whispered to one another: 'We have never seen such a beautiful pair, among the ascetics; indeed they look like Siva and his consort.'
+
+The couple left Baruipara behind and reached Saibene's palace. When Behula saw her father's home once more she wept in deep emotion. As she was stepping across the threshold of the house, she saw her mother coming from the kitchen holding a golden plate of cooked rice in her hand. When Amala saw the couple she cried aloud in a tone that trembled with emotion, and the plate fell from her hand. 'This girl,' she exclaimed, 'looks just like my Behula.' 'My child,' she said, addressing the disguised girl, 'my only daughter, maddened with grief for the loss of her husband, has gone away on a raft to an unknown shore, with his dead body, hoping to bring it back to life. The birds that fly in the air, and the beasts that graze on the meadows, seem all to be in mourning for her; the horses and elephants feel grief too, for when Behula's name is mentioned they stop eating their food. In the wide world there is none so miserable as I am. Whoever you may be, you remind me of my dear child, and I will not let you go.' So saying Amala embraced her and swooned away overwhelmed by her feelings.
+
+Behula's tears now flowed fast and Lakshmindra himself, standing at a distance, wept with them.
+
+When Amala came to herself again, Behula took her head on her lap, and they wept as much from the joy at meeting again as from the recollection of the sorrows they had passed through. She then gently said to her: 'Dry your tears, dear mother, see I am your once unfortunate daughter, and yonder is your son-in-law.' Then the mother and daughter were locked in rapturous embrace, in the ecstasy of which all the sorrows were forgotten.
+
+The people of Nichhaninagar crowded into Saibene's palace; the young wives of the neighbourhood, who had gone there to witness the wonderful thing, bowed to Behula in token of their profound respect for her.
+
+After the first great joy of reunion, Behula softly disengaged herself from her mother's embrace and said: 'Permit us, dear mother, to take our departure. We must go to my father and mother-in-law.' But the disappointed mother said in an appealing tone: 'The goddess _Durga_ stays for three days in a year with her parents. Will you be so cruel as to leave us after a short greeting only?' But Behula replied, 'You, dear mother, have been mourning the loss of a daughter, whereas my mother-in-law sorrows for the loss of her seven sons and myself; let me take them back to her.'
+
+The couple then left Nichhaninagar, disguised as they had come, and the people of the palace gave them a silent farewell, but bitterly disappointed at their early departure.
+
+At last they reached Champaknagar and the fourteen beautiful ships dropped their anchors at the old anchorage. Behula now disguised herself as a _Domini_.* She had employed the divine artist Viswakarma to make for her a fan of wonderful design, on which gold threads and stones were woven and inlaid so as to give pictures of all the members of her father-in-law's family. She now came from the ship with the fan in her hand.
+
+*) A low caste woman who sells cane-baskets and fans.
+
+That day Chand was engaged in performing the half-yearly _Sradh_* ceremony for his son Lakshmindra. According to the custom, the six widowed daughters-in-law went to the Gangoor to bring water for the ceremony, and as they saw the beautiful _Domini_ with the fan in her hand, they asked her how she came to possess so valuable a thing, and what she would do with it? 'I shall sell it for a lac of rupees,' was her terse reply. When the ladies examined the fan, they were astonished to find on it the portraits of all the members of their family. On being asked who she was, Behula replied, keeping up her pretence: 'My name is Behula Domini, my father's name is Saidome, my father-in-law's is Chanddome, and my husband's is Lakshmidome.' At the mention of these familiar names, though followed by an unfamiliar surname, painful recollections came to the minds of the widows, and, leaving the supposed _Domini_ on the river-banks alone, they returned home and told the story to their mother-in-law. Sanaka had at once a premonition of something wonderful about to happen, and guided by an inward impulse rushed to the bridal chamber. There, to her great surprise, she saw that the golden lamp, lit by her daughter-in-law on her marriage night, was still burning. Her hopes now ran high, and she hastened to the river-banks, and as soon as she saw the disguised girl with the fan in her hand she fell unconscious as Behula's mother had done. When she recovered she saw Behula before her, but yet so changed after the terrible and wonderful experiences she had gone through, that she was entreating her to tell her if she really was the same. Thereupon Behula said again: 'We are _Dome_ by caste and we earn our living by selling wicker-baskets.' But the beautiful face of the supposed _Domini_ was unmistakable; it was that sweet face she had known for a short time only, but which left upon her such an indelible impression, and, torn with emotion, she cried aloud.
+
+*) A funeral ceremony performed by the Hindus once in every six months for the welfare of the spirit of one who is dead.
+
+The pretended _Domini_ then took her mother-in-law by the hand and said: 'Weep no more, mother, see your sons have all been restored to life.'
+
+Immediately, then, the seven sons appeared before their mother and bowed respectfully to her. No words will ever describe the feelings of the six widows who had followed their mother-in-law to the banks of the river when they beheld this wonderful thing that had been accomplished. In an instant they found they were widows no longer, and that their foreheads were adorned with the lucky red marks and their arms with shell-bracelets, beautifully inlaid with gold, all by an unseen hand.
+
+But Behula then said: 'It has been ordained that we shall not enter the city of Champaka unless my father-in-law worships Manasa Devi; my disguise is but a contrivance to bring you hither to me.'
+
+## 11.
+
+Chand Sadagar, who went to the Sonthali hills as soon as the report of the arrival of his sons and Behula reached him, was now addressing his god in the following strain: "O mighty god --- the blue-throated one --- when, on the occasion of the churning of the ocean,* the gods carried away _Amrita_, the nectar, _Lakshmi_, the goddess of fortune, _Uchchaisrava_, the high-necked steed, _Parijata_, the heavenly flower-plant, _Airavata_, the great elephant, and many things of great value which had arisen from the deep --- thou hadst no share in the prizes; but when deadly poison began to arise from the depths of the sea, threatening the whole universe with destruction, the gods fled away in terror and begged thee to save the world; thou wert moved to compassion and didst at once come forward to help, and saved the world by drinking the poison, the blue marks of which on thy throat tell the tale of thy noble heroism."
+
+*) The Churning of the Ocean is described as follows:  
+The sage Durvasa offered a garland of heavenly flowers to the god Indra, who hung it on the tusks of his great elephant; this angered the sage, who cursed Indra thus: 'May you, O god, lose Lakshmi, the goddess of prosperity.' That goddess, as soon as the curse was uttered, plunged into the ocean, and heaven lost all happiness and charm. The _Devas_, propitiating the god Vishnu, one of the trinity, churned the ocean in co-operation with the _Asuras_ (demons). The goddess came forth from the depths of the sea, to the delight of the immortals, and as a result of the churning many rare and valuable things sprang from the ocean which the gods divided amongst themselves.  
+But there was a second churning, with another history, at which many more rare things were expected to come, but only a flood of deadly poison came, threatening to destroy the world. The great god Siva, who had not been called in to take a share of the prizes, was prayed to by the distressed immortals to come to the rescue at this juncture, and he came and drank the poison, thereby saving the universe from impending destruction.  
+There are also other reasons given for this joint enterprise of the gods and demons, which need not be mentioned here.
+
+"When Sumanta, the sage, addressed the goddess Ganga and said:--- 'Once at a banquet in heaven, whilst serving food to the gods, some of them looked with lust on the charms of thy person, thou art, therefore, fallen from the heavenly order and I can no longer keep thee in my hermitage,' and the goddess, forsaken by the sage, was refused any shelter in the whole universe and when the gods dared not extend their hospitality to her for fear of calumny, thou then, in thy infinite mercy and kindness, fearless of everything, took her up on thy head,* and the gods have ever admired thee for this noble act."
+
+*) The conception of Siva with the River Ganges (Ganga) flowing down from beneath his locks is found in some of the Puranas.  
+Presumably the grave and sombre-looking mountains --- the Himalayas --- suggested the idea of a great ascetic absorbed in eternal Yoga. The crescent moon peeping over their snowy brow and their declivities suggesting the ascetic's matted locks, hanging down his shoulders, and the streams of water pouring down from their innumerable crevices, supplied materials to the Indian poets of old for the conception of the great god in this form. If this explanation is correct, one can easily understand the rest and the creation of any legend like the one we see in Behula.
+
+"O! the blue-throated one, thou hast discarded everything that people hold sacred and beneficial, taking delight in the dust of the cremation ground, considered unholy by all; Kuvera, the god of wealth, is thy appointed treasurer, but throughout all these ages thou hast never cared to seek his help for material objects. What a contrast do thy savage attendants, Nandi and Bhringi, offer to the splendid retenue of other gods; what a contrast does thy favourite flower --- the poisonous _Dhustara_ --- offer to the heavenly flower, the _Parijata_, chosen by other gods. Thou lovest the lowly and the neglected ones; the savages are thy companions, for thou hatest none, and when they dance in wild ecstasy around thee, thou seemest to be absorbed in the vision beatific --- which is vouchsafed to no other god to see. When at the end of the appointed periods the universe is destroyed, the perfect calm of thy soul is not disturbed and the great and solemn sound of _Omkara_ resounds through thy horn, proclaiming that the destruction of the temporal cannot disturb the ever-lasting, which does not decay. All passions of the flesh have been destroyed by the fire of thy divine eyes, and in thy soul there is perfect calm, perfect love, and perfect compassion for the suffering world. These thy virtues have been gained by thy austere self-abnegation and _Yoga_. When thy eye-lids are closed in _Yoga_, and thou art absorbed in _Samadhi_, suspending thy breath, ages pass by and many an Indra and many a Brahma, lesser deities, rise and fall. Among the fleeting and ephemeral thou remainest as the one immutable truth in thy blissful state of _Samadhi_."
+
+Then Chand said: 'Though a mortal man, I feel, nevertheless, that I am a part of the infinite --- thy great self. Insignificant being though I am, I feel that no one has any claim on my soul; I have no father, no mother, no beginning and no end; the eight quarters from which the winds of heaven blow, and the space above and beneath me are my raiment, as they are of thee, known as the _Digambara_, and even amidst destruction I am ever existent --- though I may be nowhere in the visible world; I also am a perennial joy, the truth personified.'
+
+As Chand contemplated the mystic power of the soul he recited the following _sloka_:---
+
+'Neither enmity have I, nor anger,  
+From greed and illusion I am free,  
+To pride and envy I am a stranger,  
+No Religion have I, no salvation,  
+No wealth, no passion,  
+But knowlege absolute, joy absolute,  
+I am He, I am He.  
+I have no virtue, no sin,  
+No pleasure, no sorrow,  
+No hymn am I, no shrine,  
+Nothing knowable, no sacrifice,  
+I do not eat, nor food am I, nor eater,  
+But knowledge absolute, joy absolute,  
+I am He, I am He.  
+No death have I, nor fear  
+Nor have I distinction of caste,  
+I have no father, no mother, no birth,  
+Neither friend, preceptor, nor disciple,  
+But knowledge absolute, joy absolute,  
+I am He, I am He.'
+
+With his eyes half-closed in meditation, Chand tried to overcome his feelings and free his mind from all worldly longings; still he could not repress his joy at the news of the return of his sons and Behula to Champaknagar, though he knew already that unless he offered _puja_ to Manasa Devi they would all depart. 'What would be,' he thought, 'the condition of my poor wife, should that happen?' And he became pensive. The more he tried to hold fast to the spirit of renunciation, the more his growing apprehensions weakened the foundation of his lofty ideals.
+
+Just then, his dream was interrupted, his eyes were attracted to an old man who, seated on a branch high up in a tree close by, was striking at it with an axe; Chand thought that the man must have parted with his senses.
+
+'Halloa, what are you doing up there? Cried the merchant, 'Have you gone crazy? See, you are cutting the branch you are seated upon. Are you trying to kill yourself?'
+
+The old man made no direct reply but only quoted the words --- 'No death, no fear.' Chand was filled with wonder, for he had himself uttered these words just a few minutes before.
+
+Had this old man been listening to him?
+
+Chand's perplexities did not escape the old man who said: 'You call me mad? But is there any one more insane than you are? Why have you ruined your own family by conducting a futile quarrel with the Queen of Snakes?'
+
+'It is a long story, my friend, and you would not be able to understand it,' replied the merchant. At this the old man laughed and said: 'Just now you declared yourself to be an exalted being, and thought you had "no enmity nor anger," and that from "greed and illusion" you were free. Do you think, my friend, that in keeping up the dispute with the goddess you are acting in accordance with those lofty principles? Just answer me now. Do not consider the decrepit and grey-haired old man to be beneath your notice. You yourself have just now said --- "To pride and envy a stranger I am."'
+
+Chand now looked upon the old man as a _sannyasin_, and replied: 'Pardon me, sir, for my thoughtlessness. You seem to be a wise man. Let me give you the explanation you wish to have from me. I do not worship gods who use their powers to make or mar people's worldly prosperity. It is not wantonly that I have made Manasa Devi my enemy but because I do not require her help as I am not a seeker of fortune, nor am I afraid of worldly sorrows. My garden, the _Gaubari_, was first destroyed, then I lost my seven sons and finally my valuable property, but am still unmoved. All the wealth of the world, taken together, seems insignificant to me and that is why I have not cared for Manasa. All the venom that may be at her command can strike no fear in me; that is why I have disregarded her. The tide of happiness and misfortune is nothing but illusive. I am seeking for permanent bliss. I am not the man to offer _pujas_ to the gods and pray to them for worldly gain, as women do. My desire for earthly happiness has been fully satisfied, and I am not afraid of sorrows or earthly losses of any kind. Old man! You seem not to be aware of the strength of my mind, and have misjudged me in thinking that it is out of spite that I do not worship Manasa.'
+
+'Why again should this goddess thrust herself in my way? Why is she eager for me to worship her against my wish? I am not a suppliant for anything that may be granted by her as a favour, nor am I anxious to retain anything that may be destroyed by her. My god occupies a much higher place and I know how great he is. I have forbidden to my family the worship of this dispenser of worldly happiness and misfortune.'
+
+The old man replied: 'It is self-deception. You have not yet risen to that elevation where one does not feel elated by happiness or depressed by sorrows. Just a few minutes ago your heart was being violently agitated by the news of the return of Lakshmindra and Behula.'
+
+Chand was astounded and fixed his gaze on the old man in wonder. This man, thought he, is surely not an ordinary mortal. He has acquired an extraordinary power by religious practices; how else could he read my thoughts? He said: 'Living in the world, like the sage Janaka, I try to keep myself above worldliness. It is inevitable that a mortal should be susceptible at times to worldly pain and pleasure, but a true man must strive to be indifferent to them.'
+
+The old man replied: 'But you have not, my friend, been able to be a Janaka. Never did that royal sage become overwhelmed with worldly grief or joy. When his capital Mithila was burnt to ashes, Sukadeva, the sage, was surprised to see him peacefully sitting on the banks of a neighbouring river and said to him --- "Oh king, do you not see that your capital is being destroyed?" To this the monarch replied calmly --- "Nothing that is _mine_ is being destroyed." Now you, have you been able to face your disasters in such a dispassionate manner? Even at this moment when uttering _slokas_ in the praise of Siva, how often did deep sighs come from your lips, and how often were your floral dedications, offered to the god, desecrated by your tears? Certainly the god did not accept them thus; you pay him but lip service, and have only a superficial idea of the meaning of the _sloka_ you recite. All self-sacrifice comes naturally to those who have rightly understood its meaning and no worldly prosperity has any attraction to them. Though Siva is your god, you have tried to break the worldly ties without help from him. By this you have only strengthened these ties. Manasa Devi would never have wanted you to worship her had you not drawn her to you by your worldliness. Presumption and thoughts of pride bring upon man his misfortune, and you are blaming Manasa Devi unjustly. Your foolish self-conceit is responsible alone for what you have suffered. Pay homage to Manasa Devi as a manifestation of Siva's power in the world, and you will be free from her influence once and for all. You think now that you have found atonement when you are but your unregenerated self.'
+
+As the merchant listened to the old man he seemed to hear the music of a thousand harps. He now clearly understood that he would not be able to disentangle himself from worldly ties by confidence in his own powers, but only through the grace of God. This gave relief to his aching heart. Involuntarily his palms were joined together, tears came profusely into his eyes and flowed in torrents down his cheeks, and, like one under a spell, he knelt down and looked at the old man submissively and with great respect.
+
+To his utter amazement he found that the old man was no longer there, and in his place was the great god Siva himself, with his matted hair, with his body painted with ashes, with bracelets and a necklace made of the coils of living snakes, and with a diadem of serpents adorning his head. The rippling of the river Ganges under his matted locks of hair was as though an emblem of the perennial joy that welled up within his soul.
+
+Chand saw that the three eyes of the great god were beaming with divine omniscience, and his body was not temporal but made of the essence of all the virtues, in which anger, enmity, pride, arrogance, and other vices had no place. The merchant at once realised how small a being he himself was. The ashes of the cremation ground which adorned the person of Siva seemed to him to have consumed the pleasures of the world and awakened a perennial joy, whereas the dust on his own person symbolised nothing but his sinfulness.
 
 Chand felt that the poisonons Dhustara flow- 
 ers which the great god wore in his ears were 
@@ -1203,9 +567,6 @@ poison, in the shape of serpents, covered his
 person, and lent a peculiar brilliance to the 
 flowers which adorned his ears. The light of 
 the nectar which arose from the churning of 
-
-
-
 the poison-ocean was displayed in the beauti- 
 ful lips of the great god. His glance, which 
 was beaming with love and joy, made the 
