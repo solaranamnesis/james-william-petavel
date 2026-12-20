@@ -550,311 +550,60 @@ To his utter amazement he found that the old man was no longer there, and in his
 
 Chand saw that the three eyes of the great god were beaming with divine omniscience, and his body was not temporal but made of the essence of all the virtues, in which anger, enmity, pride, arrogance, and other vices had no place. The merchant at once realised how small a being he himself was. The ashes of the cremation ground which adorned the person of Siva seemed to him to have consumed the pleasures of the world and awakened a perennial joy, whereas the dust on his own person symbolised nothing but his sinfulness.
 
-Chand felt that the poisonons Dhustara flow- 
-ers which the great god wore in his ears were 
-diffusing a divine fragrance, the like of which he- 
-had never before known. The white petals of 
-the flowers seemed to him in their beauty to 
-surpass those of all other flowers of the world. 
-It seemed to the merchant that even the hissing 
-sound of the awe-inspiring snakes which sur- 
-rounded Siva within their slimy folds, was a 
-source of the god's constant spiritual joy. He 
-saw that the poison, drunk by the god for the 
-benefit of the universe, had left a line of spark- 
-ling blue on his throat, and that the same 
-poison, in the shape of serpents, covered his 
-person, and lent a peculiar brilliance to the 
-flowers which adorned his ears. The light of 
-the nectar which arose from the churning of 
-the poison-ocean was displayed in the beauti- 
-ful lips of the great god. His glance, which 
-was beaming with love and joy, made the 
-whole world share in the glory of Kailasa,. 
-his abode, binding everywhere the lion and the 
-lamb in ties of affection. 
+Chand felt that the poisonons _Dhustara_ flowers which the great god wore in his ears were diffusing a divine fragrance, the like of which he had never before known. The white petals of the flowers seemed to him in their beauty to surpass those of all other flowers of the world. It seemed to the merchant that even the hissing sound of the awe-inspiring snakes which surrounded Siva within their slimy folds, was a source of the god's constant spiritual joy. He saw that the poison, drunk by the god for the benefit of the universe, had left a line of sparkling blue on his throat, and that the same poison, in the shape of serpents, covered his person, and lent a peculiar brilliance to the flowers which adorned his ears. The light of the nectar which arose from the churning of the poison-ocean was displayed in the beautiful lips of the great god. His glance, which was beaming with love and joy, made the whole world share in the glory of Kailasa, his abode, binding everywhere the lion and the lamb in ties of affection.
 
-The universe now appeared to the merchant 
-as an emblem of the deity whose resplen- 
-dence made it shine; the clouds, brightened by 
-the rays of the sun, seemed to him like the 
-dazzling matted hair of Siva's head, and the 
-ashes with which his sacred person was 
-covered, to emblemise the transitoriness of the 
-world's glory, emphasising that which is- 
-imperishable and everlasting. The murmur 
-of the holy stream beneath the matted locks of 
-hair of the great god seemed to proclaim the 
-happy tidings of the spiritual world. 
+The universe now appeared to the merchant as an emblem of the deity whose resplendence made it shine; the clouds, brightened by the rays of the sun, seemed to him like the dazzling matted hair of Siva's head, and the ashes with which his sacred person was covered, to emblemise the transitoriness of the world's glory, emphasising that which is imperishable and everlasting. The murmur of the holy stream beneath the matted locks of hair of the great god seemed to proclaim the happy tidings of the spiritual world.
 
-The merchant knelt down again with folded 
-palms before the god and heard him say : 'Know 
-you henceforth that Manasa Devi is my 
-daughter; you have told her that you will not 
-offer pujas to her with your right hand : worship 
-her with your left, if you wish.' Then as a 
-flash of lightning the adorable figure of the 
-mighty god disappeared. 
+The merchant knelt down again with folded palms before the god and heard him say: 'Know you henceforth that Manasa Devi is my daughter; you have told her that you will not offer _pujas_ to her with your right hand: worship her with your left, if you wish.' Then as a flash of lightning the adorable figure of the mighty god disappeared.
 
+For a long time after Chand sobbed aloud and at last said: 'Oh god, I will humble myself to the dust, I will bend my head to the ground when offering _pujas_ to thy daughter, Manasa Devi.'
 
+## 12.
 
+By and by Chand, now a changed man, began to long for the society of his wife and children. On the banks of the Gangoor he saw great crowds of people and Sanaka weeping, reclining in the arms of Behula, while all her sons remained standing near her.
 
+When he approached this wonderful family gathering, Behula threw herself at his feet, amidst a murmur of astonished admiration from the spectators.
 
-For a long time after Chand sobbed aloud 
-and at last said : 'Oh god, I will humble myself 
-to the dust, I will bend my head to the ground 
-when offering pujas to thy daughter, Manasa 
-Devi.' 
+The merchant could hardly believe his own eyes when he noticed on his daughter-in-law the marks that distinguished the great god himself. In the divine loveliness of her appearance, in the spirit of her self-sacrifice, in her tears, in her voice, and in her every movement he found a reflection as if it was of the great god's piety; it was all the more striking to him as he had a short while before seen before him his divine self as a living personality.
 
+Behula then rose up, and, addressing her father-in-law with tears in her eyes, said 'Father, are you so cruel as to wish us to go away never to return? It is through unheard-of difficulties that we have come back to you; without the help of Manasa Devi it could never have been accomplished, and if we do not pay homage to her we shall not be able to remain. Pray, do not be cruel to your children.'
 
-XII 
+The whole crowd waited in painful suspense for the merchant's reply. Like a deer, struck with an arrow, Sanaka remained breathless in expectation of her husband's answer, on which it seemed her very existence depended, and her sons, with downcast eyes, were sobbing.
 
-I^Y and by Chand, now a changed man, 
-began to long for the society of his wife 
-and children. On the banks of the Gangoor he 
-saw great crowds of people and Sanaka 
-weeping, reclining in the arms of Behula, while 
-all her sons remained standing near her. 
+Chand kept silence for a short while, after which he tried to speak, but his voice was choked with emotion. Controlling his feelings with a mighty effort he said to Behula: 'Oh my spiritual mother, so long I have never worshipped Siva but only the goddess of pride. It is in fact you who have worshipped the great god, and his divinity I now see reflected in your person. Announce it to all that Chand will atone for his past sins; he will ere long feel himself blessed in offering homage to Manasa Devi, whom he now knows to be the daughter of the great god.'
 
-When he approached this wonderful family 
-gathering, Behula threw herself at his feet, 
-amidst a murmur of astonished admiration from 
-the spectators. 
+## 13.
 
-The merchant could hardly believe his own 
-eyes when he noticed on his daughter-in-law 
-the marks that distinguished the great god him- 
-self. In the divine loveliness of her appearance, 
-in the spirit of her self-sacrifice, in her tears, in 
-&er voice, and in her every movement he found 
-l^refiection as if it was of the great god's piety; 
+A beautiful temple was built with a roof supported by great crystal pillars, all the projected eaves of which were decorated with pendants of diamonds and other jewels of different sizes and colours; a row of golden lamps, diffusing light to these pendants, made them shine and scintillate. A golden image of the goddess Manasa was made, and, on an auspicious day, in the month of _Sravana_, Chand had everything prepared for her worship.
 
+The family priest Janardan, when making preparation for the _puja_, wondered why the goddess did not seem to grace the temple by her presence, although he had already recited _mantras_ praying for that favour from her.
 
+Chand also was surprised at this, but, looking up, he saw that the goddess, clad in a scarlet coloured _sari_, embroidered with gold, was in her celestial chariot, with the insignia of the duck on its flag and that, as though unable for some mysterious reason to descend to the new temple, created for her, she hovered above in the sky. Behula enquired of the goddess why she hesitated, and was told that she feared the mystic wand which the merchant-prince had still in his hand. She then asked her father-in-law, with due respect, to throw away his _hintal_ stick. Thereupon the merchant replied that the goddess was no longer to fear the stick, which he at once threw into the fire and used the charcoal to burn incense in the temple on the occasion. Afterwards he solemnised the worship with the zeal and earnestness of a true devotee.
 
+Manasa Devi was pleased with Chand and offered to grant him any boon that he might ask of her. Though he wanted no worldly gifts he had now no hesitation in praying to the goddess for the life of his devoted friend, Sankar Garuri, who met with an untimely death in his endeavours to help him.
 
+Through the grace of Manasa Devi, Sankar got back his life, and for many days, festivities went on joyously at the merchant's palace; friends from far and near came to greet him on the happy occasion.
 
+But after a few days discord arose. Nilambar Banik, a relation of Chand, whose pride for his high pedigree was great, turned his head haughtily towards him and said: 'God knows, how Lakshmindra has been brought back to life, but the fact remains that his young wife has lived away from her home for six months, how and where we do not know. We, therefore, take objection to your giving her a place in your home until all mystery in connection with the matter is cleared up.'
 
-it was all the more striking to him as he 
-had a short while before seen before him his 
-divine self as a living personality. 
+Janardan Ray, a resident of Nabakhanda, who also prided himself on his orthodoxy, said: 'Nilambar is right. It will be a scandalous thing if Chand allows a girl in connection with whom there is a mystery to dwell in his house.' But Dhusa Datta, a resident of Burdwan, protested vehemently and said: 'The whole community of our caste has been glorified by this virtuous girl, and we are not prepared to listen to such remarks as these in connection with her.' Nilambar and Dhusa Datta waxed hot in discussing the matter and the bigots seemed gradually to be making their ideas prevail. Dhusa Datta, trembling with rage, left the assembly and the danger of a brawl led by Harisadhu, the eldest son of Sai on the one hand, and Ram Ray, a brother-in-law of Nilambar on the other, became imminent.
 
-Behula then rose up, and, addressing her 
-father-in-law with tears in her eyes, said 
-'Father, are you so cruel as to wish us to go 
-away never to return ? It is through unheard- 
-of difficulties that we have come back to you; 
-without the help of Manasa Devi it could never 
-have been accomplished, and if we do not pay 
-homage to her we shall not be able to remain^ 
-Pray, do not be cruel to your children.' 
+But most of the merchant's kinsmen, assembled there, bent their heads low in shame at this base remark, and many of them shed tears in sympathy for Behula.
 
-The whole crowd waited in painful 
-suspense for the merchant's reply. Like a deer, 
-struck with an arrow, Sanaka remained breath- 
-less in expectation of her husband's answer, 
-on which it seemed her very existence depended, 
-and her sons, with downcast eyes, were sobbing. 
+To quell the disturbance Chandi Prasad Sadagar addressed the assembly and said: 'Let us rather test the fidelity of Behula in the three following ways:'
 
-Chand kept silence for a short while, after 
-which he tried to speak, but his voice was choked 
-with emotion. Controlling his feelings with a 
-mighty effort he said to Behula : 'Oh my spiri- 
-tual mother, so long I have never worshipped 
-Siva but only the goddess of pride. It is in fact 
-you who have worshipped the great god, and his 
-divinity I now see reflected in your person. 
+'_Firstly_, let her be thrown into a room, built of combustible materials to which we shall set fire. Ramchandra, a son of Dasaratha, king of Ayodhya, tested the fidelity of his wife Sita in that manner. _Secondly_, let us subject her to impalement; Ranjabati, the wife of Karna Sen, king of Mayna, offered herself to die in that manner praying for the boon of a son. _Thirdly_, let poisonous snakes be set against her; Khullana, the wife of Dhanapati Sadagar subjected herself to this form of trial.'
 
+'If Behula comes unscathed through all these ordeals, her fidelity will be proved, and the enjoyment by her of social life under the roof of her father-in-law will then be justified in the eyes of all.'
 
+Nilambar Das approved the proposal and tried to influence Chand to act upon it. But the merchant, smitten with shame and mortification, bent his head low, not knowing what attitude was to be taken towards the vile accusers of his daughter-in-law, all of whom were his own relations. His face, however, betrayed the fierce resentment that burnt within him.
 
-Announce it to all that Chand will atone for 
-his past sins; he will ere long feel himself 
-blessed in offering homage to Manasa Devi, 
-whom he now knows to be the daughter of 
-the great god.' 
+When Behula came to know of what was being said about her in the assembly of her father-in-law's kinsmen, she came out from the interior of the palace and presented herself before them. She respectfully saluted the assembly and said: 'I prayed for, and have got back, my husband's life. My desire has been satisfied. I understand you wish me to be driven away from this place; very well, I shall go away of my own accord; there is no need of subjecting me to any trial.'
 
+Saying this she fell to the ground like a flower, and when people drew near and examined her, they found she was dead! The zealots were confounded and hurried away like men fearing for their lives, and those who loved Behula and welcomed her in their midst again, felt inexpressible grief at this new sorrow, brought upon them by the zealots and hypocrites who had spoken those vile things about her.
 
-xm 
+But the girl who had been through such sufferings to win back her husband belonged to the immortals, and suddenly a flash of lightning was seen descending from the skies upon the lifeless body her spirit had just left, and soon after wards the assembly were struck with awe as they saw Behula and Lakshmindra disappearing in the azure, on their way to heaven, with their heads aglow with a halo that belonged to the gods.
 
-BEAUTIFUL temple was built with a 
-roof supported by great crystal pillars, all 
-the projected eaves of which were decorated 
-with pendants of diamonds and other jewels of 
-different sizes and colours; a row of golden 
-lamps, diffusing light to these pendants, made 
-them shine and scintillate. A golden image 
-of the goddess Manasa was made, and, on 
-an auspicious day, in the month of Sravana, 
-Chand had everything prepared for her worship. 
+Then, it came to be known that Behula and Lakshmindra were no other than Usha and Aniruddha of Indra's heaven, who at one time had laughed at a nymph for her love, and, as a punishment, were condemned by Indra to suffer pangs of separation from each other for eight successive lives. Now they were free again, and were once more united in ineffable bliss for ever.
 
-The family priest Janardan, when making 
-preparation for the puja, wondered why the 
-goddess did not seem to grace the temple by 
-her presence, although he had already recited 
-mantras praying for that favour from her. 
-
-Chand also was surprised at this, but, 
-looking up, he saw that the goddess, clad in a 
-
-
-scarlet coloured sari, embroidered with gold, 
-was in her celestial chariot, with the insignia 
-of the duck on its flag and that, as though 
-unable for some mysterious reason to descend to 
-the new temple, created for her, she hovered 
-above in the sky. Behula enquired of the 
-goddess why she hesitated, and was told that 
-she feared the mystic wand which the merchant- 
-prince had still in his hand. She then asked 
-her father-in-law, with due respect, to throw 
-away his kintal stick. Thereupon the merchant 
-replied that the goddess was no longer to fear 
-the stick, which he at once threw into the fire 
-and used the charcoal to bum incense in the 
-temple on the occasion. Afterwards he solem- 
-nised the worship with the zeal and earnestness 
-of a true devotee. 
-
-Manasa Devi was pleased with Chand and 
-offered to grant him any boon that he might 
-ask of her. Though he wanted no worldly 
-gifts he had now no hesitation in praying to 
-the goddess for the life of his devoted friend, 
-Sankar Garuri, who met with an untimely 
-death in his endeavours to help him. 
-
-Through the grace of Manasa Devi, Sankar 
-got back his life, and for many days, festivities 
-
-
-went on joyously at the merchant's palace; 
-friends from far and near came to greet him 
-on the happy occasion. 
-
-But after a few days discord arose. 
-Nilambar Banik, a relation of Chand, whose 
-pride for his high pedigree was great, turned 
-his head haughtily towards him and said: 
-'God knows, how Lakshmindra has been 
-brought back to life, but the fact remains that 
-his young wife has lived away from her home 
-for six months, how and where we do not 
-know. We, therefore, take objection to your 
-giving her a place in your home until all 
-mystery in connection with the matter is 
-cleared up.' 
-
-Janardan Ray, a resident of Nabakhanda, 
-who also prided himself on his orthodoxy, said : 
-'Nilambar is right. It will be a scandalous 
-thing if Chand allows a girl in connection 
-with whom there is a mystery to dwell in his 
-house.' But Dhusa Datta, a resident of 
-Burdwan, protested vehemently and said : 'The 
-whole community of our caste has been glorified 
-by this virtuous girl, and we are not prepared 
-to listen to such remarks as these in connection 
-with her,' Nilambar and Dhusa Datta waxed 
-
-
-fiut in discussing the matter and the bigots 
-seemed gradually to be making their ideas 
-prevail. Dhusa Datta, trembling with rage, 
-left the assembly and the danger of a brawl 
-led by Harisadhu, the eldest son of Sai on 
-the one hand, and Ram Ray, a brother- 
-in-law of Nilambar on the other, became 
-imminent. 
-
-But most of the merchant's kinsmen, assem- 
-bled there, bent their heads low in shame at 
-this base remark, and many of them shed tears 
-in sympathy for Behula. 
-
-To quell the disturbance Chandi Prasad 
-Sadagar addressed the assembly and said : 
-
-'Let us rather test the fidelity of Behula in the 
-three following ways; 
-
-'Firstly, let her be thrown into a room, 
-built of combustible materials to which 
-ve shall set fire. Ramchandra, a son of 
-Dasaratha, king of Ayodhya, tested the 
-fidelity of his wife Sita in that manner. 
-^''.condly, let us subject her to impalement; 
-P njabati, the wife of Kama Sen, king of 
-Mayna, offered herself to die in that manner 
-praying for the boon of a son. Thirdly, let 
-poisonous snakes be set against her; Khullana, 
-
-
-the wife of Dhanapati Sadagar subjected hexself 
-to this form of trial. 
-
-'If Behula comes unscathed through all these 
-ordeals, her fidelity will be proved, and the 
-enjoyment by her of social life under the roof 
-of her father-in-law will then be justified in the 
-eyes of all.' 
-
-Nilambar Das approved the proposal and 
-tried to influence Chand to act upon it. But the 
-merchant, smitten with shame and mortification, 
-bent his head low, not knowing what attitude 
-was to be taken towards the vile accusers of his 
-daughter-in-law, all of whom were his own 
-relations. His face, however, betrayed the 
-fierce resentment that burnt within him. 
-
-When Behula came to know of what was 
-being said about her in the assembly of her 
-father-in-law's kinsmen, she came out from the 
-interior of the palace and presented herself^ 
-before them. She respectfully saluted the' 
-assembly and said : 'I prayed for, and have got 
-back, my husband's life. My desire has been 
-satisfied. I understand you wish me to be 
-driven away from this place; very well, I shall 
-go away of my own accord; there is no need 
-of subjecting me to any triaL' 
-
-
-Saying this she fell to the ground like 
-. i^^fiower» and when people drew near and 
-/jsamined her, they found she was dead I The. 
-.j,'^/ealots were confounded and hurried away like 
-men fearing for their lives, and those who loved 
-Behula and welcomed her in their midst again. 
-,felt inexpressible grief at this new sorrow- 
-brought upon them by the zealots and hypo- 
-crites who had spoken those vile things about 
-her. 
-
-But the girl who had been through such 
-suflerings to win back her husband belonged 
-to the immortals, and suddenly a flash of 
-lightning was seen descending from the skies 
-upon the lifeless body her spirit had just left, 
-and soon after vvards the assembly were struck 
-with awe as they saw Behula and Lakshmindra 
-disappearing in the azure, on their way tO'
-heaven, with their heads aglow tvith a halo 
-that belonged to the gods. 
-
-Then, it came to be known that Behula 
-and Lakshmindra were no other than Usha 
-and Aniruddha of Indra's heaven, who at one 
-time had laughed at a nymph for her love, 
-and, as a punishment, were condemned by 
-Indra to suffer pangs of separation from each 
-
-
-
-other for eight successive lives. Now they 
-were free again, and were once more united in 
-ineffable bliss for ever. 
-
-Chand was now a changed man and the 
-worship of Manasa Devi was soon after es- 
-tablished permanently amongst the mortals 
-here on earth. 
+Chand was now a changed man and the worship of Manasa Devi was soon after established permanently amongst the mortals here on earth.
