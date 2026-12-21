@@ -18,6 +18,25 @@
 
 ---
 
+## Table of Contents
+
+- [Foreword](#foreword)
+- [Introduction](#introduction)
+- [Behula](#behula-1)
+  - [1](#1)
+  - [2](#2)
+  - [3](#3)
+  - [4](#4)
+  - [5](#5)
+  - [6](#6)
+  - [7](#7)
+  - [8](#8)
+  - [9](#9)
+  - [10](#10)
+  - [11](#11)
+  - [12](#12)
+  - [13](#13)
+
 ## Foreword.
 
 It is strange that what may not inappropriately be designated as the Indian 'Pilgrim's Progress' has not yet been made accessible to Western readers. Captain Petavel seems to have been the first to recognise a fundamental similarity, though with a highly characteristic difference, between the popular legend of 'Behula' and John Bunyan's famous book. This, however, is not strange; for Captain Petavel, though known principally as an economist who has devoted himself to the problem of unemployment in its wider aspects, is also the author of a book which, from the broad and catholic presentation it gives of Christianity, can be rightly termed a work on comparative religion. As Behula sets forth with the object of winning back her lost husband, the similarity between the two stories is not apparent on the surface. But as she wins Heaven, only when she finds him, both pilgrimages lead to the same goal. Indeed, Heaven won by the faithful discharge of duty on earth represents an essentially Hindu idea. Captain Petavel is one of those who sturdily adhere to this ideal, and social service is his practical creed; his interesting introduction reveals clearly his attitude in this respect. His constructive proposals for the relief of Indian poverty and for India's political and economic emancipation have led to his appointment as Poverty Problem Lecturer in the University, and his book 'Self-Government and the Bread Problem' which has been distributed by the University throughout India and even beyond the limits of India, has created widespread interest. There are already unmistakable signs that the ideal for which he has fought so persistently and fearlessly may materialise before long.
