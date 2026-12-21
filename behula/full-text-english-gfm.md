@@ -2,7 +2,7 @@
 
 ## The Indian "Pilgrim's Progress."
 
-### A free translation from the original Bengali by Rai Bahadur Dinesh Chandra Sen, D. Litt.)
+### (A free translation from the original Bengali by Rai Bahadur Dinesh Chandra Sen, D. Litt.)
 
 ## By Capt. J. W. Petavel, R. E., (Retired),
 
